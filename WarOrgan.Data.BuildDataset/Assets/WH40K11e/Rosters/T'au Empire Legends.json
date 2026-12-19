@@ -984,7 +984,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -998,6 +998,42 @@
                       },
                       {
                         "Items": [
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin pulse carbine",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone",
+                          "shield drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone",
                           "shield drone"
                         ]
                       }
@@ -1782,10 +1818,6 @@
           "Text": "Each time this unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in this unit."
         },
         {
-          "Title": "Crisis Bodyguard",
-          "Text": "If a CHARACTER unit from your army with the Leader ability can be attached to a CRISIS FIREKNIFE BATTLESUIT unit, it can be attached to this unit instead."
-        },
-        {
           "Title": "Battlesuit Support System",
           "Text": "The bearer’s unit is eligible to shoot in a turn in which it Fell Back, but when doing so only models equipped with this wargear can make ranged attacks."
         },
@@ -2546,10 +2578,6 @@
           "Text": "Each time this model Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of this model."
         },
         {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
-        },
-        {
           "Title": "Baggage Harness (Aura)",
           "Text": "While a friendly KROOT unit is within 3\" of the bearer, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability."
         },
@@ -3075,10 +3103,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
-        },
         {
           "Title": "Thunderous Pounce",
           "Text": "Each time this unit ends a Charge move, until the end of the turn, Knarloc beak and talons equipped by models in this unit have the [LANCE] ability."

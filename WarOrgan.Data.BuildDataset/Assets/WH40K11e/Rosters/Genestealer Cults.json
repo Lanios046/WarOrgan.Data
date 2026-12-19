@@ -46,10 +46,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Feel No Pain 5+",
-          "Text": "This unit has a 5+ Feel No Pain"
-        },
-        {
           "Title": "Hulking Bodyguards",
           "Text": "While a CHARACTER is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll."
         }
@@ -214,10 +210,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Feel No Pain 5+",
-          "Text": "This model has a 5+ Feel No Pain"
-        },
         {
           "Title": "The Chosen One",
           "Text": "While this model is leading a unit, each time a model in that unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
@@ -2892,10 +2884,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Grinding Line-breaker",
-          "Text": "You can target this unit with the Crushing Impact stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is ‑1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
-        },
-        {
           "Title": "Damaged: 1-3 Wounds Remaining",
           "Text": "While this model has 1-3 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         },
@@ -5496,10 +5484,6 @@
         {
           "Title": "Supreme Commander",
           "Text": "- You cannot include more than one PATRIARCH model in your army.\n- If this model is in your army, it must be your WARLORD."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -5676,10 +5660,6 @@
         {
           "Title": "Decoys and Misdirection",
           "Text": "If your army includes one or more models with this ability, after both players have deployed their armies, select up to three GENESTEALER CULTS units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [

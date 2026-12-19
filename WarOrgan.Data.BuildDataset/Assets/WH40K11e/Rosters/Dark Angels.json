@@ -35,10 +35,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Exemplar of Hate",
           "Text": "This unit's melee attacks can re-roll hit rolls."
         },
@@ -289,10 +285,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Supreme Grand Master",
           "Text": "This unit's attacks have [SUSTAINED HITS 1]."
         },
@@ -508,10 +500,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Grand Master of the Deathwing",
@@ -1197,10 +1185,6 @@
           "Text": "This unit's attacks can ignore modifiers to:\n- BS and WS.\n- Hit rolls."
         },
         {
-          "Title": "Teleport Homer",
-          "Text": "At the start of the battle, you can set up one Teleport Homer token for this unit anywhere on the battlefield that is not in your opponent’s deployment zone. If you do, once per battle, you can target this unit with the Rapid Ingress Stratagem for 0CP, but when resolving that Stratagem, you must set this unit up within 3\" horizontally of that token and not within 8\" horizontally of any enemy models. That token is then removed."
-        },
-        {
           "Title": "Watcher in the Dark",
           "Text": "Once per battle, in any phase, just after a mortal wound is allocated to an ADEPTUS ASTARTES model in this unit, this unit can summon a Watcher in the Dark. When it does, until the end of the phase, models in this unit have the Feel No Pain 4+ ability against mortal wounds.\nDesigner’s Note: Place a Watcher in the Dark token next to the unit, removing it when this ability has been used."
         }
@@ -1719,10 +1703,6 @@
         {
           "Title": "Chief Librarian (psyker level 3)",
           "Text": "This model has the psychic abilities listed in the Psychic Abilities section."
-        },
-        {
-          "Title": "Psychic Hood (Ezekiel)",
-          "Text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
         },
         {
           "Title": "Psychic Hood",
@@ -2578,10 +2558,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Intractable Will",
           "Text": "In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6:\n\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
         },
@@ -2788,10 +2764,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
         {
           "Title": "The Emperor's Shield",
           "Text": "- Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.\n- (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ InSv."
@@ -4744,10 +4716,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Grand Master of the Ravenwing",

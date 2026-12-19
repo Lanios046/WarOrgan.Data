@@ -1416,11 +1416,12 @@
               {
                 "InitialWargear": [
                   "hornet pulse laser",
-                  "wraithbone hull"
+                  "wraithbone hull",
+                  "hornet pulse laser 2"
                 ],
                 "Options": [
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Replaces": [
                       "hornet pulse laser"
                     ],
@@ -1452,13 +1453,96 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "hornet pulse laser 2"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "aeldari missile launcher 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "bright lance 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "scatter laser 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "starcannon 2"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "hornet pulse laser 2",
+            "DisplayName": "Hornet Pulse Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "hornet pulse laser"
+            ]
+          },
+          {
+            "Key": "aeldari missile launcher 2",
+            "DisplayName": "Aeldari Missile Launcher",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "aeldari missile launcher - starshot",
+              "aeldari missile launcher - sunburst"
+            ]
+          },
+          {
+            "Key": "bright lance 2",
+            "DisplayName": "Bright Lance",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "bright lance"
+            ]
+          },
+          {
+            "Key": "scatter laser 2",
+            "DisplayName": "Scatter Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "scatter laser"
+            ]
+          },
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          },
+          {
+            "Key": "starcannon 2",
+            "DisplayName": "Starcannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "starcannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -4125,7 +4209,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -4140,6 +4224,26 @@
                       {
                         "Items": [
                           "starcannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "scatter laser 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "starcannon 2"
                         ]
                       }
                     ]
@@ -4173,6 +4277,30 @@
             "GrantsWeapons": [
               "deathshroud cannon - dispersed",
               "deathshroud cannon - focused"
+            ]
+          },
+          {
+            "Key": "scatter laser 2",
+            "DisplayName": "Scatter Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "scatter laser"
+            ]
+          },
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          },
+          {
+            "Key": "starcannon 2",
+            "DisplayName": "Starcannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "starcannon"
             ]
           }
         ]

@@ -34,10 +34,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Cold and Calculating",
           "Text": "In your Shooting phase or the Fight phase, when this unit is selected to attack, you can select one of the following for this unit’s attacks to have:\n\n\n- [Lethal Hits: Monster/Vehicle].\n- Or: [Sustained Hits 1: non-Monster/Vehicle].\n- Or: If the tactical doctrine is active for this unit, [Lethal Hits: Monster/Vehicle] and [Sustained Hits 1: non-Monster/Vehicle]."
         },
@@ -238,10 +234,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
         {
           "Title": "Rites of Tempering",
           "Text": "Attacks that target this unit with a S greater than this unit’s T have -1 to wound rolls."

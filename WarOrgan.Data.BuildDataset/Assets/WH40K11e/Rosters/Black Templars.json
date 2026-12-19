@@ -3232,10 +3232,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Crusade of Wrath",
           "Text": "This unit's melee attacks have:\n- +1 A.\n- +1 S."
         },
@@ -3525,7 +3521,7 @@
             "DisplayName": "Orbital Comms Array",
             "Cost": 10,
             "GrantsAbilities": [
-              "Orbital Comms Array [Aura]"
+              "Orbital Comms Array"
             ]
           },
           {
@@ -3552,16 +3548,12 @@
           "Text": "In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move."
         },
         {
-          "Title": "Orbital Comms Array [Aura]",
+          "Title": "Orbital Comms Array",
           "Text": "This unit has Scouts 6\"."
         },
         {
           "Title": "Shield Dome",
           "Text": "This unit has 5+ InSv."
-        },
-        {
-          "Title": "Orbital Comms Array",
-          "Text": "This unit has Scouts 6\"."
         }
       ],
       "Infos": [
@@ -3975,10 +3967,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Inspirational Exemplar",

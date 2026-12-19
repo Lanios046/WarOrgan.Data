@@ -54,14 +54,6 @@
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
         },
         {
-          "Title": "Conversion (twin conversion beam cannon)",
-          "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Conversion",
           "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
@@ -89,7 +81,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise 2D6"
       ],
       "FactionKeywords": [
@@ -376,10 +367,6 @@
         {
           "Title": "A Class of Their Own",
           "Text": "This unit cannot be given an enhancement, unless otherwise stated."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -409,7 +396,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise 2D6"
       ],
       "FactionKeywords": [
@@ -1094,10 +1080,6 @@
         {
           "Title": "Damaged: 1-5 Wounds Remaining",
           "Text": "While this model has 1-5 wounds remaining, subtract 3 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Conversion (conversion beam cannon)",
-          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         },
         {
           "Title": "Conversion",
@@ -1806,10 +1788,6 @@
         {
           "Title": "Using Sir Hekhtur",
           "Text": "If your Canis Rex model is destroyed, this model is treated as a model disembarking from a destroyed TRANSPORT and must perform an Emergency Disembarkation. Sir Hekhtur cannot be selected as the target of any of your Stratagems other than Core Stratagems. Your Canis Rex model/unit is not considered to be destroyed or to have left the battlefield until Sir Hekhtur is also destroyed."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1848,7 +1826,6 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deadly Demise D6",
-        "Super-Heavy Walker",
         "Lone Operative"
       ],
       "FactionKeywords": [
@@ -2220,10 +2197,6 @@
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Acheron’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, at the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test, subtracting 1 from the result when they do."
         }
@@ -2250,8 +2223,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -2495,10 +2467,6 @@
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Atrapos’ Duty (Bondsman)",
           "Text": "While a model is affected by this ability, each time that model makes an attack that targets a TITANIC or TOWERING model, you can re-roll the Hit roll and you can re-roll the Wound roll."
         }
@@ -2541,8 +2509,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -2853,10 +2820,6 @@
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Castigator’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, its ranged weapons have the [SUSTAINED HITS 1] ability and the Armour Penetration characteristic of its ranged weapons is improved by 1."
         }
@@ -2883,8 +2846,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -3093,10 +3055,6 @@
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Lancer’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, it is eligible to declare a charge in a turn in which it Advanced."
         }
@@ -3123,8 +3081,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -3364,10 +3321,6 @@
         {
           "Title": "Ion Aegis (Aura)",
           "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -3396,8 +3349,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -3794,10 +3746,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Crusader’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the Hit roll."
         }
@@ -3836,8 +3784,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -4276,14 +4223,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Conversion (conversion beam obliterator)",
-          "Text": "Each time an attack is made with this weapon, if the target is more than 18\" away from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Defender’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, each time an attack is allocated to that model, subtract 1 from the Damage characteristic of that attack."
         },
@@ -4314,8 +4253,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -4675,7 +4613,12 @@
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Code Chivalric, Super-heavy Walker"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Walker",
@@ -4688,8 +4631,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -5116,10 +5058,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Errant’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, you can re-roll Advance rolls made for that model and ranged weapons equipped by that model have the [ASSAULT] ability."
         }
@@ -5154,8 +5092,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -5630,10 +5567,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Gallant’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, you can re-roll Charge rolls made for that model and each time that model makes a melee attack, you can re-roll the Hit roll."
         }
@@ -5668,8 +5601,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -6131,10 +6063,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Paladin’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, weapons equipped by that model have the [LETHAL HITS] ability, and melee weapons equipped by that model have the [LANCE] ability."
         }
@@ -6169,8 +6097,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -6665,10 +6592,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Mentor (Bondsman)",
           "Text": "Each time a model affected by this ability makes an attack that targets this model’s quarry, you can re-roll the Wound roll."
         }
@@ -6707,8 +6630,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -7235,10 +7157,6 @@
         {
           "Title": "Ion Aegis (Aura)",
           "Text": "Friendly ARMIGER units within 6\" of this unit have Feel No Pain 6+."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -7267,8 +7185,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -7634,10 +7551,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Warden’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, weapons equipped by that model have the [SUSTAINED HITS 1] ability, and ranged weapons equipped by that model have the [IGNORES COVER] ability."
         }
@@ -7672,8 +7585,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -8157,10 +8069,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Magaera’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, each time that model makes a ranged attack that targets the closest eligible target, improve the Strength and Armour Penetration characteristics of that attack by 1."
         }
@@ -8191,8 +8099,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"
@@ -8545,10 +8452,6 @@
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Styrix’s Duty (Bondsman)",
           "Text": "While a model is affected by this ability, each time that model is selected to shoot or fight, after it has resolved all of its attacks, select one enemy unit hit by one or more of those attacks; that unit must take a Battle-shock test, subtracting one from the test when doing so."
         }
@@ -8579,8 +8482,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Imperial Knights"

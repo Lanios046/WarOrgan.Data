@@ -54,6 +54,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Canis Wolfborn – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -279,7 +283,12 @@
         "LeaderType": "Support",
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Beast",
         "Character",
@@ -433,6 +442,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Harald Deathwolf – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -1229,7 +1242,12 @@
         ],
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Character",
@@ -1806,7 +1824,12 @@
           "Text": "Once per battle, after making a Hit roll for a model in this unit, you can change that roll to an unmodified 6."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Grenades",
@@ -2949,6 +2972,10 @@
         {
           "Title": "Weapon profile: Plasma pistol – supercharge (Ranged)",
           "Text": "Range 12, A 1, BS 3, S 8, AP -3, D 2\nhazardous, pistol"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -3557,7 +3584,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Aircraft",
@@ -3955,7 +3987,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Aircraft",
@@ -4366,6 +4403,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Wolf Guard Pack Leader\n4-9 Wolf Guard"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [

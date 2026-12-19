@@ -663,10 +663,6 @@
           "Text": "While this model is leading a unit, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
         },
         {
-          "Title": "Dessication Conduit (Aura)",
-          "Text": "While an enemy unit is within Contagion Range of this model, at the end of the turn, roll one D6: on a 4+, that enemy unit suffers D3 mortal wounds."
-        },
-        {
           "Title": "Desiccation Conduit (Aura)",
           "Text": "While an enemy unit is within Contagion Range of this model, at the end of the turn, roll one D6: on a 4+, that enemy unit suffers D3 mortal wounds."
         }
@@ -1076,10 +1072,6 @@
         {
           "Title": "Chaos Lord",
           "Text": "While this model is leading a unit, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
-        },
-        {
-          "Title": "Dessication Conduit (Aura)",
-          "Text": "While an enemy unit is within Contagion Range of this model, at the end of the turn, roll one D6: on a 4+, that enemy unit suffers D3 mortal wounds."
         },
         {
           "Title": "Desiccation Conduit (Aura)",
@@ -2819,7 +2811,7 @@
           "Text": "Each time this model ends a Normal move, you can select one enemy unit it moved across during that move and roll six D6: for each 3+, that unit suffers 1 mortal wound."
         },
         {
-          "Title": "Damaged: 1-5 wounds remaining",
+          "Title": "Damaged: 1-5 Wounds Remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],

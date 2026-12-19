@@ -795,14 +795,6 @@
           "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Invocation of Machine Vengeance",
           "Text": "At the start of your Command phase, select one unit from your opponent’s army. Until the start of your next Command phase, that enemy unit is your Machine Vengeance target. Each time a model in a friendly Adeptus Mechanicus unit makes an attack that targets your Machine Vengeance target, you can re-roll the Hit roll."
         },
@@ -840,8 +832,7 @@
         "Mobile"
       ],
       "CoreAbilities": [
-        "Invulnerable Save",
-        "Feel No Pain 5+"
+        "Invulnerable Save"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -1269,10 +1260,6 @@
         {
           "Title": "Data-severed",
           "Text": "If there are no KASTELAN ROBOT models in this unit:\n- This unit loses VEHICLE.\n- This unit has INFANTRY."
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
         }
       ],
       "LeaderInfo": {
@@ -1302,8 +1289,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Support",
-        "Feel No Pain"
+        "Support"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -3275,10 +3261,6 @@
           "Text": "Models in this unit have a 6+ invulnerable save."
         },
         {
-          "Title": "Sentinel Directive",
-          "Text": "Each time you target this unit with the Fire Overwatch Stratagem, hits are scored on unmodified Hit rolls of 5+ when resolving that Stratagem."
-        },
-        {
           "Title": "Sentinel Directives",
           "Text": "Each time you target this unit with the Fire Overwatch Stratagem, hits are scored on unmodified Hit rolls of 5+ when resolving that Stratagem."
         }
@@ -4396,10 +4378,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Searing Conflagaration",
-          "Text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a Wound roll of 1. If this unit is also within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, each time such an attack targets such a unit, you can re-roll the Wound roll instead."
-        },
-        {
           "Title": "Searing Conflagration",
           "Text": "Each time a model in this unit makes an attack with a phosphor torch that targets an enemy unit within range of an objective marker, re-roll a Wound roll of 1. If this unit is also within 6\" of one or more friendly ADEPTUS MECHANICUS BATTLELINE units, each time such an attack targets such a unit, you can re-roll the Wound roll instead."
         }
@@ -4755,8 +4733,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Scouts 9\"",
-        "Stealth"
+        "Scouts 9\""
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -5021,8 +4998,7 @@
         "Other Datasheets"
       ],
       "CoreAbilities": [
-        "Invulnerable Save",
-        "Stealth"
+        "Invulnerable Save"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -6507,8 +6483,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Support",
-        "Stealth"
+        "Support"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -8996,14 +8971,6 @@
         {
           "Title": "Data-spike",
           "Text": "At the start of the Fight phase, you can select one enemy VEHICLE unit within Engagement Range of this model’s unit and roll one D6: on a 4+, that enemy unit suffers D6 mortal wounds and, until the end of the phase, the Weapon Skill characteristic of melee weapons equipped by that enemy unit is worsened by 1."
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -9046,8 +9013,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Leader",
-        "Feel No Pain"
+        "Leader"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -9347,10 +9313,6 @@
         {
           "Title": "Vengeance for the Omnissiah",
           "Text": "If a friendly ADEPTUS MECHANICUS VEHICLE model is destroyed within 12\" of this model, until the end of the battle, this model’s Omnissian axe has an Attacks characteristic of 6."
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
         }
       ],
       "LeaderInfo": {
@@ -9389,8 +9351,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Leader",
-        "Feel No Pain 5+"
+        "Leader"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -9605,14 +9566,6 @@
         {
           "Title": "Defend the Divine Work",
           "Text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the  end of the phase, all models in this model’s unit have a 4+ invulnerable save."
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -9655,8 +9608,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Leader",
-        "Feel No Pain 5+"
+        "Leader"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -9861,10 +9813,6 @@
         {
           "Title": "Support",
           "Text": "This model can be attached to the following units: CORPUSCARII ELECTRO-PRIESTS, FULGURITE ELECTRO-PRIESTS, HASTARII EXTERMINATORS, HASTARII FUSILIERS, KATAPHRON BREACHERS, KATAPHRON DESTROYERS, SECUTARII HOPLITES, SECUTARII PELTASTS, SERVITOR BATTLECLADE, SKITARII RANGERS, SKITARII VANGUARD"
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
         }
       ],
       "LeaderInfo": {
@@ -9904,8 +9852,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Support",
-        "Feel No Pain 5+"
+        "Support"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"
@@ -10071,10 +10018,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Icon of War",
-          "Text": "Fanatical Devotion: You can select one friendly SKITARII or THULIA GHULD unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\nAdaptive Tactics: You can select one friendly SKITARII or THULIA GHULD unit within 6\" of this model; until the start of your next Command phase, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n\nThe Fires of Mars: You can select one friendly SKITARII or THULIA GHULD unit within 6\" of this model; until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for that unit."
-        },
-        {
           "Title": "Mechanicus Bodyguard",
           "Text": "While this model is within 3\" of one or more other friendly ADEPTUS MECHANICUS units, this model has the Lone Operative ability."
         },
@@ -10089,14 +10032,6 @@
         {
           "Title": "Rod of the War Forge",
           "Text": "In your Command phase, select one of the abilities in the Icon of War section (see next page). Until the start of your next Command phase, this model has that ability."
-        },
-        {
-          "Title": "Baffling Data Screed",
-          "Text": "In your Shooting phase, when this unit is selected to shoot, if this unit is not battle-shocked, you can use this ability. If you do, roll one D6:\n- On a 2+, select one enemy VEHICLE unit within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll. A unit cannot be selected for this ability more than once per turn.\n- Or: On 2+, those ranged attacks do not prevent this unit from being hidden."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Fanatical Devotion",
@@ -10136,8 +10071,7 @@
         "Mobile"
       ],
       "CoreAbilities": [
-        "Invulnerable Save",
-        "Feel No Pain 5+"
+        "Invulnerable Save"
       ],
       "FactionKeywords": [
         "Adeptus Mechanicus"

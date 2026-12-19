@@ -86,10 +86,6 @@
           "Text": "While this model is within range of an objective marker and/or within 6\" of the centre of the battlefield, this model has the Feel No Pain 4+ ability"
         },
         {
-          "Title": "Raise the Banner",
-          "Text": "At the end of your Movement phase, if this unit is controlling an objective, that objective is secured."
-        },
-        {
           "Title": "Astartes Banner",
           "Text": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
         }
@@ -106,6 +102,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 5, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -116,7 +116,6 @@
         "Ancient"
       ],
       "CoreAbilities": [
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -610,6 +609,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 5, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -620,7 +623,6 @@
         "Apothecary"
       ],
       "CoreAbilities": [
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -1011,6 +1013,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Assault Sergeant with Jump Pack\n4-9 Assault Marines with Jump Packs"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -1817,6 +1823,10 @@
         {
           "Title": "Weapon profile: Close combat weapon (Melee)",
           "Text": "Range Melee, A 2, WS 3, S 4, AP 0, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -2815,7 +2825,12 @@
           "Text": "Once per turn, in your opponent’s Shooting phase, when a friendly ADEPTUS ASTARTES MOUNTED unit within 6\" of this unit is selected as the target of an attack, this unit can use this ability. If it does, after that enemy unit has finished making its attacks, this unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target)."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Mounted",
         "Grenades",
@@ -3286,6 +3301,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Biker Sergeant\n2-5 Space Marine Bikers\n0-1 Attack Bike"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -4170,7 +4189,12 @@
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Aircraft",
@@ -4742,7 +4766,7 @@
             "DisplayName": "Centurion Assault Launchers",
             "Cost": 0,
             "GrantsAbilities": [
-              "Centurion Assault Launchers"
+              "Centurion Assault Launcher"
             ]
           },
           {
@@ -4758,12 +4782,8 @@
           "Text": "This unit's melee attacks that target a MONSTER/VEHICLE/FORTIFICATION unit have [SUSTAINED HITS 2]."
         },
         {
-          "Title": "Centurion Assault Launchers",
-          "Text": "The bearer has the Explosives keyword."
-        },
-        {
           "Title": "Centurion Assault Launcher",
-          "Text": "The bearer has the EXPLOSIVES keyword."
+          "Text": "The bearer has the Explosives keyword."
         }
       ],
       "Infos": [
@@ -5747,6 +5767,10 @@
         {
           "Title": "Weapon profile: Dreadnought combat weapon (Melee)",
           "Text": "Range Melee, A 5, WS 3, S 12, AP -2, D 3\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -6575,6 +6599,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 4, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -7651,7 +7679,12 @@
         ],
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Character",
         "Mounted",
@@ -7660,7 +7693,6 @@
         "Company Champion"
       ],
       "CoreAbilities": [
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -8791,7 +8823,12 @@
           "Text": "This model must start the battle in Reserves, but it is not counted towards any limits placed on the maximum number of Reserves units you can start the battle with. This model can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Imperium",
@@ -9025,13 +9062,14 @@
         {
           "Title": "Damaged: 1-4 Wounds Remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Conversion (conversion beam cannon)",
-          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -9487,7 +9525,12 @@
           "Text": "This model has a transport capacity of 1 Dreadnought model."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Imperium",
@@ -10124,6 +10167,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Ferren Areios – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -10592,7 +10639,12 @@
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -10845,7 +10897,12 @@
         "LeaderType": "Support",
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Character",
         "Infantry",
@@ -11131,6 +11188,10 @@
         {
           "Title": "Weapon profile: Dreadnought combat weapon (Melee)",
           "Text": "Range Melee, A 5, WS 3, S 12, AP -2, D 3\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -11534,7 +11595,12 @@
           "Text": "In your Shooting phase, each time this model has shot, if it is not within Engagement Range of any enemy units, it can make a Normal move of up to D6\". If it does, until the end of the turn, this model is not eligible to declare a charge."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Fly",
@@ -12552,7 +12618,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -12847,7 +12918,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -13167,7 +13243,12 @@
           "Text": "Landspeeder Vengeance unit only. This unit can re-roll:\n\n\n▪ Rolls to determine the A of a weapon.\n▪ Hazard rolls."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Fly",
@@ -13412,7 +13493,12 @@
           "Text": "Landspeeder Vengeance unit only. This unit can re-roll:\n\n\n▪ Rolls to determine the A of a weapon.\n▪ Hazard rolls."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Fly",
@@ -13713,7 +13799,12 @@
           "Text": "Landspeeder Vengeance unit only. This unit can re-roll:\n\n\n▪ Rolls to determine the A of a weapon.\n▪ Hazard rolls."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Fly",
@@ -14034,7 +14125,12 @@
           "Text": "Landspeeder Vengeance unit only. This unit can re-roll:\n\n\n▪ Rolls to determine the A of a weapon.\n▪ Hazard rolls."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Fly",
@@ -14332,10 +14428,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Mental Fortress",
-          "Text": "While this model is leading a unit, models in that unit have a 4+ invulnerable save."
-        },
-        {
           "Title": "Psychic Hood",
           "Text": "While this model is leading a unit, models in that unit have the Feel No Pain 4+ ability against Psychic Attacks."
         },
@@ -14356,6 +14448,10 @@
         {
           "Title": "Weapon profile: Force weapon (Melee)",
           "Text": "Range Melee, A 4, WS 3, S 6, AP -1, D D3\npsychic"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -14857,10 +14953,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Might of Heroes [Pyschic]",
-          "Text": "While this model is leading a unit, improve the Strength and Armour Penetration characteristic of melee weapons equipped by models in that unit by 1."
-        },
-        {
           "Title": "Psychic Hood",
           "Text": "While this model is leading a unit, models in that unit have the Feel No Pain 4+ ability against Psychic Attacks."
         },
@@ -14880,6 +14972,10 @@
         {
           "Title": "Weapon profile: Force weapon (Melee)",
           "Text": "Range Melee, A 4, WS 3, S 6, AP -1, D D3\npsychic"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -15430,7 +15526,12 @@
           "Text": "Each time this model makes a ranged attack that targets a unit that is not Below Half-strength, you can re-roll the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Walker",
@@ -16620,7 +16721,12 @@
         ],
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Character",
         "Infantry",
@@ -16630,7 +16736,6 @@
         "Primaris Company Champion"
       ],
       "CoreAbilities": [
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -17151,10 +17256,6 @@
         {
           "Title": "Transport",
           "Text": "This model has a transport capacity of 6 Adeptus Astartes Infantry models. It cannot transport Jump Pack, Gravis, Centurion or Terminator models."
-        },
-        {
-          "Title": "Fire Support",
-          "Text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ADEPTUS ASTARTES UNITS THAT DISEMBARKED FROM THIS TRANSPORT this turn can re-roll wound rolls."
         },
         {
           "Title": "Fire Supprt",
@@ -17678,7 +17779,12 @@
           "Text": "If a CHARACTER unit from your army with the Leader ability can be attached to a TERMINATOR SQUAD, it can also be attached to this unit."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Imperium",
@@ -19323,7 +19429,12 @@
           "Text": "This unit can only be selected as the target of a ranged attack if the attacking model is within 12\"."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Grenades",
@@ -19636,7 +19747,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Imperium",
@@ -19975,7 +20091,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -20327,7 +20448,12 @@
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Imperium",
         "Vehicle",
@@ -21868,10 +21994,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Sentry Programming",
-          "Text": "(Once per phase, per unit)\nYou can target this unit with the Fire Overwatch stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
-        },
-        {
           "Title": "Sentry Programming (Once per phase, per unit)",
           "Text": "You can target this unit with the Fire Overwatch stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
         }
@@ -22337,10 +22459,6 @@
         {
           "Title": "Vengeance of the Omnissiah",
           "Text": "If a friendly Adeptus Astartes Vehicle model is destroyed within 12\" of this model, until the end of the battle, this model’s Omnissian power axe has an\nAttacks characteristic of 7."
-        },
-        {
-          "Title": "Conversion (conversion beamer)",
-          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
       ],
       "LeaderInfo": {
@@ -22355,6 +22473,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 5, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -22365,7 +22487,6 @@
         "Techmarine"
       ],
       "CoreAbilities": [
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -23012,7 +23133,12 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -23393,7 +23519,12 @@
           "Text": "If one model in this unit is destroyed, the remaining model in this unit is also destroyed."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Imperium",
@@ -23733,7 +23864,12 @@
           "Text": "If this model starts the game in Hover mode and in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Titanic",
@@ -25104,7 +25240,12 @@
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Smoke",
@@ -25662,10 +25803,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Pinning Bombardment",
-          "Text": "In your Shooting phase, when this unit has shot, select one enemy INFANTRY unit hit by Whirlwind Vengeance Launcher attacks. That enemy unit makes a battle-shock roll."
-        },
         {
           "Title": "Punishing Bombardment",
           "Text": "In your Shooting phase, when this unit has shot, select one enemy INFANTRY unit hit by Whirlwind Vengeance Launcher attacks. That enemy unit makes a battle-shock roll."
@@ -28414,10 +28551,6 @@
         {
           "Title": "Armoured Spearhead",
           "Text": "This unit’s ranged attacks can re-roll one:\n- Hit roll.\n- Wound roll.\n- Damage roll."
-        },
-        {
-          "Title": "Damaged: 1-5 wounds remaining",
-          "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -29249,10 +29382,6 @@
         {
           "Title": "Sunderer of Fortresses",
           "Text": "This unit’s ranged attacks that:\n- Target a VEHICLE unit have +1 S and D.\n- Target a FORTIFICATION unit have +2 S and D."
-        },
-        {
-          "Title": "Damaged: 1-6 wounds remaining",
-          "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [

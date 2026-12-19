@@ -16,6 +16,8 @@ public class WDatasheet
     public List<WProfile> Profiles { get; } = new();
     public string? Invulnerable { get; set; }
     public List<WWeapon> Weapons { get; } = new();
+    public bool HasCompleteAbilities { get; set; }
+    public List<string> ArmyAbilities { get; } = new();
     public List<string> CoreAbilities { get; } = new();
     public Dictionary<string, string> Abilities { get; } = new(StringComparer.OrdinalIgnoreCase);
     public List<WModelRange> Composition { get; } = new();
@@ -100,16 +102,21 @@ public static class WahapediaPages
             var value = row.QuerySelector(".dsCoreArmyValue");
             if (label.StartsWith("CORE", StringComparison.OrdinalIgnoreCase) && value != null)
                 sheet.CoreAbilities.AddRange(Text(value).Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries));
+            if ((label.StartsWith("ARMY", StringComparison.OrdinalIgnoreCase) || label.StartsWith("FACTION", StringComparison.OrdinalIgnoreCase)) && value != null)
+                sheet.ArmyAbilities.AddRange(Text(value).Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries));
         }
 
+        var parsedAbilities = true;
+        var abilitySection = false;
         foreach (var (header, content) in Sections(frame))
         {
             switch (header)
             {
                 case "ABILITIES":
                 case "WARGEAR ABILITIES":
+                    abilitySection = true;
                     foreach (var ability in content.SelectMany(c => c.Matches(".dsAbility") ? new[] { c } : c.QuerySelectorAll(".dsAbility").ToArray()))
-                        AddNamedAbility(sheet, ability);
+                        parsedAbilities &= AddNamedAbility(sheet, ability);
                     break;
                 case "UNIT COMPOSITION":
                     ParseComposition(sheet, content);
@@ -127,6 +134,7 @@ public static class WahapediaPages
             }
         }
 
+        sheet.HasCompleteAbilities = abilitySection && parsedAbilities && frame.QuerySelector("table.dsCoreArmy") != null;
         var unitKeywords = frame.QuerySelectorAll("div").FirstOrDefault(d => d.ClassName?.StartsWith("dsLeft") == true && d.ClassName.Contains("olKW"));
         if (unitKeywords != null)
         {
@@ -153,14 +161,20 @@ public static class WahapediaPages
         }
     }
 
-    private static void AddNamedAbility(WDatasheet sheet, IElement ability)
+    private static bool AddNamedAbility(WDatasheet sheet, IElement ability)
     {
         var bold = ability.QuerySelector("b");
         var text = Text(ability);
         if (bold == null || !Text(bold).EndsWith(':'))
-            return;
+            return false;
         var name = Text(bold).TrimEnd(':').Trim();
-        sheet.Abilities[name] = StripNotes(text[(text.IndexOf(':') + 1)..].Trim());
+        var body = StripNotes(text[(text.IndexOf(':') + 1)..].Trim());
+        if (body.Length == 0)
+            return false;
+        if (sheet.Abilities.TryGetValue(name, out var prior) && prior != body)
+            body = prior + "\n\n" + body;
+        sheet.Abilities[name] = body;
+        return true;
     }
 
     private static void ParseComposition(WDatasheet sheet, List<IElement> content)

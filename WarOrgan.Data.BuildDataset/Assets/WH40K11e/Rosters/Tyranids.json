@@ -1911,10 +1911,6 @@
         {
           "Title": "Paroxysm (Psychic)",
           "Text": "At the start of the Fight phase, you can select one enemy unit within 12\" of and visible to this model and roll one D6: on a 1, this PSYKER suffers D3 mortal wounds; on a 2+, until the end of the phase, subtract 1 from the Attacks characteristic of weapons equipped by models in that unit."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -5710,10 +5706,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -6663,10 +6655,6 @@
         {
           "Title": "Neuroloids",
           "Text": "In your Command phase, you can select up to two friendly TYRANIDS units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\nDesigner’s Note: Place a Neuroloid token next to each selected unit to remind you."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -9070,10 +9058,6 @@
         {
           "Title": "Damaged: 1-5 Wounds Remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -9317,10 +9301,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Malign Presence (Aura)",

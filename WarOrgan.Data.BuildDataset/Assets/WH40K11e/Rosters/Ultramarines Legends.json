@@ -240,6 +240,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Chaplain Cassius – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -613,6 +617,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Sergeant Chronus – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -797,6 +805,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Sergeant Telion – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -1039,7 +1051,12 @@
           "Text": "Weapons equipped by models in this unit are have the [DEVASTATING WOUNDS] ability when targeting TYRANIDS units."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Grenades",

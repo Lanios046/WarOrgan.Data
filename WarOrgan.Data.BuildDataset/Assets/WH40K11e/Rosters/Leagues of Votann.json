@@ -290,10 +290,6 @@
         {
           "Title": "Relentless Avalanche",
           "Text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -1024,10 +1020,6 @@
           "Text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, that enemy unit cannot have the Benefit of Cover."
         },
         {
-          "Title": "Conversion (SP conversion beamer)",
-          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
-        },
-        {
           "Title": "Conversion",
           "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         }
@@ -1308,10 +1300,6 @@
         {
           "Title": "Unhinged Vengeance",
           "Text": "In your opponent’s Shooting phase, when an enemy unit has shot, if this model lost one or more wounds as a result of those attacks, this unit can make a surge move of up to D6+2\"."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -3908,16 +3896,8 @@
           "Text": "This model has a transport capacity of 14 LEAGUES OF VOTANN INFANTRY models. Each EXOARMOUR, EXOFRAME or IRONKIN STEELJACKS model takes up the space of 2 models. It cannot transport ARTILLERY models."
         },
         {
-          "Title": "Firebase Control (Aura)",
-          "Text": "While a friendly LEAGUES OF VOTANN INFANTRY unit is wholly within 6\" of this TRANSPORT, ranged weapons equipped by models in that INFANTRY unit have the [SUSTAINED HITS 1] ability."
-        },
-        {
           "Title": "Pan spectral scanner",
           "Text": "Each time a model in the bearer's unit makes a ranged attack, re-roll a Hit roll of 1."
-        },
-        {
-          "Title": "Conversion (SP heavy conversion beamer)",
-          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified successful Hit roll of 4+ scores a Critical Hit."
         },
         {
           "Title": "Conversion",
@@ -5747,10 +5727,6 @@
           "Text": "This model has a transport capacity of 5 HERNKYN YAEGIR models.\n\nAt the start of the Declare Battle Formations step, you can select one HERNKYN YAEGIR unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this TRANSPORT; the other can start the battle embarked within another TRANSPORT, or it can be deployed as a separate unit."
         },
         {
-          "Title": "Firebase Control (Aura)",
-          "Text": "While a friendly LEAGUES OF VOTANN INFANTRY unit is wholly within 6\" of this TRANSPORT, ranged weapons equipped by models in that INFANTRY unit have the [SUSTAINED HITS 1] ability."
-        },
-        {
           "Title": "Smoke Launcher",
           "Text": "The bearer has the SMOKE keyword."
         }
@@ -6385,10 +6361,6 @@
         {
           "Title": "Teleport crest",
           "Text": "While the bearer is leading a unit, models in that unit have the Deep Strike ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -6854,10 +6826,6 @@
         {
           "Title": "Transport",
           "Text": "This model has a transport capacity of 6 LEAGUES OF VOTANN INFANTRY models. It cannot transport ARTILLERY, EXOARMOUR, EXOFRAME or IRONKIN STEELJACKS models.\n\nAt the start of the Declare Battle Formations step, you can select one HEARTHKYN WARRIORS unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this TRANSPORT; the other can start the battle embarked within another TRANSPORT, or it can be deployed as a separate unit."
-        },
-        {
-          "Title": "Firebase Control (Aura)",
-          "Text": "While a friendly LEAGUES OF VOTANN INFANTRY unit is wholly within 6\" of this TRANSPORT, ranged weapons equipped by models in that INFANTRY unit have the [SUSTAINED HITS 1] ability."
         }
       ],
       "Infos": [
@@ -6882,8 +6850,7 @@
         "Frame"
       ],
       "CoreAbilities": [
-        "Deadly Demise 1",
-        "Scouts 6\""
+        "Deadly Demise 1"
       ],
       "FactionKeywords": [
         "Leagues of Votann"
@@ -7235,10 +7202,6 @@
         {
           "Title": "Rampart crest",
           "Text": "While the bearer is leading a unit, models in that unit have a 5+ invulnerable save."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {

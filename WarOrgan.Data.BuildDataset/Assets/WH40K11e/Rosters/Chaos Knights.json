@@ -54,14 +54,6 @@
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
         },
         {
-          "Title": "Conversion (twin conversion beam cannon)",
-          "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Conversion",
           "Text": "Each time an attack is made with this weapon, if the target is more than 24\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         }
@@ -89,7 +81,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise 2D6"
       ],
       "FactionKeywords": [
@@ -376,10 +367,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -409,7 +396,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise 2D6"
       ],
       "FactionKeywords": [
@@ -721,10 +707,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -750,8 +732,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -995,10 +976,6 @@
         {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1024,8 +1001,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -1338,10 +1314,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1367,8 +1339,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -1579,10 +1550,6 @@
         {
           "Title": "Damaged: 1-10 wounds remaining",
           "Text": "While this model has 1-10 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1608,8 +1575,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -1839,10 +1805,6 @@
         {
           "Title": "Damaged: 1-9 Wounds Remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1873,8 +1835,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -2229,10 +2190,6 @@
         {
           "Title": "Damaged: 1-9 wounds remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2263,8 +2220,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6",
-        "Super-Heavy Walker"
+        "Deadly Demise D6"
       ],
       "FactionKeywords": [
         "Chaos Knights"
@@ -2606,10 +2562,6 @@
         {
           "Title": "Damaged: 1-9 wounds remaining",
           "Text": "While this model has 1-9 wounds remaining, subtract 5 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2636,7 +2588,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6"
       ],
       "FactionKeywords": [
@@ -2908,10 +2859,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2941,7 +2888,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6"
       ],
       "FactionKeywords": [
@@ -3403,10 +3349,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -3440,7 +3382,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6"
       ],
       "FactionKeywords": [
@@ -4005,10 +3946,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -4034,7 +3971,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6"
       ],
       "FactionKeywords": [
@@ -4322,10 +4258,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -4351,7 +4283,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6"
       ],
       "FactionKeywords": [
@@ -4645,10 +4576,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -4677,7 +4604,6 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Super-Heavy Walker",
         "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
@@ -6422,10 +6348,6 @@
         {
           "Title": "*Invulnerable Save",
           "Text": "This model has a 5+ invulnerable save against ranged attacks."
-        },
-        {
-          "Title": "Conversion (conversion beam cannon)",
-          "Text": "Each time an attack made with this weapon targets an enemy unit that is not within 12\", an unmodified Hit roll of 4+ scores a Critical Hit."
         },
         {
           "Title": "Conversion",

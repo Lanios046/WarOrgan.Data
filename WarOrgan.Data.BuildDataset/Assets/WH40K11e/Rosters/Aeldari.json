@@ -296,10 +296,6 @@
         {
           "Title": "Aspect Training",
           "Text": "- While this model is leading a Howling Banshees unit, it has the Fights First ability.\n- While this model is leading a Striking Scorpions unit, it has the Infiltrators, Scouts 7\" and Stealth abilities."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -780,10 +776,6 @@
         {
           "Title": "Indomitable Strength of Will",
           "Text": "While this model is leading a unit, each time you spend a Battle Focus token to enable that unit to perform an Agile Manoeuvre, roll one D6: on a 3+, you gain 1 Battle Focus token."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3096,7 +3088,7 @@
             "DisplayName": "Channeler stones",
             "Cost": 0,
             "GrantsAbilities": [
-              "Channeler stones"
+              "Channeller Stones"
             ]
           },
           {
@@ -3131,7 +3123,7 @@
           "Text": "At the start of the battle, select one unit from your opponent’s army. Weapons equipped by models in this unit have the [LETHAL HITS] and [PRECISION] abilities while targeting that unit."
         },
         {
-          "Title": "Channeler stones",
+          "Title": "Channeller Stones",
           "Text": "Once per turn, the first time a saving throw is failed for the bearer’s unit, change the Damage characteristic of that attack to 0."
         },
         {
@@ -3141,10 +3133,6 @@
         {
           "Title": "Mistshield",
           "Text": "The bearer has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Channeller Stones",
-          "Text": "Once per turn, the first time a saving throw is failed for the bearer’s unit, change the Damage characteristic of that attack to 0."
         }
       ],
       "Infos": [
@@ -5594,10 +5582,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Doom (Psychic)",
           "Text": "At the end of your Movement phase, select one enemy unit within 18\" of and visible to this model. Until the start of your next Command phase, each time a friendly AELDARI model makes an attack that targets that enemy unit, add 1 to the Wound roll."
         },
@@ -5609,7 +5593,8 @@
       "LeaderInfo": {
         "UnitNames": [
           "GUARDIAN DEFENDERS",
-          "STORM GUARDIANS"
+          "STORM GUARDIANS",
+          "WARLOCK CONCLAVE"
         ],
         "Features": 0,
         "Description": "If this model is not already attached to a unit, you can attach this model to a unit, even if one WARLOCKS unit has already been attached to it.",
@@ -10896,10 +10881,6 @@
         {
           "Title": "Prince of Corsairs",
           "Text": "After both players have deployed their armies, if this unit is on the battlefield (or any TRANSPORT it is embarked within is on the battlefield), select up to three AELDARI units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -12930,8 +12911,7 @@
         "Other Datasheets"
       ],
       "CoreAbilities": [
-        "Invulnerable Save",
-        "Stealth"
+        "Invulnerable Save"
       ],
       "FactionKeywords": [
         "Harlequins"
@@ -19138,14 +19118,6 @@
       ],
       "Infos": [
         {
-          "Title": "Weapon profile: Twin missile launcher – starshot (Ranged)",
-          "Text": "Range 48, A 1, BS 3, S 10, AP -2, D D6\ntwin-linked"
-        },
-        {
-          "Title": "Weapon profile: Twin missile launcher – sunburst (Ranged)",
-          "Text": "Range 48, A D6, BS 3, S 4, AP -1, D 1\nblast, twin-linked"
-        },
-        {
           "Title": "Faction ability",
           "Text": "Battle Focus"
         },
@@ -20303,7 +20275,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -20318,6 +20290,26 @@
                       {
                         "Items": [
                           "starcannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "scatter laser 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "starcannon 2"
                         ]
                       }
                     ]
@@ -20354,6 +20346,30 @@
             "Cost": 10,
             "GrantsWeapons": [
               "heavy wraithcannon"
+            ]
+          },
+          {
+            "Key": "scatter laser 2",
+            "DisplayName": "Scatter Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "scatter laser"
+            ]
+          },
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          },
+          {
+            "Key": "starcannon 2",
+            "DisplayName": "Starcannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "starcannon"
             ]
           }
         ]
@@ -20701,7 +20717,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -20716,6 +20732,26 @@
                       {
                         "Items": [
                           "starcannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "scatter laser 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "starcannon 2"
                         ]
                       }
                     ]
@@ -20740,6 +20776,30 @@
                 "Scope": "Model",
                 "Value": "4+"
               }
+            ]
+          },
+          {
+            "Key": "scatter laser 2",
+            "DisplayName": "Scatter Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "scatter laser"
+            ]
+          },
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          },
+          {
+            "Key": "starcannon 2",
+            "DisplayName": "Starcannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "starcannon"
             ]
           }
         ]
@@ -21036,7 +21096,7 @@
                 "InitialWargear": [
                   "wraithbone fists",
                   "shuriken catapult",
-                  "shuriken catapult"
+                  "shuriken catapult 2"
                 ],
                 "Options": [
                   {
@@ -21051,7 +21111,7 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
                     "Replaces": [
                       "shuriken catapult"
                     ],
@@ -21064,7 +21124,20 @@
                     ]
                   },
                   {
-                    "Max": 2,
+                    "Max": 1,
+                    "Replaces": [
+                      "shuriken catapult 2"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "flamer 2"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
                     "Options": [
                       {
                         "Items": [
@@ -21093,13 +21166,101 @@
                         ]
                       }
                     ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "aeldari missile launcher 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "bright lance 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "scatter laser 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shuriken cannon 2"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "starcannon 2"
+                        ]
+                      }
+                    ]
                   }
                 ]
               }
             ]
           }
         ],
-        "WargearDefinitions": []
+        "WargearDefinitions": [
+          {
+            "Key": "shuriken catapult 2",
+            "DisplayName": "Shuriken Catapult",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken catapult"
+            ]
+          },
+          {
+            "Key": "flamer 2",
+            "DisplayName": "Flamer",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "flamer"
+            ]
+          },
+          {
+            "Key": "aeldari missile launcher 2",
+            "DisplayName": "Aeldari Missile Launcher",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "aeldari missile launcher - starshot",
+              "aeldari missile launcher - sunburst"
+            ]
+          },
+          {
+            "Key": "bright lance 2",
+            "DisplayName": "Bright Lance",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "bright lance"
+            ]
+          },
+          {
+            "Key": "scatter laser 2",
+            "DisplayName": "Scatter Laser",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "scatter laser"
+            ]
+          },
+          {
+            "Key": "shuriken cannon 2",
+            "DisplayName": "Shuriken Cannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "shuriken cannon"
+            ]
+          },
+          {
+            "Key": "starcannon 2",
+            "DisplayName": "Starcannon",
+            "Cost": 0,
+            "GrantsWeapons": [
+              "starcannon"
+            ]
+          }
+        ]
       },
       "UnitAbilities": [
         {
@@ -21112,14 +21273,6 @@
         }
       ],
       "Infos": [
-        {
-          "Title": "Weapon profile: Missile launcher – starshot (Ranged)",
-          "Text": "Range 48, A 1, BS 4, S 10, AP -2, D D6\n"
-        },
-        {
-          "Title": "Weapon profile: Missile launcher – sunburst (Ranged)",
-          "Text": "Range 48, A D6, BS 4, S 4, AP -1, D 1\nblast"
-        },
         {
           "Title": "Wargear options",
           "Text": "Each of this model's shuriken catapults can be replaced with 1 flamer.\nThis model can be equipped with 1 ghostglaive.\nThis model can be equipped with up to two of the following:\n- 1 missile launcher\n- 1 bright lance\n- 1 scatter laser\n- 1 shuriken cannon\n- 1 starcannon"

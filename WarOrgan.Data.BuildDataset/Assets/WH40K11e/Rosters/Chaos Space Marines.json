@@ -42,10 +42,6 @@
           "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
@@ -413,22 +409,6 @@
         {
           "Title": "Howling Horde",
           "Text": "In your opponent's Shooting phase, when an enemy unit has shot, if a model from this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6\"."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -1015,22 +995,6 @@
         {
           "Title": "Dark Blessing",
           "Text": "Once per battle, at the start of your opponent's Shooting phase, this model can use this ability. If it does, until the end of the phase, this model's unit has the Stealth ability."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         },
         {
           "Title": "Chaos icon",
@@ -1714,22 +1678,6 @@
         {
           "Title": "Damaged: 1-5 wounds remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -2200,26 +2148,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2697,26 +2625,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3187,26 +3095,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3683,22 +3571,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -4205,22 +4077,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -4710,22 +4566,6 @@
         {
           "Title": "Transport",
           "Text": "This model has a transport capacity of 12 HERETIC ASTARTES INFANTRY MODELS. IT CANNOT TRANSPORT TERMINATOR, JUMP PACK, MUTILATORS, OBLITERATORS OR POSSESSED models."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -5097,22 +4937,6 @@
         {
           "Title": "Mind-breaking Mutations (Aura)",
           "Text": "While an enemy unit (excluding VEHICLE units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -5678,22 +5502,6 @@
         {
           "Title": "Dark Blessing",
           "Text": "Once per battle, at the start of your opponent's Shooting phase, this model can use this ability. If it does, until the end of the phase, this model's unit has the Stealth ability."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -6234,22 +6042,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -7000,22 +6792,6 @@
           "Text": "Once per battle, at the start of your opponent's Shooting phase, this model can use this ability. If it does, until the end of the phase, this model's unit has the Stealth ability."
         },
         {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "Chaos icon",
           "Text": "Each time the bearer’s unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test."
         }
@@ -7525,22 +7301,6 @@
         {
           "Title": "Cursed Flames",
           "Text": "In your Shooting phase, after this model has shot, select one enemy INFANTRY unit hit by one or more of those attacks. That unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -8036,22 +7796,6 @@
         {
           "Title": "Dark Blessing",
           "Text": "Once per battle, at the start of your opponent's Shooting phase, this model can use this ability. If it does, until the end of the phase, this model's unit has the Stealth ability."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -8272,10 +8016,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Agent of Discord (Aura)",
-          "Text": "Once per turn, when your opponent targets a unit from their army within 12” of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that stratagem by 1CP."
         },
         {
           "Title": "Guns Blazing",
@@ -8673,22 +8413,6 @@
         {
           "Title": "Malign Sacrifice",
           "Text": "At the start of the Fight phase, if this unit contains one or more Dark Disciple models, you can select one of those models and one enemy unit within Engagement Range of this unit, then roll one D6: on a 2-5, that enemy unit suffers 1 mortal wound; on a 6, that enemy unit suffers D3 mortal wounds. That Dark Disciple model is then destroyed."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -9136,22 +8860,6 @@
         {
           "Title": "Chaos icon",
           "Text": "Each time the bearer’s unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -9808,22 +9516,6 @@
         {
           "Title": "Damaged: 1-6 wounds remaining",
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -10822,22 +10514,6 @@
         {
           "Title": "Bestial Raiders",
           "Text": "If this unit starts the game in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. If this unit is in Strategic Reserves, for the purposes of setting up this unit on the battlefield, treat the current battle round number as being one higher than it actually is."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -11394,22 +11070,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -11682,10 +11342,6 @@
         {
           "Title": "Herald of the Apocalypse (Aura)",
           "Text": "While an enemy unit is within 6\" of this model, in the Battle-shock step of your opponent’s Command phase, if that enemy unit is below its Starting Strength, it must take a Battle-shock test. This ability cannot cause a unit to take two Battle-shock tests in the same phase."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -12168,22 +11824,6 @@
         {
           "Title": "Stabilisation Talons",
           "Text": "Each time a model in this unit makes an attack with a ranged weapon, you can ignore any or all modifiers to the Hit roll and any or all modifiers to the Ballistic Skill characteristic of that weapon."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -13038,22 +12678,6 @@
         {
           "Title": "Devoted to Destruction",
           "Text": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -13712,22 +13336,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -14087,10 +13695,6 @@
           "Text": "Add 3 to the Attacks characteristic of its infernal cannon."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Daemonic Allegiance",
           "Text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below."
         }
@@ -14440,10 +14044,6 @@
           "Text": "Add 3 to the Attacks characteristic of its infernal cannon."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Daemonic Allegiance",
           "Text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the characteristic modifier stated for that keyword below."
         }
@@ -14669,10 +14269,6 @@
         {
           "Title": "Hamadrya’s Knowledge (Psychic)",
           "Text": "Once per battle round, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this model’s unit, if this model’s unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to D3+3\"."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -15658,10 +15254,6 @@
         {
           "Title": "Architect of Ruin",
           "Text": "At the start of the battle, select one unit in your opponent’s army to be this model’s hated foe. Each time this model makes an attack that targets its hated foe, you can re-roll the Wound roll. Each time this model’s hated foe is destroyed, you can select a new unit from your opponent’s army to be its hated foe."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -16240,22 +15832,6 @@
         {
           "Title": "Veterans of the Long War",
           "Text": "Each time a model in this unit targets an enemy unit with a melee attack, re-roll a Wound roll of 1. If that enemy unit is within range of an objective marker, you can re-roll the Wound roll instead."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         },
         {
           "Title": "Chaos icon",
@@ -17131,26 +16707,6 @@
         {
           "Title": "Spirit Thief",
           "Text": "At the start of your Shooting phase, select one visible enemy VEHICLE unit. Until the end of the phase, each time a friendly HERETIC ASTARTES model makes an attack that targets that unit, re-roll a Wound roll of 1."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -17612,22 +17168,6 @@
         {
           "Title": "Trophy Taker",
           "Text": "Each time this model destroys an enemy CHARACTER model, you gain 1CP."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -17934,22 +17474,6 @@
         {
           "Title": "Sacrificial Dagger",
           "Text": "Once per phase, when this model is selected to shoot or fight, it can use this ability. If it does, this model’s unit suffers 1 mortal wound and, until the end of the phase, each time this model makes a Psychic Attack, add 1 to the Hit roll and add 1 to the Wound roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -19017,22 +18541,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -19380,22 +18888,6 @@
         {
           "Title": "Crushing Charge",
           "Text": "You can re-roll charge rolls made for this unit, and each time this unit makes a Charge move, select one enemy unit and roll one D6 for each model in this unit that is within Engagement Range of that unit: for each 4+, that enemy unit suffers D3 mortal wounds."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -19913,22 +19405,6 @@
         {
           "Title": "Voice eater",
           "Text": "Enemy units (excluding MONSTERS and VEHICLES) cannot be targeted with Stratagems while they are within Engagement Range of the bearer’s unit."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -20742,22 +20218,6 @@
         {
           "Title": "Fortification",
           "Text": "While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol weapon, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -21407,26 +20867,6 @@
           "Text": "Models in this unit have a 5+ invulnerable save."
         },
         {
-          "Title": "Warp Rift Firepower",
-          "Text": "(Once per battle, per unit): In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE]."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "Warp Rift Firepower (Once per battle, per unit)",
           "Text": "In your shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit's ranged attacks have [INDIRECT FIRE]."
         }
@@ -21845,7 +21285,7 @@
             "DisplayName": "Icon of Despair",
             "Cost": 0,
             "GrantsAbilities": [
-              "Icon of Despair"
+              "Icon of Despair (Aura)"
             ]
           },
           {
@@ -21859,10 +21299,6 @@
         {
           "Title": "Infused with the Blessings of Nurgle",
           "Text": "In your Shooting phase, each time this unit is selected to shoot, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is Afflicted."
-        },
-        {
-          "Title": "Icon of Despair",
-          "Text": "While an enemy unit is within 6\" of the bearer, worsen the Leadership characteristic of models in that unit by 1."
         },
         {
           "Title": "Icon of Despair (Aura)",
@@ -22569,22 +22005,6 @@
           "Text": "Once per battle, when this unit makes a Dark Pact, until the end of the phase, weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability."
         },
         {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "Chaos icon",
           "Text": "Each time the bearer’s unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test."
         }
@@ -23009,22 +22429,6 @@
         {
           "Title": "Terrifying Assault",
           "Text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -23721,22 +23125,6 @@
         {
           "Title": "Attached Unit",
           "Text": "If a CHARACTER UNIT FROM YOUR ARMY WITH THE LEADER ABILITY CAN BE ATTACHED TO A LEGIONARIES unit, it can be attached to this unit instead."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -24210,26 +23598,6 @@
         {
           "Title": "Raider's Due",
           "Text": "When this unit declares a charge, If an enemy unit within range of an objective is within 12\" of this unit, you can use this ability. If you do:\n- This unit can re-roll that charge roll.\n- This unit must end that charge move engaged with one or more of those enemy units."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -25173,22 +24541,6 @@
         {
           "Title": "Gift of Chaos (Psychic)",
           "Text": "Each time this model is selected to shoot or fight, after resolving its attacks, select one enemy unit hit by one or more of those attacks that had the [PSYCHIC] ability. That unit must take a Leadership test: if that test is failed, that unit suffers D3 mortal wounds."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -25594,22 +24946,6 @@
         {
           "Title": "Chaos Familiar",
           "Text": "Once per battle, when an attack is allocated to the bearer, you can change the Damage characteristic to 0."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {
@@ -26094,22 +25430,6 @@
         {
           "Title": "Twisted Defence Force",
           "Text": "While this unit is within range of an objective, this unit has +1 Sv against ranged attacks."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -26660,10 +25980,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -26999,22 +26315,6 @@
         {
           "Title": "Soul Eater",
           "Text": "At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -27351,22 +26651,6 @@
         {
           "Title": "Warp Strike",
           "Text": "At the end of the Fight phase, if this unit destroyed one or more enemy units this phase and is not within Engagement Range of one or more enemy units, you can remove this unit from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -27661,22 +26945,6 @@
         {
           "Title": "Enrage Machine Spirits",
           "Text": "At the end of your Movement phase, select one enemy VEHICLE unit within 12\" of this model. That unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "LeaderInfo": {

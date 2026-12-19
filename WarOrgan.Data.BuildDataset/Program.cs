@@ -3,7 +3,7 @@ using WarOrgan.Data.BuildDataset.Validation;
 using WarOrgan.Model.DataSet;
 
 var defaultDatasetId = "Lanios-WH40K11e";
-var defaultVersion = new Version(1, 6, 7, 5);
+var defaultVersion = new Version(1, 6, 9, 0);
 var defaultBuildDirectory = AppContext.BaseDirectory;
 
 var datasetInfo = new DataSetInfo(
@@ -24,8 +24,8 @@ try
         .AddRosters(rostersFolder)
         .NormalizeRuleText()
         .IncludeReadme(assetsFolder)
+        .UseDatasheetCategories("Aeldari")
         .Validate()
-        .ApplyFactionCategories()
         .PublishToZipArchive(outputFolder);
 }
 catch (Exception ex)

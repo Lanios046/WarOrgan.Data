@@ -763,26 +763,6 @@
           "Text": "Each time this model makes an attack that targets an enemy unit that is Battle-shocked, add 1 to the Wound roll."
         },
         {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
-        },
-        {
           "Title": "DAEMONIC ALLEGIANCE",
           "Text": "When you select this model to include in your army, you must select one of the following keywords for it to gain:\n- KHORNE\n- TZEENTCH\n- NURGLE\n- SLAANESH"
         }
@@ -1195,14 +1175,6 @@
         {
           "Title": "Symphony of Pain (Psychic)",
           "Text": "At the end of your Movement phase, you can select one enemy unit that is Battle-shocked and within 12\" of this model. Until the end of the turn, each time a SLAANESH LEGIONES DAEMONICA model from your army makes an attack that targets that enemy unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "LeaderInfo": {
@@ -1401,10 +1373,6 @@
         {
           "Title": "Pouncing Leap",
           "Text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n- That use is -1 CP.\n- That use does not prevent any uses of that stratagem on other units this phase."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "Infos": [
@@ -1600,10 +1568,6 @@
         {
           "Title": "Bounding Assault",
           "Text": "Each time this unit ends a Charge move, until the end of the turn, Pox Rider plagueswords equipped by models in this unit have the [LANCE] ability."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         },
         {
           "Title": "Daemonic Icon",
@@ -2426,8 +2390,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -2564,10 +2527,6 @@
         {
           "Title": "Damaged: 1-7 wounds remaining",
           "Text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
         }
       ],
       "Infos": [

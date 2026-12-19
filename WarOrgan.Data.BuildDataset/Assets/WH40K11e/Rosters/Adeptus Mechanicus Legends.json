@@ -116,10 +116,6 @@
           "Text": "You can target this unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase. When doing so, if there are one or more friendly ADEPTUS TITANICUS units on the battlefield, you can re-roll the subsequent charge roll."
         },
         {
-          "Title": "Secutarii",
-          "Text": "If a model from your army with the Leader ability can be attached to a SKITARII VANGUARD unit, it can be attached to this unit instead."
-        },
-        {
           "Title": "Enhanced data-tether",
           "Text": "Each time you select the bearer’s unit as the target of a Stratagem, roll one D6: on a 5+, you gain 1CP"
         },

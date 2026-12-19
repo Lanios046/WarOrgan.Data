@@ -191,10 +191,6 @@
           "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         },
         {
-          "Title": "Conversion (conversion beam cannon)",
-          "Text": "Each time an attack is made with this weapon, if the target is more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
-        },
-        {
           "Title": "Conversion",
           "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         },
@@ -3707,22 +3703,6 @@
           "Text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
         },
         {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "ATTACHED UNIT",
           "Text": "If a Character unit from your army with the Leader ability can be attached to a Cultist Mob, it can be attached to this unit instead."
         }
@@ -4188,10 +4168,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Conversion (decimator conversion beamer)",
-          "Text": "Each time an attack made with this weapon targets a unit more than 12\" from the bearer, an unmodified successful Hit roll of 4+ scores a Critical Hit."
         },
         {
           "Title": "Conversion",
@@ -6392,22 +6368,6 @@
         {
           "Title": "Servants of the Abyss",
           "Text": "If a unit from your army with the Leader ability can be attached to a CULTIST MOB, it can be attached to this unit instead."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -7077,26 +7037,6 @@
           "Text": "Each time you target this unit with the Fire Overwatch Stratagem, while resolving that Stratagem, hits are scored on unmodified Hit rolls of 5+."
         },
         {
-          "Title": "Transport",
-          "Text": "For the purposes of embarking within TRANSPORTS, each Renegade Heavy Weapons Team model counts as two models."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "HEAVY WEAPONS TEAM",
           "Text": "For the purposes of embarking within Transports, each Renegade Heavy Weapons Team model counts as two models."
         }
@@ -7523,22 +7463,6 @@
         {
           "Title": "Beastmaster",
           "Text": "While this unit contains an Ogryn Pack Master model, you can re-roll Charge rolls made for this unit, and each time a Chaos Mauler Hound model in this unit makes an attack, re-roll a Hit roll of 1."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
         }
       ],
       "Infos": [
@@ -7773,26 +7697,6 @@
           "Text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 4+, do not remove it from play; that destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play."
         },
         {
-          "Title": "Transport",
-          "Text": "For the purposes of embarking within TRANSPORTS, each Renegade Ogryn Brute model counts as one TERMINATOR model."
-        },
-        {
-          "Title": "Khorne",
-          "Text": "Add 2 to the Strength characteristic of this model's hellforged weapons."
-        },
-        {
-          "Title": "Nurgle",
-          "Text": "Add 1 to this model's Toughness characteristic."
-        },
-        {
-          "Title": "Slaanesh",
-          "Text": "Add 2\" to this model's Move characteristic."
-        },
-        {
-          "Title": "Tzeentch",
-          "Text": "Add 3 to the Attacks characteristic of this model's infernal cannon."
-        },
-        {
           "Title": "OGRYNS",
           "Text": "For the purposes of embarking within Transports, each Renegade Ogryn Brute model counts as one TERMINATOR model."
         }
@@ -7970,10 +7874,6 @@
         {
           "Title": "Wall of Muscle",
           "Text": "Each time an attack is allocated to a model in this unit, subtract 1 from the Damage characteristic of that attack."
-        },
-        {
-          "Title": "Transport",
-          "Text": "For the purposes of embarking within TRANSPORTS, each Renegade Plague Ogryn model counts as one TERMINATOR model."
         },
         {
           "Title": "OGRYNS",

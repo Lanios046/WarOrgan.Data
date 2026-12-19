@@ -50,10 +50,6 @@
           "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "The Blood God’s Favour",
           "Text": "Each time you make a Blessings of Khorne roll, if this model is on the battlefield, you can re-roll up to six of the D6 rolled."
         },
@@ -2425,10 +2421,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2652,10 +2644,6 @@
         {
           "Title": "Swooping Predator",
           "Text": "Each time this model ends a Normal move, you can select one enemy unit that it moved over during that move and roll six D6: for each 4+, that enemy unit suffers 1 mortal wound."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2991,10 +2979,6 @@
         {
           "Title": "Damaged: 1-6 wounds remaining",
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Terror of Khorne",
-          "Text": "At the start of the Fight phase, you can select one enemy unit engaged with this unit. That enemy unit makes a battle‑shock roll, with -1 to that battle‑shock roll. You cannot select the same enemy unit for this effect more than once per phase."
         }
       ],
       "Infos": [
@@ -3532,10 +3516,6 @@
         {
           "Title": "Beacons of Rage (Aura)",
           "Text": "While a friendly WORLD EATERS unit is within 6\" of this unit, each time a model in that unit makes a melee attack that targets a unit (excluding MONSTERS and VEHICLES), add 1 to the Hit roll. If that attack targets a unit (excluding MONSTERS and VEHICLES) that is Below Half-strength, add 1 to the Wound roll as well."
-        },
-        {
-          "Title": "Brazen Fury",
-          "Text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6\". That surge move is a Brazen Fury move."
         }
       ],
       "Infos": [
@@ -3728,10 +3708,6 @@
         {
           "Title": "Rend and Tear",
           "Text": "Each time a model in this unit makes a melee attack that targets a MONSTER or VEHICLE unit, until the end of the phase, improve the Damage characteristic of that attack by 1."
-        },
-        {
-          "Title": "Brazen Fury",
-          "Text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6\". That surge move is a Brazen Fury move."
         }
       ],
       "Infos": [
@@ -3949,10 +3925,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Terror of Khorne",
-          "Text": "At the start of the Fight phase, you can select one enemy unit engaged with this unit. That enemy unit makes a battle‑shock roll, with -1 to that battle‑shock roll. You cannot select the same enemy unit for this effect more than once per phase."
         }
       ],
       "Infos": [
@@ -4580,10 +4552,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Frenzy",
-          "Text": "(Once per turn, per unit) In the Fight phase, when an enemy unit targets this unit, after that unit has resolved its attacks, you can use this ability. If you do, this unit is eligible to fight (even if it has already fought this phase) and must be selected to fight next."
-        },
-        {
           "Title": "Devoted to Destruction",
           "Text": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons."
         },
@@ -5143,10 +5111,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Terror of Khorne",
-          "Text": "At the start of the Fight phase, you can select one enemy unit engaged with this unit. That enemy unit makes a battle‑shock roll, with -1 to that battle‑shock roll. You cannot select the same enemy unit for this effect more than once per phase."
         }
       ],
       "Infos": [
@@ -6094,10 +6058,6 @@
           "Text": "While this model has 1-8 wounds remaining, subtract 4 from this model’s Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Terror of Khorne",
-          "Text": "At the start of the Fight phase, you can select one enemy unit engaged with this unit. That enemy unit makes a battle‑shock roll, with -1 to that battle‑shock roll. You cannot select the same enemy unit for this effect more than once per phase."
-        },
-        {
           "Title": "Super-heavy War Engine",
           "Text": "Each time this model makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and sections of terrain features that are 4\" or less in height. When doing so it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them. It can also move through sections of terrain features that are more than 4\" in height, but if it does, after it has moved, roll one D6: on a roll of 1, this model is Battle-shocked."
         }
@@ -6129,8 +6089,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deadly Demise D6+2",
-        "Super-Heavy Walker"
+        "Deadly Demise D6+2"
       ],
       "FactionKeywords": [
         "World Eaters"
@@ -6467,10 +6426,6 @@
           "Text": "At the end of your Charge phase, if this unit is on the battlefield, is unengaged, and contains a bodyguard model, this unit makes a leadership roll:\n- If that leadership roll is failed, one bodyguard model in this unit is destroyed."
         },
         {
-          "Title": "Berserker Frenzy",
-          "Text": "The first time this model is destroyed, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining."
-        },
-        {
           "Title": "Berzerker Frenzy",
           "Text": "The first time this model is destroyed, at the end of the phase, roll one D6: on a 2+, set this model back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with 3 wounds remaining."
         }
@@ -6708,10 +6663,6 @@
         {
           "Title": "Bloody Stampede",
           "Text": "Each time this model's unit ends a Charge move, select one enemy unit within Engagement Range of this model, then roll one D6: on a 2-3, that enemy unit suffers 1 mortal wound; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -6952,10 +6903,6 @@
         {
           "Title": "Crush All Who Stand Before Us",
           "Text": "Each time this model's unit is selected to fight, you can use this ability. When determining which models in this unit are eligible to fight, any models in it that are within 3\" of one or more enemy models are eligible to fight. When resolving those attacks, such models can target one of those enemy units that is within 3\" of them and within Engagement Range of their unit."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -7429,10 +7376,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Terror of Khorne",
-          "Text": "At the start of the Fight phase, you can select one enemy unit engaged with this unit. That enemy unit makes a battle‑shock roll, with -1 to that battle‑shock roll. You cannot select the same enemy unit for this effect more than once per phase."
         }
       ],
       "Infos": [

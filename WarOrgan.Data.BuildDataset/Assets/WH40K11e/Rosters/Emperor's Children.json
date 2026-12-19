@@ -1357,10 +1357,6 @@
         {
           "Title": "Ecstatic Death",
           "Text": "If this model is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 2+, do not remove it from play. This model can fight after the attacking unit has finished making its attacks, and is then removed from play."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1589,10 +1585,6 @@
         {
           "Title": "Stimulated by Pain",
           "Text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2658,14 +2650,6 @@
           "Text": "If this model is in your army, it must be your WARLORD."
         },
         {
-          "Title": "Serpentine",
-          "Text": "Each time this model makes a Normal, Advance or Fall Back move, it can move over sections of terrain features that are 4\" or less in height."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Beguiling Form",
           "Text": "Each time a model makes an attack that targets this model, subtract 1 from the Hit roll."
         },
@@ -3614,10 +3598,6 @@
         {
           "Title": "Lord of the Host",
           "Text": "If this model is attached to an Emperor’s Children Battleline unit during the Declare Battle Formations step, this model has the Infiltrators and Scouts 6\" abilities."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -4302,10 +4282,6 @@
         {
           "Title": "A Challenge Worthy of Skill",
           "Text": "Each time this model makes an attack that targets a CHARACTER, MONSTER or WALKER unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {

@@ -178,11 +178,8 @@ public class UnitImporter(BsData data, ImportSettings settings, ImportReport rep
                 unit.Keywords.Add(category);
         }
 
-        var matched = CategoryKeywords.Where(k => unit.Keywords.Contains(k, StringComparer.OrdinalIgnoreCase)).ToList();
-        if (matched.Count == 0)
+        if (!CategoryKeywords.Any(k => unit.Keywords.Contains(k, StringComparer.OrdinalIgnoreCase)))
             unit.Keywords.Add("Other Datasheets");
-        else if (matched.Count > 1)
-            report.Add(section, $"Has several category keywords ({string.Join(", ", matched)}); keep exactly one category keyword.");
 
         if (unit.FactionKeywords.Count == 0)
             report.Add(section, "No registered faction keyword found; set FactionKeywords.");

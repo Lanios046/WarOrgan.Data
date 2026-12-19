@@ -1934,10 +1934,6 @@
         {
           "Title": "Independent Power",
           "Text": "If your army includes COMMANDER FARSIGHT, it cannot include any Ethereal units. If your army includes any ETHEREAL units, it cannot include COMMANDER FARSIGHT."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2605,10 +2601,6 @@
         {
           "Title": "Shield Drone",
           "Text": "Add 1 to the bearer’s Wounds characteristic."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3494,10 +3486,6 @@
         {
           "Title": "Shield Drone",
           "Text": "Add 1 to the bearer’s Wounds characteristic."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3966,10 +3954,6 @@
         {
           "Title": "Supreme Commander",
           "Text": "If this model is in your army, it must be your WARLORD."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -6152,10 +6136,6 @@
           "Text": "This model has a 5+ invulnerable save."
         },
         {
-          "Title": "For the Greater Good",
-          "Text": "If your Army Faction is T'AU EMPIRE, at the start of your Shooting phase you can select units from your army with this ability to become Observer units.\n\nDuring your Shooting phase, for each Observer unit from your army that has not been selected to shoot this phase and is eligible to shoot (excluding FORTIFICATION and Battle-shocked units) select one enemy unit that is visible to be marked as their Spotted unit until the end of the phase. Each enemy unit can only be marked as a Spotted unit once per phase.\n\nUnits from your army with the For the Greater Good ability (excluding Observer units) are Guided units while targeting one or more Spotted units.\n\nUntil the end of the phase, each time a model from your army in a Guided unit makes an attack that targets a Spotted unit, improve the Ballistic Skill characteristic of that attack by 1 and, if the Spotted unit was marked by an Observer unit that has the Markerlight keyword, that attack has the [IGNORES COVER] ability."
-        },
-        {
           "Title": "Coordinated Leadership",
           "Text": "At the end of your Command phase, roll one D6: on a 4+, you gain 1CP."
         },
@@ -6643,10 +6623,6 @@
         {
           "Title": "Damaged: 1-4 Wounds Remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Localised Stealth Projectors (Aura)",
-          "Text": "When a friendly KROOT/VESPID STINGWINGS unit within 6\" of this unit has shot, those attacks do not prevent that unit from being hidden."
         },
         {
           "Title": "Battlesuit Support System",
@@ -7508,10 +7484,6 @@
         {
           "Title": "Bodyguard",
           "Text": "If this unit has a Starting Strength of 20, you can attach up to two Leader units to it instead of one, provided those Leaders are not duplicates (e.g. you cannot attach two WAR SHAPERS to this unit). If you do, and this unit is destroyed, the Leader units attached to it become separate units with their original Starting Strengths."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [
@@ -7875,10 +7847,6 @@
         ]
       },
       "UnitAbilities": [
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
-        },
         {
           "Title": "Pech'ra",
           "Text": "Ranged weapons equipped by the bearer’s unit have the [IGNORES COVER] ability."
@@ -8303,10 +8271,6 @@
         {
           "Title": "Ritual Butchery",
           "Text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "LeaderInfo": {
@@ -8494,10 +8458,6 @@
         {
           "Title": "Hunting Hounds",
           "Text": "While this unit is within 12\" of one or more friendly KROOT CHARACTER models, the Objective Control characteristic of models in this unit is 1."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [
@@ -8658,10 +8618,6 @@
         {
           "Title": "Advanced Scouting",
           "Text": "Each time this model makes a ranged attack that hits an enemy unit, until the end of the turn, each time another KROOT model from your army makes an attack that targets that enemy unit, you can re-roll the Hit roll."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [
@@ -8940,10 +8896,6 @@
         {
           "Title": "Trail Finding",
           "Text": "In your opponent’s Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\"."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "LeaderInfo": {
@@ -9146,10 +9098,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "LeaderInfo": {
@@ -9402,10 +9350,6 @@
         {
           "Title": "Kroot Linebreakers",
           "Text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers D3 mortal wounds. If one or more enemy models are destroyed as a result of these mortal wounds, that enemy unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [
@@ -9653,10 +9597,6 @@
         {
           "Title": "Kroot Packmates",
           "Text": "Once per turn, in your opponent's Shooting phase, when a friendly KROOT INFANTRY unit within 6\" of this unit is selected as the target of an attack, one unit from your army with this ability can use it. If it does, after that enemy unit has finished making its attacks, that unit with this ability can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target)."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         }
       ],
       "Infos": [
@@ -12562,10 +12502,6 @@
         {
           "Title": "Forward Observers",
           "Text": "Each time this unit is an Observer unit, until the end of the phase, each time a ranged attack is made by a model in a Guided unit that targets their Spotted unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1."
-        },
-        {
-          "Title": "Localised Stealth Projectors (Aura)",
-          "Text": "When a friendly KROOT/VESPID STINGWINGS unit within 6\" of this unit has shot, those attacks do not prevent that unit from being hidden."
         },
         {
           "Title": "Homing Beacon",
@@ -16291,10 +16227,6 @@
         {
           "Title": "Airborne Agility",
           "Text": "At the end of your opponent’s turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "Title": "Harnessed Alien Instincts",
-          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
         },
         {
           "Title": "Oversight Drone",

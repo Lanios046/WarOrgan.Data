@@ -1735,14 +1735,6 @@
           "Text": "While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit."
         },
         {
-          "Title": "Foesight (Psychic)",
-          "Text": "Each time this model makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Foresight (Psychic)",
           "Text": "Each time this model makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll."
         }
@@ -2005,10 +1997,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -2387,10 +2375,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2891,10 +2875,6 @@
         {
           "Title": "Hammer Aflame (Psychic)",
           "Text": "Each time this model’s unit is selected to fight, you can select one enemy unit within Engagement Range of this model’s unit and roll one D6: on a 2-3, that enemy unit suffers 1 mortal wound; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -7026,10 +7006,6 @@
         {
           "Title": "Transport",
           "Text": "This model has a transport capacity of 12 GREY KNIGHTS INFANTRY models. It cannot transport TERMINATOR models."
-        },
-        {
-          "Title": "Truesilver Aegis (Psychic)",
-          "Text": "While a friendly GREY KNIGHTS unit is wholly within 6\" of this model, models in that unit have the Feel No Pain 6+ ability against mortal wounds."
         },
         {
           "Title": "Truesilver Aegis (Aura)",

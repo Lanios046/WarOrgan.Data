@@ -57,8 +57,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Feel No Pain 5+*"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Adeptus Custodes"
@@ -219,10 +218,6 @@
           "Text": "Models in this unit have a 4+ invulnerable save."
         },
         {
-          "Title": "No Foe Shall Stand",
-          "Text": "(Once per battle, per unit)\nThis unit's ranged attacks have [LETHAL HITS] and [IGNORES COVER]."
-        },
-        {
           "Title": "No Foe Shall Stand (Once per battle, per unit)",
           "Text": "This unit’s ranged attacks have [LETHAL HITS] and [IGNORES COVER]."
         }
@@ -247,8 +242,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Feel No Pain 5+*"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Adeptus Custodes"
@@ -411,10 +405,6 @@
           "Text": "Models in this unit have a 4+ invulnerable save."
         },
         {
-          "Title": "Disintegration Beams",
-          "Text": "(Once per battle, per unit)\nIn your Shooting phase, you can use this ability. If you do, this unit's ranged attacks have [DEVASTATING WOUNDS]."
-        },
-        {
           "Title": "Saturation Volleys",
           "Text": "In your Shooting phase, after this unit has shot, you can select one enemy non-Monster/Vehicle unit hit by those attacks. That unit is suppressed until the start of your next turn:\n- While a unit is suppressed, that unit's attacks have -1 to hit rolls."
         },
@@ -443,8 +433,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Feel No Pain 5+*"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Adeptus Custodes"
@@ -608,10 +597,6 @@
         {
           "Title": "Golden Laurels",
           "Text": "Attacks that target this unit have -1 AP."
-        },
-        {
-          "Title": "Hero of Lion's Gate",
-          "Text": "(Once per battle, per unit)\nAfter making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6."
         },
         {
           "Title": "Hero of Lion's Gate (Once per battle, per unit)",
@@ -830,10 +815,6 @@
           "Text": "This model has a 5+ invulnerable save."
         },
         {
-          "Title": "Unyielding Ancient",
-          "Text": "(Once per battle, per unit)\nAt the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining"
-        },
-        {
           "Title": "Unyielding Ancient (Once per battle, per unit)",
           "Text": "At the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining."
         }
@@ -863,8 +844,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deadly Demise D3",
-        "Damaged 4",
-        "Feel No Pain 5+*"
+        "Damaged 4"
       ],
       "FactionKeywords": [
         "Adeptus Custodes"
@@ -1144,7 +1124,6 @@
       ],
       "CoreAbilities": [
         "Deadly Demise D6",
-        "Feel No Pain 5+*",
         "Damaged 5"
       ],
       "FactionKeywords": [

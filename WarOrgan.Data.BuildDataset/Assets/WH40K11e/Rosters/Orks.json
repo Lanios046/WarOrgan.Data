@@ -4299,10 +4299,6 @@
           "Text": "This unit has +1 to charge rolls."
         },
         {
-          "Title": "Bomb Squig (Once per turn, twice per battle, per unit)",
-          "Text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n- On a 3+, that enemy unit suffers D3 mortal wounds.\n*Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.*"
-        },
-        {
           "Title": "Bomb Squigs (Once per turn, twice per battle, per unit)",
           "Text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n- On a 3+, that enemy unit suffers D3 mortal wounds.\nPlace two Bomb Squig tokens next to the unit, removing one each time this ability is used."
         }
@@ -5199,10 +5195,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 6+ invulnerable save."
-        },
-        {
-          "Title": "Dead 'Ard",
-          "Text": "Attacks that target this unit have -1 D."
         },
         {
           "Title": "Dread ’Ard",
@@ -13995,10 +13987,6 @@
         {
           "Title": "Rokkit Barrage",
           "Text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit makes a battle-shock roll, with -1 to that battle-shock roll."
-        },
-        {
-          "Title": "Bomb Squig (Once per turn, twice per battle, per unit)",
-          "Text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n- On a 3+, that enemy unit suffers D3 mortal wounds.\n*Place two Bomb Squig tokens next to the unit, removing one each time this ability is used.*"
         },
         {
           "Title": "Pulsa Rokkit (Once per battle, per unit)",

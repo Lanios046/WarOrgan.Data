@@ -324,10 +324,6 @@
           "Text": "This model cannot be your WARLORD."
         },
         {
-          "Title": "Distortion Fields (Aura)",
-          "Text": "While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each NECRONS MONSTER unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\"."
-        },
-        {
           "Title": "Lord of Deceit (Aura)",
           "Text": "Each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12\" of this model, increase the cost of that use of that Stratagem by 1CP."
         }
@@ -541,10 +537,6 @@
         {
           "Title": "Enslaved Star God",
           "Text": "This model cannot be your WARLORD."
-        },
-        {
-          "Title": "Distortion Fields (Aura)",
-          "Text": "While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each NECRONS MONSTER unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\"."
         },
         {
           "Title": "Quantum Goad",
@@ -792,10 +784,6 @@
         {
           "Title": "Enslaved Star God",
           "Text": "This model cannot be your WARLORD."
-        },
-        {
-          "Title": "Distortion Fields (Aura)",
-          "Text": "While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each NECRONS MONSTER unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\"."
         },
         {
           "Title": "Animus Damper",
@@ -2795,7 +2783,7 @@
             "DisplayName": "Resurrection orb",
             "Cost": 0,
             "GrantsAbilities": [
-              "Resurrection orb"
+              "Resurrection Orb (Once per battle, per unit)"
             ]
           },
           {
@@ -2817,14 +2805,6 @@
         {
           "Title": "Advanced Quantum Shielding",
           "Text": "Each time an attack targets this model, if the Strength characteristic of that attack is greater than this model’s Toughness characteristic, subtract 1 from the Wound roll."
-        },
-        {
-          "Title": "Resurrection orb",
-          "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, select up to one friendly NECRONS INFANTRY/NECRONS MOUNTED unit within 6\" of this unit. That unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Resurrection Orb (Once per battle, per unit)",
@@ -3158,8 +3138,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Support",
-        "Stealth"
+        "Support"
       ],
       "FactionKeywords": [
         "Necrons"
@@ -5516,10 +5495,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Lord of the Storm",
           "Text": "Once per battle, at the end of your Command phase, this model can use this ability. If it does, roll one D6 for each enemy unit within 12\" of this model: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
         },
@@ -6299,7 +6274,7 @@
             "DisplayName": "Resurrection orb",
             "Cost": 0,
             "GrantsAbilities": [
-              "Resurrection orb"
+              "Resurrection Orb (Once per battle, per unit)"
             ]
           },
           {
@@ -6325,10 +6300,6 @@
         {
           "Title": "Nanoscarab amulet",
           "Text": "The bearer has the Feel No Pain 5+ ability."
-        },
-        {
-          "Title": "Resurrection orb",
-          "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
         },
         {
           "Title": "Resurrection Orb (Once per battle, per unit)",
@@ -8280,7 +8251,7 @@
             "DisplayName": "Resurrection orb",
             "Cost": 0,
             "GrantsAbilities": [
-              "Resurrection orb"
+              "Resurrection Orb (Once per battle, per unit)"
             ]
           }
         ]
@@ -8297,14 +8268,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Resurrection orb",
-          "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Resurrection Orb (Once per battle, per unit)",
@@ -8601,7 +8564,7 @@
             "DisplayName": "Resurrection orb",
             "Cost": 0,
             "GrantsAbilities": [
-              "Resurrection orb"
+              "Resurrection Orb (Once per battle, per unit)"
             ]
           }
         ]
@@ -8618,14 +8581,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Resurrection orb",
-          "Text": "(Once per battle, per unit) At the end of any phase, you can use this ability. If you do, this unit resurrects:\n- When a unit resurrects, that unit’s Reanimation Protocols activate, but that unit heals D6 wounds (instead of D3 wounds). You cannot resurrect more than one unit per turn."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Resurrection Orb (Once per battle, per unit)",
@@ -10516,20 +10471,8 @@
           "Text": "While this unit’s Szarekh model has 1-6 wounds remaining, halve the Attacks characteristic of that model’s weapons, and each time this unit makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Voice of the Triarch",
-          "Text": "At the start of the battle round, select one Triarch ability. Until the start of the next battle round, this unit has that ability.\n\n\nPhaeron of the Stars (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.\n\n\nPhaeron of the Blades (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.\n\n\nRelentless March (Aura)\nWhile a friendly NECRONS unit (excluding MONSTER units) is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit."
-        },
-        {
-          "Title": "The Silent King (Aura)",
-          "Text": "While a friendly NECRONS unit is within 6\" of this unit's Szarekh model, improve that unit's Leadership characteristic by 1."
-        },
-        {
           "Title": "Triarchal Menhirs",
           "Text": "If this unit’s Szarekh model is destroyed, all of this unit’s remaining Triarchal Menhir models are also destroyed."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Supreme Commander",
@@ -10976,8 +10919,7 @@
         "Other Datasheets"
       ],
       "CoreAbilities": [
-        "Scouts 9\"",
-        "Deep Strike"
+        "Scouts 9\""
       ],
       "FactionKeywords": [
         "Necrons"
@@ -11251,10 +11193,6 @@
           "Text": "This model cannot be your WARLORD."
         },
         {
-          "Title": "Distortion Fields (Aura)",
-          "Text": "While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\nAt the start of each phase, for each NECRONS MONSTER unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\"."
-        },
-        {
           "Title": "Reletavistic Tether",
           "Text": "In your turn, when this unit makes an ingress/advance move using its Transdimensional Displacement ability, this unit can end that move more than 6\" horizontally from all enemy units (instead of more than 8\"). When this unit ends that move within 8\" of an enemy unit, this unit is not eligible to declare a charge until the end of the turn."
         }
@@ -11454,10 +11392,6 @@
         {
           "Title": "Surrogate Hosts",
           "Text": "At the start of your Command phase, if this model is on the battlefield, you can select one other friendly NECRONS INFANTRY CHARACTER model on the battlefield (excluding SKORPEKH LORD or EPIC HERO models). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is put in its place, with all of its wounds remaining (if the selected model was leading a unit, this model now attaches to that unit as its Leader)."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {

@@ -41,14 +41,6 @@
         {
           "Title": "Arch-Sorcerer of Tzeentch (Psychic)",
           "Text": "Each time this model attempts a Ritual, add 1 to the Psychic test result."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -316,10 +308,6 @@
         {
           "Title": "Damaged: 1-5 wounds remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -685,10 +673,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -1085,10 +1069,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -1481,10 +1461,6 @@
         {
           "Title": "Transport",
           "Text": "This model has a transport capacity of 12 THOUSAND SONS INFANTRY models (excluding TERMINATOR models)."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -1749,10 +1725,6 @@
         {
           "Title": "Regenerating Monstrosities",
           "Text": "At the start of each player’s Command phase, one model in this unit regains up to 3 lost wounds."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -2069,10 +2041,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -2373,14 +2341,6 @@
         {
           "Title": "Glamour of Tzeentch (Aura, Psychic)",
           "Text": "While a friendly THOUSAND SONS INFANTRY unit is within 6\" of this unit, that unit is shrouded:\n- When an enemy unit is selected to shoot, friendly shrouded units more than 12\" from that enemy unit have Stealth until that enemy unit has shot."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -2639,14 +2599,6 @@
         {
           "Title": "Hunter of Souls",
           "Text": "Each time this model makes an attack that targets a CHARACTER unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1 (if that attack targets a PSYKER CHARACTER unit, you can re-roll the Hit roll and you can re-roll the Wound roll instead). Each time this model destroys a CHARACTER unit, this model regains up to D3 lost wounds (if that CHARACTER unit was a PSYKER unit, this model regains up to 3 lost wounds instead)."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -3041,16 +2993,8 @@
           "Text": "Each time this unit makes a Normal, Advance or Fall Back move, it can move through models (excluding TITANIC models) and terrain features. When doing so, it can move within Engagement Range of enemy models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
         },
         {
-          "Title": "Destroyer of Futures (Once per phase, per unit)",
-          "Text": "When you use the Fire Overwatch/Counteroffensive stratagem, if you target this unit with that stratagem, that use is ‑1 CP."
-        },
-        {
           "Title": "Damaged: 1-6 wounds remaining",
           "Text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         },
         {
           "Title": "Destroyer of Futures",
@@ -3585,14 +3529,6 @@
         {
           "Title": "Rebind Rubricae (Psychic)",
           "Text": "In your Command phase, if this model is leading a unit, you can roll one D6: on a 1, that unit suffers D3 mortal wounds; on a 2-5, you can return 1 destroyed Bodyguard model to that unit; on a 6, you can return up to 2 destroyed Bodyguard models to that unit."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -3871,14 +3807,6 @@
         {
           "Title": "Binding Tendrils (Psychic)",
           "Text": "In your Shooting phase, after this model has shot, select one enemy INFANTRY unit hit by one or more of those attacks made with Arcane Fire. Until the start of your next turn, that unit is ensnared. While a unit is ensnared, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -4183,16 +4111,8 @@
           "Text": "This model has a 5+ invulnerable save."
         },
         {
-          "Title": "Blazing Salvos",
-          "Text": "In your Shooting phase, after this model has shot, select one enemy unit that was hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the hit roll."
-        },
-        {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         },
         {
           "Title": "Blazing Salvoes",
@@ -4559,10 +4479,6 @@
         {
           "Title": "Devoted to Destruction",
           "Text": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -5114,10 +5030,6 @@
           "Text": "Each time this model ends a Normal move, you can select one enemy unit it moved over during that move. Until the end of the turn, models in that unit cannot have the Benefit of Cover."
         },
         {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
           "Title": "Damaged: 1-4 Wounds Remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
@@ -5347,10 +5259,6 @@
         {
           "Title": "Glimpse of Eternity (Psychic)",
           "Text": "Once per turn, you can change the result of one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "LeaderInfo": {
@@ -5622,16 +5530,8 @@
           "Text": "This model can attempt up to two Rituals per turn instead of one, and each time this model attempts a Ritual, add 2 to the Psychic test result."
         },
         {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
-        },
-        {
           "Title": "Supreme Commander",
           "Text": "If this model is in your army, it must be your WARLORD."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Impossible Form (Psychic)",
@@ -5924,10 +5824,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -6170,10 +6066,6 @@
         {
           "Title": "Damaged: 1-4 wounds remaining",
           "Text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -6543,10 +6435,6 @@
         {
           "Title": "Bringers of Change",
           "Text": "Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1. If that attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         },
         {
           "Title": "Icon of Flame",
@@ -7072,10 +6960,6 @@
         {
           "Title": "Rites of Coalescence",
           "Text": "While this unit contains one or more PSYKER models, each time an attack targets this unit, subtract 1 from the\nWound roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -7524,10 +7408,6 @@
         {
           "Title": "Prophetic Sentinels",
           "Text": "Once per turn, when you target this unit with the Fire Overwatch/Heroic Intervention stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -7884,10 +7764,6 @@
         {
           "Title": "Empyric Guidance (Psychic)",
           "Text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "LeaderInfo": {
@@ -8180,10 +8056,6 @@
         {
           "Title": "Empyric Guidance (Psychic)",
           "Text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "LeaderInfo": {
@@ -8505,10 +8377,6 @@
         {
           "Title": "Prophesied Doom",
           "Text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -8751,10 +8619,6 @@
         {
           "Title": "Malign Trickery",
           "Text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\"."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -8947,10 +8811,6 @@
         {
           "Title": "Bestial Prophet",
           "Text": "While this model is leading a unit, each time a model in that unit makes an attack, add 1 to the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "LeaderInfo": {
@@ -9279,10 +9139,6 @@
         {
           "Title": "Ambushing Hunters",
           "Text": "At the end of your opponent's turn, if this unit is more than 6\" horizontally away from all enemy units, you can remove this unit from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         },
         {
           "Title": "Brayhorn",

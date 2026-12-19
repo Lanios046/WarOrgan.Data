@@ -18,6 +18,7 @@ import unicodedata
 import urllib.request
 from collections import Counter, defaultdict
 from html import unescape
+from itertools import combinations_with_replacement
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -68,6 +69,23 @@ def match(items, name, fields):
     if len(exact) == 1:
         return exact[0]
     return None
+
+
+def match_weapon(weapons, name):
+    exact = match(weapons, name, ("DisplayName", "Id"))
+    if exact is not None:
+        return exact
+
+    def canonical(label):
+        label = re.sub(r"^(?:the|corsair)\s+", "", label, flags=re.I)
+        # Wahapedia omits "Aeldari" on both the single and twin launchers.
+        label = re.sub(r"\baeldari (?=missile launcher\b)", "", label, flags=re.I)
+        return key(label).removesuffix("s")
+
+    target = canonical(name)
+    candidates = [w for w in weapons if any(canonical(label) == target
+                  for label in (w["Id"], w.get("DisplayName")) if label)]
+    return candidates[0] if len(candidates) == 1 else None
 
 
 def parse_table(raw, name):
@@ -238,6 +256,16 @@ class Export:
         self.index = defaultdict(list)
         for sheet in self.sheets.values():
             self.index[sheet["faction_id"], key(sheet["name"])].append(sheet)
+        # Allied reprints may omit the damage track shared by the same published
+        # sheet (e.g. the four Hell Talons). Require one unambiguous track.
+        tracks = defaultdict(set)
+        for sheet in self.sheets.values():
+            if sheet["damaged_w"] and sheet["damaged_description"]:
+                tracks[sheet["source_id"], sheet["name"]].add((sheet["damaged_w"], sheet["damaged_description"]))
+        for sheet in self.sheets.values():
+            shared = tracks.get((sheet["source_id"], sheet["name"]), set())
+            if not sheet["damaged_w"] and not sheet["damaged_description"] and len(shared) == 1:
+                sheet["damaged_w"], sheet["damaged_description"] = next(iter(shared))
         self.leaders = group(tables["Datasheets_leader"], "leader_id")
         self.det = {k: group(tables[k], "detachment_id") for k in
                     ("Stratagems", "Enhancements", "Detachment_abilities", "Detachments_chapter_dp")}
@@ -258,10 +286,18 @@ class Export:
                 break
         if not candidates and faction == "CD" and re.fullmatch(r"(KHORNE|NURGLE|SLAANESH|TZEENTCH) SOUL GRINDER", unit["Id"]):
             candidates = self.index.get((faction, key("Soul Grinder")), [])
+        html_matches = [c for c in candidates if c.get("html_legends") == legends]
+        if html_matches:
+            return html_matches[0] if len(html_matches) == 1 else None
+        candidates = [c for c in candidates if "html_legends" not in c]
         if len(candidates) > 1:
             publication = roster + (" (Warhammer Legends)" if legends else "")
             preferred = [s for s in candidates if self.sources[s["source_id"]]["name"] == publication]
             candidates = preferred or [s for s in candidates if ("Legends" in self.sources[s["source_id"]]["name"]) == legends]
+        if len(candidates) == 1:
+            publication = self.sources[candidates[0]["source_id"]]["name"]
+            if ("Legends" in publication or publication == "Games Workshop: Da Red Gobbo") != legends:
+                return None
         return candidates[0] if len(candidates) == 1 else None
 
     def records(self, name, sheet):
@@ -296,31 +332,19 @@ class Export:
             base = re.fullmatch(r"(?:⌀\s*)?([\d.]+(?:\s*[x×]\s*[\d.]+)?)\s*mm", row["base_size"], re.I)
             if base:
                 stat(profile["Stats"], "Base", re.sub(r"\s+", "", base[1]).replace("×", "x"))
+        synced = set()
+        buckets = {group["Id"]: group["Weapons"] for group in unit["Weapons"]}
         for row in self.records("wargear", sheet):
             kind = row["type"]
             if kind not in ("Melee", "Ranged"):
                 continue
-            bucket = next((s for s in unit["Weapons"] if s["Id"] == kind.upper()+" WEAPONS"), None)
-            if not bucket:
-                self.notes.add("unmatched weapon", label + " " + row["name"])
-                continue
-            weapons = bucket["Weapons"]
-            weapon = match(weapons, row["name"], ("DisplayName", "Id"))
-            if weapon is None:
-                names = lambda s: key(re.sub(r"^the\s+", "", s, flags=re.I))
-                def weapon_name(value):
-                    value = re.sub(r"^(?:the|corsair)\s+", "", value, flags=re.I)
-                    return names(value).removesuffix("s")
-                aliases = [w for w in weapons if weapon_name(w.get("DisplayName") or w["Id"]) == weapon_name(row["name"])]
-                if len(aliases) == 1:
-                    weapon = aliases[0]
+            weapons = buckets.get(kind.upper() + " WEAPONS", [])
+            weapon = match_weapon(weapons, row["name"])
             if weapon is None and sheet["name"] == "Soul Grinder" and unit["Id"] != "SOUL GRINDER":
                 # Allegiance variants only carry the god-specific weapon selected by that variant.
                 continue
             if weapon is None:
                 self.notes.add("unmatched weapon", label + " " + row["name"])
-                section(unit["Infos"], "Weapon profile: " + row["name"] + " (" + kind + ")",
-                        f"Range {row['range']}, A {row['A']}, {('WS' if kind == 'Melee' else 'BS')} {row['BS_WS']}, S {row['S']}, AP {row['AP']}, D {row['D']}\n" + clean(row["description"]))
                 continue
             values = {"Range": row["range"] + ('"' if row["range"].isdigit() else ""),
                       "WS" if kind == "Melee" else "BS": row["BS_WS"] + ("+" if row["BS_WS"].isdigit() else "")}
@@ -341,6 +365,140 @@ class Export:
                         weapon["Keywords"] = ", ".join(parts)
                 else:
                     self.notes.add("weapon keyword outside registry", label + " " + keywords)
+                    continue
+            synced.add((kind, weapon["Id"]))
+
+        # Migrate old importer notes only after their real weapon has been synced.
+        # Keep hand-written sections, FAQ supplements and still-unmapped profiles.
+        for info in unit["Infos"][:]:
+            legacy = re.fullmatch(r"Weapon profile: (.+) \((Ranged|Melee)\)", info["Title"])
+            if not legacy:
+                continue
+            stat_line = r"Range [^,\n]*, A [^,\n]*, (?:BS|WS) [^,\n]*, S [^,\n]*, AP [^,\n]*, D [^,\n]*"
+            if not re.fullmatch(stat_line + r"\n[^\n]*", info["Text"]):
+                continue
+            name, kind = legacy.groups()
+            weapon = match_weapon(buckets.get(kind.upper() + " WEAPONS", []), name)
+            if weapon is not None and (kind, weapon["Id"]) in synced:
+                unit["Infos"].remove(info)
+
+    def sync_abilities(self, unit, sheet, definition):
+        records = self.records("abilities", sheet)
+        if not records:
+            self.notes.add("missing ability list", sheet["link"])
+            return
+        published, core, army = {}, [], []
+        complete = sheet.get("complete_abilities", True)
+        for row in records:
+            linked = self.rules.get(row["ability_id"], {})
+            name = clean(row["name"] or linked.get("name", ""))
+            body = clean(row["description"] or linked.get("description", ""))
+            if not name or (not body and row["type"] not in {"Core", "Faction"}):
+                self.notes.add("incomplete ability record", sheet["link"] + " " + name)
+                return
+            if row["type"] == "Core":
+                add_keywords(core, [(name + " " + row["parameter"]).strip()])
+            elif row["type"] == "Faction":
+                add_keywords(army, [name])
+            else:
+                if row.get("model"):
+                    body = row["model"] + ": " + body
+                title, parts = published.setdefault(key(name), (name, []))
+                if body not in parts:
+                    parts.append(body)
+
+        if sheet["transport"]:
+            published["transport"] = ("Transport", [clean(sheet["transport"])])
+        if sheet["damaged_description"] and sheet["damaged_w"]:
+            title = "Damaged: " + sheet["damaged_w"] + " Wounds Remaining"
+            published[key(title)] = (title, [clean(sheet["damaged_description"])])
+
+        # Preserve abilities used by the client as references, including grants from
+        # optional equipment. A uniquely matching body also identifies spelling changes.
+        gear = unit["UnitComposition"]["WargearDefinitions"]
+        leader_refs = unit.get("LeaderInfo", {}).get("Abilities", [])
+        refs = {a for g in gear for a in g.get("GrantsAbilities", [])}
+        refs.update(a["AbilityId"] for a in leader_refs)
+        member_rules = set()
+        for profile in unit["StatLines"]:
+            members = self.index.get((sheet["faction_id"], key(profile["StatName"])), [])
+            if len(members) == 1 and members[0] != sheet and not self.records("models_cost", members[0]):
+                for row in self.records("abilities", members[0]):
+                    rule = self.rules.get(row["ability_id"], {})
+                    member_rules.add(key((row["name"] or rule.get("name", "")) + " " + row["parameter"]))
+
+        valid_core = []
+        old_core = unit["CoreAbilities"]
+        for name in core:
+            existing = next((s for s in old_core if key(s) == key(name)), None)
+            if existing or any(re.fullmatch(a["Regex"], name, re.I) for a in definition["CoreAbilities"]):
+                valid_core.append(existing or name)
+            else:
+                self.notes.add("core ability outside registry", sheet["link"] + " " + name)
+                complete = False
+        if army:
+            section(unit["Infos"], "Faction ability", ", ".join(army))
+        elif complete:
+            unit["Infos"][:] = [a for a in unit["Infos"] if a["Title"] != "Faction ability"]
+        if not complete:
+            self.notes.add("partial ability list retained", sheet["link"])
+        if complete:
+            old_core[:] = [s for s in old_core if s in valid_core or key(s) == "invulnerablesave"
+                           or key(s) in member_rules or s in refs]
+        add_keywords(old_core, valid_core)
+
+        bodies = defaultdict(list)
+        for token, (_, parts) in published.items():
+            bodies[key("\n\n".join(parts))].append(token)
+        def base_title(title):
+            bare = re.sub(r"\s*[\[(](?:once per [^\])]+|aura)[\])]$", "", title, flags=re.I)
+            return key(bare).removesuffix("s")
+        bases = defaultdict(list)
+        for token, (title, _) in published.items():
+            bases[base_title(title)].append(token)
+        retained, seen = [], set()
+        for ability in unit["UnitAbilities"]:
+            old = ability["Title"]
+            token = key(old)
+            text, sep, faq = ability["Text"].partition("\n\nFAQ:")
+            equivalent = bodies.get(key(text), [])
+            # Only migrate alternate spellings of the same rule. Two distinct
+            # abilities can have identical text, especially invulnerable saves.
+            if token not in published and len(equivalent) == 1:
+                candidate = equivalent[0]
+                if re.sub(r"(.)\1+", r"\1", candidate) == re.sub(r"(.)\1+", r"\1", token):
+                    token = candidate
+            if token not in published and old in refs and len(bases[base_title(old)]) == 1:
+                token = bases[base_title(old)][0]
+            if token in published:
+                title, parts = published[token]
+                if key(old) != token:
+                    for g in gear:
+                        if old in g.get("GrantsAbilities", []):
+                            g["GrantsAbilities"] = list(dict.fromkeys(title if a == old else a for a in g["GrantsAbilities"]))
+                    for a in leader_refs:
+                        if a["AbilityId"] == old:
+                            a["AbilityId"] = title
+                    ability["Title"] = title
+                if token in seen:
+                    if sep:
+                        prior = next(a for a in retained if key(a["Title"]) == token)
+                        if faq not in prior["Text"]:
+                            prior["Text"] += sep + faq
+                    continue
+                prose(ability, "Text", "\n\n".join(parts))
+                seen.add(token)
+            elif not complete or token in member_rules or old in refs or sep or token.startswith("invulnerablesave") or token in {
+                    "leader", "support", "attachedunit", "unitcomposition", "wargearrestrictions", "wargearoptions"}:
+                if old in refs and token not in member_rules:
+                    self.notes.add("local ability retained by reference", unit["Id"] + ": " + old)
+            else:
+                continue
+            retained.append(ability)
+        retained.extend({"Title": title, "Text": "\n\n".join(parts)}
+                        for token, (title, parts) in published.items() if token not in seen)
+        unit["UnitAbilities"] = retained
+
     def sync_unit(self, unit, sheet, local_ids, definition):
         self.sync_profiles(unit, sheet, definition)
         label = sheet["link"]
@@ -362,12 +520,16 @@ class Export:
             model["Keywords"] = [w for w in model.get("Keywords", []) if key(w) not in {key(v) for v in unit["Keywords"]}]
             add_keywords(model["Keywords"], [w for w in by_model.get(key(model["ModelName"]), [])
                                              if key(w) not in {key(v) for v in unit["Keywords"]}])
-        categories = {key(c["Keyword"]): c["Keyword"] for c in definition["CategoryKeywords"]}
-        category_hits = {key(w) for w in unit["Keywords"] + [v for model in models for v in model["Keywords"]]} & categories.keys()
-        if not category_hits:
-            unit["Keywords"].append("Other Datasheets")
-        elif key("Other Datasheets") in category_hits and len(category_hits) > 1:
-            unit["Keywords"] = [w for w in unit["Keywords"] if key(w) != key("Other Datasheets")]
+        # The builder removes the legacy fallback for Aeldari at export time.
+        # Other rosters need it even when a unit also has Infantry, Vehicle, etc.
+        legacy_categories = {"character", "battleline", "dedicatedtransport", "alliedunits"}
+        keywords = {key(w) for w in unit["Keywords"]}
+        keywords.update(key(w) for model in models for w in model["Keywords"])
+        if legacy_categories.isdisjoint(keywords):
+            if "otherdatasheets" not in keywords:
+                unit["Keywords"].append("Other Datasheets")
+        elif "otherdatasheets" in keywords:
+            unit["Keywords"] = [w for w in unit["Keywords"] if key(w) != "otherdatasheets"]
         composition = self.records("unit_composition", sheet)
         limits = {}
         for row in composition:
@@ -386,42 +548,13 @@ class Export:
                 models[i]["Limit"] = limit
         elif composition:
             section(unit["Infos"], "Unit composition", "\n".join(clean(r["description"]) for r in composition))
-        core, army = [], []
-        for row in self.records("abilities", sheet):
-            linked = self.rules.get(row["ability_id"], {})
-            name = clean(row["name"] or linked.get("name", ""))
-            value = clean(row["description"] or linked.get("description", ""))
-            if row["type"] == "Core":
-                if name:
-                    core.append((name + " " + row["parameter"]).strip())
-            elif row["type"] == "Faction":
-                if name:
-                    army.append(name)
-            elif name and value:
-                section(unit["UnitAbilities"], name, value)
-        if core:
-            normalized = []
-            for name in core:
-                old = next((s for s in unit["CoreAbilities"] if key(s)==key(name)), None)
-                if old or any(re.fullmatch(a["Regex"], name, re.I) for a in definition["CoreAbilities"]):
-                    normalized.append(old or name)
-                else:
-                    self.notes.add("core ability outside registry", label + " " + name)
-            def base_ability(value):
-                return re.split(r"\s+(?=[0-9]|D[0-9])", value, maxsplit=1, flags=re.I)[0].casefold()
-            incoming = {base_ability(value) for value in normalized}
-            unit["CoreAbilities"] = [v for v in unit["CoreAbilities"] if base_ability(v) not in incoming or v in normalized]
-            add_keywords(unit["CoreAbilities"], normalized)
-        if army:
-            section(unit["Infos"], "Faction ability", ", ".join(dict.fromkeys(army)))
-        if sheet["transport"]:
-            section(unit["UnitAbilities"], "Transport", clean(sheet["transport"]))
-        if sheet["damaged_description"] and sheet["damaged_w"]:
-            title = next((x["Title"] for x in unit["UnitAbilities"] if x["Title"].lower().startswith("damaged:")), "Damaged: " + sheet["damaged_w"] + " Wounds Remaining")
-            section(unit["UnitAbilities"], title,
-                    clean(sheet["damaged_description"]))
+        self.sync_abilities(unit, sheet, definition)
         attaches = [self.sheets[x["attached_id"]]["name"] for x in self.leaders.get(sheet["id"], [])
                     if x["attached_id"] in self.sheets]
+        # Aeldari faction pack v1.5 adds Warlock Conclave. The December CSV
+        # still contains the pre-erratum pair. Retire this guard once corrected.
+        if sheet["faction_id"] == "AE" and unit["Id"] == "ELDRAD ULTHRAN" and {key(n) for n in attaches} == {"guardiandefenders", "stormguardians"}:
+            attaches.append("Warlock Conclave")
         if attaches:
             links = [local_ids.get(key(name)) for name in attaches]
             if all(links):
@@ -438,8 +571,14 @@ class Export:
             section(unit["Infos"], "Wargear options", "\n".join(clean(o["description"]) for o in options))
         if sheet["loadout"]:
             section(unit["Infos"], "Starting equipment", clean(sheet["loadout"]))
-        if not sheet["id"].startswith("html:") and len(models) == 1 and options:
-            refresh_simple_equipment(unit, sheet, self)
+        if not sheet["id"].startswith("html:") and options:
+            if len(models) == 1 and len(models[0]["Wargear"]) == 1:
+                refresh_simple_equipment(unit, sheet, self)
+            else:
+                for row in options:
+                    text = clean(row["description"])
+                    if re.search(r"up to .*? of the following|each of this model", text, re.I):
+                        self.notes.add("conditional wargear requires manual mapping", label + " " + text.splitlines()[0])
         prices(unit, self.records("models_cost", sheet), self.notes)
 
     def sync_detachment(self, det, row, faction_name):
@@ -559,6 +698,17 @@ def materialize_sheet(export, sheet, roster):
         text = clean(row["description"])
         if text.lower() == "none":
             continue
+        spec = repeated_option(text)
+        if spec:
+            if len(comp["ModelCompositions"]) == 1 and sync_repeated_slots(unit, comp["ModelCompositions"][0], spec, sheet["loadout"], new_sheet=True):
+                continue
+            export.notes.add("new sheet requires wargear mapping", sheet["link"])
+            return None
+        # These phrases describe slot limits, exceptions or dependent choices.
+        # Do not turn them into literal item names or a single Max: 1 group.
+        if re.search(r"up to .*? of the following|duplicates|each of this model|\*|cannot|unless", text, re.I):
+            export.notes.add("new sheet requires wargear mapping", sheet["link"])
+            return None
         head, *choices = text.splitlines()
         head = head.rstrip(".:")
         per = re.match(r"For every (\d+) models in (?:this|the) unit, ", head, re.I)
@@ -615,6 +765,146 @@ def materialize_sheet(export, sheet, roster):
 
 
 
+def repeated_option(text):
+    lines = text.strip().splitlines()
+    if not lines:
+        return None
+    head = lines[0].rstrip(":.")
+    extra = re.fullmatch(r"This model can be equipped with up to (two|three|four|[2-4]) of the following(?:, and can take duplicates)?", head, re.I)
+    swap = re.fullmatch(r"Each of this model[’']s (.+?) can be replaced with (.+)", head, re.I)
+    if not extra and not swap:
+        return None
+    if swap and len(lines) > 1 and swap[2].lower() != "one of the following":
+        return None
+    if any(not line.startswith("- ") for line in lines[1:]):
+        return None
+    alternatives = [line[2:] for line in lines[1:]] or ([swap[2]] if swap else [])
+    if not alternatives or any(not re.fullmatch(r"(?:1 )?[\w’' -]+", a) or re.search(r"\band\b", a, re.I) for a in alternatives):
+        return None
+    count = {"two": 2, "three": 3, "four": 4, "2": 2, "3": 3, "4": 4}
+    return (swap[1] if swap else None, None if swap else count[extra[1].lower()],
+            [a.removeprefix("1 ") for a in alternatives])
+
+
+def sync_repeated_slots(unit, model, spec, loadout, *, new_sheet=False):
+    """Map an unrestricted per-model choice to independent, selectable slots."""
+    if model["Limit"]["Max"] != 1 or len(model["Wargear"]) != 1:
+        return False
+    gear = model["Wargear"][0]
+    definitions = unit["UnitComposition"]["WargearDefinitions"]
+    weapons = {w["Id"]: w for group in unit["Weapons"] for w in group["Weapons"]}
+    defs = {d["Key"]: d for d in definitions}
+    by_name = defaultdict(list)
+    for wid, w in weapons.items():
+        name = w.get("DisplayName") or wid
+        for label in {key(name), key(wid), key(re.split(r"\s+[-–—]\s+", name)[0]),
+                      key(re.split(r"\s+[-–—]\s+", wid)[0])}:
+            by_name[label].append(wid)
+
+    def resolve(label):
+        # Aeldari missile launchers are shortened to "missile launcher" in options.
+        for token in (key(label), key(label).removesuffix("s"), key("Aeldari " + label)):
+            if token in by_name:
+                return by_name[token]
+        return []
+
+    def profiles(items):
+        return tuple(w for item in items for w in defs.get(item, {}).get("GrantsWeapons", [item]))
+
+    old, count, labels = spec
+    choices = [resolve(label) for label in labels]
+    if not old and all(key(label) in {"gundrone", "markerdrone", "shielddrone"} for label in labels):
+        # Several T'au sheets encode all legal drone pairs as single bundles.
+        drone_ids = {"gundrone": "twin pulse carbine", "markerdrone": "marker drone", "shielddrone": "shield drone"}
+        ids = [drone_ids[key(label)] for label in labels]
+        bundles = [list(bundle) for size in range(1, count + 1) for bundle in combinations_with_replacement(ids, size)]
+        legal = {tuple(sorted(bundle)) for bundle in bundles}
+        singles = {(item,) for item in ids}
+        matches = []
+        for group in gear["Options"]:
+            if set(group) != {"Max", "Options"} or any(set(c) != {"Items"} for c in group["Options"]):
+                continue
+            existing = {tuple(sorted(c["Items"])) for c in group["Options"]}
+            if group["Max"] == 1 and existing == legal:
+                return True
+            if group["Max"] == count and existing == singles:
+                matches.append(group)
+        if len(matches) == 1 and all(item in defs or item in weapons for item in ids):
+            matches[0].update(Max=1, Options=[{"Items": bundle} for bundle in bundles])
+            return True
+    if any(not c for c in choices) or len(set(map(tuple, choices))) != len(choices):
+        return False
+    replaces = resolve(old) if old else []
+    initial = gear["InitialWargear"]
+    initial = initial.copy()
+    indices = [i for i, item in enumerate(initial) if old and profiles([item]) == tuple(replaces)]
+    if old:
+        quantities = re.findall(r"\b(\d+)\s+" + re.escape(old) + r"(?=[;,.]|$)", clean(loadout), re.I)
+        if len(quantities) != 1 or not indices or len(replaces) != 1:
+            return False
+        count = int(quantities[0])
+        if not 2 <= count <= 4 or len(indices) > count:
+            return False
+        for _ in range(count - len(indices)):
+            indices.append(len(initial))
+            initial.append(replaces[0])
+        if any(replaces[0] in opt.get("Replaces", []) and len(opt["Replaces"]) != 1 for opt in gear["Options"]):
+            return False
+    expected = set(map(tuple, choices))
+    groups = []
+    for opt in gear["Options"]:
+        if profiles(opt.get("Replaces", [])) != tuple(replaces):
+            continue
+        actual = {profiles(c["Items"]) for c in opt["Options"]}
+        if not actual & expected:
+            continue
+        if actual != expected or set(opt) - {"Max", "Replaces", "Options"} or any(set(c) != {"Items"} for c in opt["Options"]):
+            return False
+        groups.append(opt)
+    if len(groups) == count and all(g.get("Max") == 1 for g in groups):
+        picks = [tuple(c["Items"]) for g in groups for c in g["Options"]]
+        if len(set(picks)) == len(picks) and (not old or len(set(initial[i] for i in indices)) == count):
+            return True
+    if (not groups and not new_sheet) or len(groups) > 1 or (groups and groups[0].get("Max") not in (1, count)):
+        return False
+
+    pending = {}
+    def slot_items(items, slot):
+        if slot == 1:
+            return items.copy()
+        base = re.split(r"\s+[-–—]\s+", items[0])[0] if len(items) > 1 else items[0]
+        alias = f"{base} {slot}"
+        source = defs.get(base, {})
+        if set(source) - {"Key", "DisplayName", "Cost", "GrantsWeapons"} or any(i in defs for i in items if i != base):
+            raise ValueError
+        display = source.get("DisplayName") or re.split(r"\s+[-–—]\s+", weapons[items[0]].get("DisplayName") or base)[0]
+        definition = dict(Key=alias, DisplayName=display, Cost=source.get("Cost", 0), GrantsWeapons=items.copy())
+        if alias in weapons or (alias in defs and (defs[alias].get("GrantsWeapons") != items or defs[alias].get("Cost", 0) != definition["Cost"]
+                or set(defs[alias]) - set(definition))) or (alias in pending and definition != pending[alias]):
+            raise ValueError
+        if alias not in defs:
+            pending[alias] = definition
+        return [alias]
+
+    new_groups = []
+    new_initial = initial.copy()
+    try:
+        for slot in range(1, count + 1):
+            opt = {"Max": 1}
+            if old:
+                opt["Replaces"] = slot_items(replaces, slot)
+                new_initial[indices[slot-1]] = opt["Replaces"][0]
+            opt["Options"] = [{"Items": slot_items(c, slot)} for c in choices]
+            new_groups.append(opt)
+    except ValueError:
+        return False
+    position = gear["Options"].index(groups[0]) if groups else len(gear["Options"])
+    gear["Options"][position:position + len(groups)] = new_groups
+    gear["InitialWargear"] = new_initial
+    definitions.extend(pending.values())
+    return True
+
+
 def refresh_simple_equipment(unit, sheet, export):
     # Parse the common single-model replacement form. Preserve detachment options,
     # per-slot aliases, ability references, conditional choices and complex loadouts.
@@ -622,6 +912,14 @@ def refresh_simple_equipment(unit, sheet, export):
     if len(models) != 1 or len(models[0]["Wargear"]) != 1:
         return
     gear = models[0]["Wargear"][0]
+    for row in export.records("options", sheet):
+        description = clean(row["description"])
+        spec = repeated_option(description)
+        if spec:
+            if not sync_repeated_slots(unit, models[0], spec, sheet["loadout"]):
+                export.notes.add("repeated wargear requires manual mapping", sheet["link"] + " " + description.splitlines()[0])
+        elif re.search(r"up to .*? of the following|each of this model", description, re.I):
+            export.notes.add("conditional wargear requires manual mapping", sheet["link"] + " " + description.splitlines()[0])
     if any(set(o) - {"Replaces", "Options", "Max"} for o in gear["Options"]):
         return
     names = defaultdict(set)
@@ -722,6 +1020,8 @@ def supplement_from_pages(export, rosters, folder):
     def get_page(faction):
         if folder:
             path = folder/(faction + ".html")
+            if not path.exists():
+                path = folder/(links[faction].rstrip("/").rsplit("/", 1)[-1] + ".html")
             return path.read_bytes() if path.exists() else None
         url = links[faction] + "/datasheets.html"
         for attempt in range(3):
@@ -777,14 +1077,17 @@ def supplement_from_pages(export, rosters, folder):
             cards[f].extend(extra)
         for faction, parsed in cards.items():
             for html in parsed:
-                sid = "html:" + faction + ":" + html["Name"]
+                sid = "html:" + faction + ":" + html["Name"] + (":legends" if html["Legends"] else "")
                 identity = faction, key(html["Name"])
-                if identity in export.index:
+                if sid in export.sheets:
+                    continue
+                existing = export.find(faction, {"Id": html["Name"]}, "", html["Legends"])
+                if existing:
                     continue
                 stub = dict(id=sid, name=html["Name"], faction_id=faction, source_id="", virtual="false",
                             link=links[faction] + "/datasheets.html#" + html["Name"].replace(" ", "-"),
                             transport="", loadout="", damaged_w="", damaged_description="", is_support="",
-                            leader_footer="")
+                            leader_footer="", html_legends=html["Legends"], complete_abilities=html["HasCompleteAbilities"])
                 export.sheets[sid] = stub
                 export.index[identity].append(stub)
                 for profile in html["Profiles"]:
@@ -802,6 +1105,8 @@ def supplement_from_pages(export, rosters, folder):
                         A=v["A"], S=v["S"], AP=v["AP"], D=v["D"], description=", ".join(weapon["Keywords"])))
                 for name, value in html["Abilities"].items():
                     export.by["Datasheets_abilities"][sid].append(dict(name=name, description=value, type="Datasheet", ability_id="", parameter=""))
+                for name in html["ArmyAbilities"]:
+                    export.by["Datasheets_abilities"][sid].append(dict(name=name, description="", type="Faction", ability_id="", parameter=""))
                 for name in html["CoreAbilities"]:
                     export.by["Datasheets_abilities"][sid].append(dict(name=name, description="", type="Core", ability_id="", parameter=""))
                 for size in html["Composition"]:

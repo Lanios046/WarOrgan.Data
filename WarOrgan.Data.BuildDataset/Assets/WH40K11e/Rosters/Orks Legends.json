@@ -2337,10 +2337,6 @@
           "Text": "This unit's ranged attacks can re-roll hit rolls."
         },
         {
-          "Title": "Ded Glowy Ammo (Aura)",
-          "Text": "Enemy units within 6\" of this model have -1 T."
-        },
-        {
           "Title": "Ded Glowy Ammo",
           "Text": "Enemy units within 6\" of this model have -1 T."
         }

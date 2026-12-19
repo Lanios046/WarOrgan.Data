@@ -114,10 +114,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Close-quarters Firepower",
-          "Text": "This unit's attacks that target an enemy unit within 9\" of this unit have +1S"
-        },
-        {
           "Title": "Close-quarters Firestorm",
           "Text": "This unit’s attacks that target an enemy unit within 9\" of this unit have +1 S."
         }
@@ -4029,10 +4025,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Finest Hour (Once per battle, per unit)",
           "Text": "In the Fight phase, when this unit is selected to fight, you can use this ability. If you do, this model’s melee attacks have:\n- +3 A.\n- [Devastating Wounds]."
         },
@@ -4441,10 +4433,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Refuse to Yield",
           "Text": "Attacks allocated to this model have -1 D."
         },
@@ -4810,10 +4798,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "Tactical Fluidity (Once per battle round, per unit)",
           "Text": "- In your Shooting phase, when this unit has shot, if this unit is unengaged, this unit can make a normal move of up to D6\".\n- Or: At the end of your opponent’s Fight phase if this unit is engaged, this unit can make a fall-back move of up to 6\"."
         },
@@ -5081,10 +5065,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Unstoppable Valour",
@@ -5444,10 +5424,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Into the Fray",
@@ -5849,10 +5825,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Angel's Wrath",
@@ -8727,6 +8699,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 4, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -9946,10 +9922,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Overlapping Detonations",
-          "Text": "In your Shooting phase, when this unit is selected to shoot you can select one enemy unit visible to it. This unit’s heavy bolters that targeted that selected unit have [BLAST 1]."
-        },
-        {
           "Title": "Overlapping Destruction",
           "Text": "In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [Blast 1]."
         }
@@ -10827,10 +10799,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "Aqullon Optics",
-          "Text": "This unit's ranged attacks that target a Monster/Vehicle unit can:\n▪ Re-roll one hit roll.\n▪ Re-roll one wound roll.\n▪ Re-roll one damage roll."
-        },
         {
           "Title": "Aquilon Optics",
           "Text": "This unit’s ranged attacks that target a MONSTER/VEHICLE unit can:\n- Re-roll one hit roll.\n- Re-roll one wound roll.\n- Re-roll one damage roll."
@@ -16810,14 +16778,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "[Psychic Abilities] - Veil of Time (Psychic Level 1)",
-          "Text": "When this unit is selected to make an advance move, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ This unit can change that advance roll to a 6."
-        },
-        {
-          "Title": "[Psychic Abilities] - Force Dome (Psychic Level 1)",
-          "Text": "In your Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ This unit has 4+ InSv until the start of your next turn."
-        },
-        {
           "Title": "Psychic Hood (Psychic)",
           "Text": "This unit has Feel No Pain 4+ against psychic attacks."
         },
@@ -17096,14 +17056,6 @@
         "WargearDefinitions": []
       },
       "UnitAbilities": [
-        {
-          "Title": "[Psychic Abilities] - Shrouding (Psychic Level 1)",
-          "Text": "When an enemy unit targets this unit, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ Attacks that target this unit have -1 to hit rolls until the end of the phase."
-        },
-        {
-          "Title": "[Psychic Abilities] - Soul Sight (Psychic Level 1)",
-          "Text": "In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ Select one visible enemy unit. Ranged attacks that target that enemy unit have [IGNORES COVER]."
-        },
         {
           "Title": "Psychic Hood (Psychic)",
           "Text": "This unit has Feel No Pain 4+ against psychic attacks."
@@ -17396,14 +17348,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "[Psychic Abilities] - Might of Heroes (Psychic Level 1)",
-          "Text": "In the Fight phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ This unit's melee attacks have +2 S."
-        },
-        {
-          "Title": "[Psychic Abilities] - Thunderous Force (Psychic Level 1)",
-          "Text": "In your Shooting phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n▪ On a 1, this unit is battle-shocked.\n▪ This unit's ranged attacks have +6\" R."
         },
         {
           "Title": "Psychic Hood (Psychic)",
@@ -19832,10 +19776,6 @@
           "Text": "When this unit makes a move, this unit can:\n- Move through all types of model.\n- Ignore all vertical distance for the purposes of how far this unit has moved."
         },
         {
-          "Title": "Grav-chute",
-          "Text": "This unit has Deep Strike."
-        },
-        {
           "Title": "Grav-chutes",
           "Text": "This unit has Deep Strike."
         }
@@ -21694,10 +21634,6 @@
       },
       "UnitAbilities": [
         {
-          "Title": "Sternguard Focus",
-          "Text": "This unit's ranged attacks can re-roll hit rolls of 1"
-        },
-        {
           "Title": "Veteran Marksmen",
           "Text": "This unit’s ranged attacks can re-roll hit rolls of 1."
         }
@@ -22973,7 +22909,12 @@
           "Text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks made with an accelerator autocannon. Until the start of your next turn, while this unit is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Infantry",
         "Grenades",
@@ -23175,10 +23116,6 @@
         {
           "Title": "Techmarine",
           "Text": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative."
-        },
-        {
-          "Title": "Blessing of the Omnissiah",
-          "Text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model:\n▪ That VEHICLE model heals D3 wounds.\n▪ That VEHICLE model's attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase."
         },
         {
           "Title": "Blessings of the Omnissiah",

@@ -40,24 +40,8 @@
           "Text": "The area of the battlefield within 6\" of this model is within your army’s Shadow of Chaos."
         },
         {
-          "Title": "Shadow Form",
-          "Text": "At the start of the battle round, select one Shadow Form ability. Until the end of the battle round, this model has that ability."
-        },
-        {
-          "Title": "Damaged: 1-6 wounds remaining",
-          "Text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Disciples of Be'lakor",
-          "Text": "- This unit has the Dark Pacts army rule, and can use it as described in _Codex: Chaos Space Marines_, even though your Army Faction is not Heretic Astartes. If this unit is Be’lakor, it automatically passes the Leadership test required for Dark Pacts.\n- Shadow Legion Heretic Astartes models in this unit have the Deep Strike ability."
-        },
-        {
           "Title": "Supreme Commander",
           "Text": "If this model is in your army, it must be your WARLORD."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Shadow Form Abilities",
@@ -74,6 +58,10 @@
         {
           "Title": "Shadow Lord (Aura, Psychic)",
           "Text": "While a friendly Legiones Daemonica or Shadow Legion unit is within 6\" of this model, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
+        },
+        {
+          "Title": "Damaged: 1-7 Wounds Remaining",
+          "Text": "While this model has 1-7 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -335,10 +323,6 @@
         {
           "Title": "Grotesque Regeneration",
           "Text": "At the end of each phase, if a Beasts of Nurgle model in this unit has lost any wounds but is not destroyed, that model regains all of its lost wounds."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "Infos": [
@@ -519,10 +503,6 @@
         {
           "Title": "Brass Stampede",
           "Text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of this unit and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers D3 mortal wounds."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         },
         {
           "Title": "Instrument of Chaos",
@@ -762,10 +742,6 @@
           "Text": "Each time an enemy unit (excluding Monsters and Vehicles) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests."
         },
         {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
-        },
-        {
           "Title": "Instrument of Chaos",
           "Text": "Add 1 to Charge rolls made for the bearer’s unit."
         },
@@ -930,10 +906,6 @@
         {
           "Title": "A Gory Path",
           "Text": "Each time this model’s unit Consolidates, it can move up to 6\" instead of up to 3\"."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         }
       ],
       "LeaderInfo": {
@@ -1130,14 +1102,6 @@
         {
           "Title": "Greater Daemon of Khorne (Aura)",
           "Text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -1508,10 +1472,6 @@
         {
           "Title": "Exploding Horrors",
           "Text": "Each time this unit is selected to fight, you can select one enemy unit within Engagement Range of it, then select one or more BRIMSTONE HORROR models in this unit. For each BRIMSTONE HORROR model you select, roll one D6: on a 4+, that model is destroyed and that enemy unit suffers 1 mortal wound."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -1545,8 +1505,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deep Strike",
-        "Infiltrators",
-        "Stealth"
+        "Infiltrators"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -1713,10 +1672,6 @@
         {
           "Title": "Eldritch Flames (Psychic)",
           "Text": "In your Shooting phase, after this model has shot, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -1750,8 +1705,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -1985,10 +1939,6 @@
         {
           "Title": "Storm of Mutating Sorcery (Psychic)",
           "Text": "In your Shooting phase, after this model has shot, select one enemy Infantry unit hit by one or more of those attacks. That unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "LeaderInfo": {
@@ -2023,8 +1973,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deep Strike",
-        "Leader",
-        "Stealth"
+        "Leader"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -2226,14 +2175,6 @@
         {
           "Title": "Horrible Fascination (Psychic)",
           "Text": "At the start of your opponent’s Shooting phase, one PSYKER model from your army with this ability can use it. If it does, select one enemy unit within 12\" of and visible to that PSYKER model and roll one D6: on a 1, that PSYKER model suffers D3 mortal wounds; on a 2-5, until the end of the phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll; on a 6, that enemy unit is not eligible to shoot this phase."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "LeaderInfo": {
@@ -3055,14 +2996,6 @@
           "Text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test, subtracting 1 from the result if that enemy unit is Below Half-strength."
         },
         {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
-        },
-        {
           "Title": "Daemonic Icon",
           "Text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
         },
@@ -3402,10 +3335,6 @@
         {
           "Title": "Manifestation of Destruction",
           "Text": "This model cannot be your WARLORD and cannot be given Enhancements."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "LeaderInfo": {
@@ -3447,8 +3376,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deep Strike",
-        "Leader",
-        "Stealth"
+        "Leader"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -3651,10 +3579,6 @@
         {
           "Title": "Rider of the Immaterial Winds",
           "Text": "Once per battle, at the end of your opponent’s turn, if this model’s unit is not within Engagement Range of one or more enemy units, you can remove that unit from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "LeaderInfo": {
@@ -3689,8 +3613,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deep Strike",
-        "Leader",
-        "Stealth"
+        "Leader"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -3921,10 +3844,6 @@
         {
           "Title": "Fortification",
           "Text": "While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "Infos": [
@@ -4033,14 +3952,6 @@
         {
           "Title": "Soporific Musk",
           "Text": "Each time an enemy unit (excluding MONSTERS and VEHICLES) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "Infos": [
@@ -4241,10 +4152,6 @@
         {
           "Title": "Bounding Leaps",
           "Text": "This unit is eligible to shoot in a turn in which it Fell Back."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -4270,8 +4177,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -4468,10 +4374,6 @@
         {
           "Title": "Hunters from the Warp",
           "Text": "At the end of your opponent’s turn, if this unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         },
         {
           "Title": "Collar of Khorne",
@@ -4674,10 +4576,6 @@
         {
           "Title": "Altered Reality (Psychic)",
           "Text": "Once per battle round, after a Hit roll, a Wound roll, or a saving throw is made for this model, you can change the result of that roll to an unmodified 6."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "LeaderInfo": {
@@ -4713,8 +4611,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deep Strike",
-        "Leader",
-        "Stealth"
+        "Leader"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -4954,14 +4851,6 @@
         {
           "Title": "Greater Daemon of Nurgle (Aura)",
           "Text": "While a friendly NURGLE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Reverberating Summons",
@@ -5302,14 +5191,6 @@
         {
           "Title": "Cutting Down the Foe",
           "Text": "Each time a model in this unit makes a melee attack, if this unit made a Charge move this turn, improve the Strength and Damage characteristics of that attack by 1."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "Infos": [
@@ -5776,14 +5657,6 @@
         {
           "Title": "Discordant Disruption (Aura)",
           "Text": "While an enemy PSYKER unit is within 12\" of this model, Psychic weapons equipped by models in that unit have the [HAZARDOUS] ability."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "LeaderInfo": {
@@ -6012,14 +5885,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
-          "Title": "One Head Looks Back (Aura)",
-          "Text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP."
         },
         {
           "Title": "Damaged: 1-7 wounds remaining",
@@ -6531,20 +6396,8 @@
           "Text": "While a friendly SLAANESH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
         },
         {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
-        },
-        {
           "Title": "Shining aegis",
           "Text": "The bearer has a Save Characteristic of 3+."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -6901,10 +6754,6 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
-        },
-        {
           "Title": "DAEMONIC ALLEGIANCE",
           "Text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below:\nKHORNE – This model is additionally equipped with: torrent of burning blood\nTZEENTCH – This model is additionally equipped with: warp gaze\nNURGLE – This model is additionally equipped with: phlegm bombardment\nSLAANESH – This model is additionally equipped with: scream of despair"
         }
@@ -7241,14 +7090,6 @@
         {
           "Title": "Greater Daemon of Tzeentch (Aura)",
           "Text": "While a friendly TZEENTCH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -7280,8 +7121,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deadly Demise D6",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -7574,10 +7414,6 @@
         {
           "Title": "Damaged: 1-5 wounds remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         },
         {
           "Title": "DAEMONIC ALLEGIANCE",
@@ -7884,14 +7720,6 @@
           "Text": "Models in this unit have a 5+ invulnerable save."
         },
         {
-          "Title": "Mischief Makers (Aura)",
-          "Text": "Each time an enemy unit (excluding TITANIC units) within Engagement Range of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
-        },
-        {
           "Title": "Mischief Makers",
           "Text": "Each time an enemy unit (excluding TITANIC units) within Engagement Range of one or more units with this ability is selected to fight, until the end of the phase, each time a model in that enemy unit makes a melee attack, subtract 1 from the Hit roll."
         }
@@ -8057,10 +7885,6 @@
           "Text": "If, at any point, this unit contains no PINK HORROR models, use the BLUE HORRORS datasheet for this unit.\nDesigner’s Note: While this unit contains one or more PINK HORROR models, the Sullen Malevolence and Exploding Horrors abilities from the BLUE HORRORS datasheet do not apply to this unit."
         },
         {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
-        },
-        {
           "Title": "Daemonic Icon",
           "Text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
         },
@@ -8115,8 +7939,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -8301,10 +8124,6 @@
         {
           "Title": "Death’s Heads",
           "Text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly NURGLE LEGIONES DAEMONICA unit makes an attack that targets that unit, you can re-roll the Wound roll."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         },
         {
           "Title": "Daemonic Icon",
@@ -8562,10 +8381,6 @@
           "Text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
         },
         {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
-        },
-        {
           "Title": "Daemonic Icon",
           "Text": "Models in the bearer’s unit have a Leadership characteristic of 6+."
         },
@@ -8731,10 +8546,6 @@
         {
           "Title": "Feculent Despair (Aura, Psychic)",
           "Text": "While an enemy unit is within 6\" of this model, each time that unit takes a Battle-shock test, subtract 1 from that test."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "LeaderInfo": {
@@ -8912,10 +8723,6 @@
         {
           "Title": "Champion Slayer",
           "Text": "Each time this model makes a melee attack that targets a CHARACTER or MONSTER unit, you can re-roll the Wound roll. Each time this model destroys an enemy CHARACTER or MONSTER unit, this model regains up to D6 lost wounds."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         }
       ],
       "Infos": [
@@ -9124,10 +8931,6 @@
         {
           "Title": "Greater Daemon of Nurgle (Aura)",
           "Text": "While a friendly NURGLE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -9356,10 +9159,6 @@
         {
           "Title": "Slashing Dive",
           "Text": "In your Movement phase, after this unit ends a Normal move, you can select one enemy unit it moved over during that move and roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound."
-        },
-        {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
         }
       ],
       "Infos": [
@@ -9385,8 +9184,7 @@
       ],
       "CoreAbilities": [
         "Invulnerable Save",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"
@@ -9536,14 +9334,6 @@
         {
           "Title": "Unholy Speed",
           "Text": "You can re-roll Advance and Charge rolls made for this unit."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         },
         {
           "Title": "Daemonic Icon",
@@ -9760,14 +9550,6 @@
         {
           "Title": "Greater Daemon of Slaanesh (Aura)",
           "Text": "While a friendly SLAANESH LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -10073,10 +9855,6 @@
         {
           "Title": "Greater Daemon of Khorne (Aura)",
           "Text": "While a friendly KHORNE LEGIONES DAEMONICA unit is within 6\" of this model, that unit is within your army’s Shadow of Chaos."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -10303,10 +10081,6 @@
         {
           "Title": "Fortification",
           "Text": "While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         }
       ],
       "Infos": [
@@ -10417,10 +10191,6 @@
         {
           "Title": "Skulls of the Fallen",
           "Text": "In your Shooting phase, after this model has shot, select one enemy unit that was hit by one or more of those attacks. That unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         }
       ],
       "Infos": [
@@ -10646,10 +10416,6 @@
         {
           "Title": "Devastating Charge",
           "Text": "Each time this model’s unit ends a Charge move, each enemy unit within Engagement Range of that unit must take a Battle-shock test."
-        },
-        {
-          "Title": "Murderer's Cowl",
-          "Text": "This unit is eligible to shoot and declare a charge in a turn in which it Advanced."
         }
       ],
       "LeaderInfo": {
@@ -11030,14 +10796,6 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
-        },
-        {
           "Title": "DAEMONIC ALLEGIANCE",
           "Text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below:\nKHORNE – This model is additionally equipped with: torrent of burning blood\nTZEENTCH – This model is additionally equipped with: warp gaze\nNURGLE – This model is additionally equipped with: phlegm bombardment\nSLAANESH – This model is additionally equipped with: scream of despair"
         }
@@ -11348,10 +11106,6 @@
         {
           "Title": "Disease of Mirth (Aura)",
           "Text": "At the start of the Fight phase, every enemy unit (excluding MONSTERS and VEHICLES) within 6\" of this model must take a Battle-shock test."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "LeaderInfo": {
@@ -11516,10 +11270,6 @@
         {
           "Title": "Meet Your Quota!",
           "Text": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
-        },
-        {
-          "Title": "Gloam Rot",
-          "Text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll."
         }
       ],
       "LeaderInfo": {
@@ -11724,10 +11474,6 @@
         {
           "Title": "Delightful Agonies",
           "Text": "The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
         }
       ],
       "LeaderInfo": {
@@ -12425,10 +12171,6 @@
         {
           "Title": "Dazzling Acrobatics",
           "Text": "This model is eligible to declare a charge in a turn in which it Advanced or Fell Back."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
         }
       ],
       "Infos": [
@@ -12590,18 +12332,6 @@
         {
           "Title": "Tormentbringer (Aura)",
           "Text": "While a friendly Slaanesh Legiones Daemonica unit is within 6\" of this model, melee weapons in that unit have the [SUSTAINED HITS 1] ability."
-        },
-        {
-          "Title": "Hysterical Frenzy",
-          "Text": "Each time a model in this model’s unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         },
         {
           "Title": "Hysterical Frenzy (Psychic)",
@@ -12873,14 +12603,6 @@
         {
           "Title": "Symphony of Pain (Psychic)",
           "Text": "At the end of your Movement phase, you can select one enemy unit that is Battle-shocked and within 12\" of this model. Until the end of the turn, each time a SLAANESH LEGIONES DAEMONICA model from your army makes an attack that targets that enemy unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
-        },
-        {
-          "Title": "Seductive Gambit",
-          "Text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1."
-        },
-        {
-          "Title": "Shadow's Caress",
-          "Text": "Enemy units cannot use the Fire Overwatch Stratagem to shoot at this unit."
         }
       ],
       "LeaderInfo": {
@@ -13065,10 +12787,6 @@
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "Title": "Penumbral Puppetry",
-          "Text": "This unit has Stealth. Each time a melee attack targets this unit, subtract 1 from the Hit roll."
-        },
-        {
           "Title": "DAEMONIC ALLEGIANCE",
           "Text": "When you select this model to include in your army, you must select one of the keywords below. Until the end of the battle, this model has that keyword and the additional wargear stated for that keyword below:\nKHORNE – This model is additionally equipped with: torrent of burning blood\nTZEENTCH – This model is additionally equipped with: warp gaze\nNURGLE – This model is additionally equipped with: phlegm bombardment\nSLAANESH – This model is additionally equipped with: scream of despair"
         }
@@ -13105,8 +12823,7 @@
       "CoreAbilities": [
         "Invulnerable Save",
         "Deadly Demise D3",
-        "Deep Strike",
-        "Stealth"
+        "Deep Strike"
       ],
       "FactionKeywords": [
         "Legiones Daemonica"

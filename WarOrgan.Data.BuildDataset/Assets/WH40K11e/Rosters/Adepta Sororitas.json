@@ -1444,10 +1444,6 @@
           "Text": "Each time a model in the bearer's unit makes an attack, re-roll a Hit roll of 1."
         },
         {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "One Shot",
           "Text": "The bearer can only shoot with this weapon once per battle."
         }
@@ -1898,10 +1894,6 @@
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
           "Text": "When you target this unit with a core stratagem, that use is -1 CP."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "LeaderInfo": {
@@ -6106,10 +6098,6 @@
         {
           "Title": "Judged for Execution",
           "Text": "At the end of your Movement phase, you can select one enemy unit within 18\" of and visible to this model. Until the start of your next Command phase, each time a friendly ADEPTA SORORITAS model makes an attack that targets that enemy unit, that attack has the [LETHAL HITS] ability."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -6401,10 +6389,6 @@
         {
           "Title": "The Pulpit of Saint Holline’s Basilica",
           "Text": "This unit has Stealth\nMelee attacks that target this unit have -1 to hit rolls"
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "Tactical Leader (Once per battle round, per army)",
@@ -7318,10 +7302,6 @@
         {
           "Title": "Supreme Commander",
           "Text": "If this model is in your army, it must be your Warlord."
-        },
-        {
-          "Title": "Strategic Commander",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         }
       ],
       "Infos": [
@@ -12066,30 +12046,6 @@
         {
           "Title": "Relics of the Matriarchs",
           "Text": "At the start of the battle round, select up to two of the abilities in the Relics of the Matriarchs section (see left). Until the start of the next battle round, this model has those abilities."
-        },
-        {
-          "Title": "Relic of the Matriarch - The Fiery Heart (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, add 2\" to that unit's Move characteristic and add 1 to the Advance and Charge rolls made for that unit."
-        },
-        {
-          "Title": "Relic of the Matriarch - Censer of the Sacred Rose (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, you can re-roll all Battle-shock tests taken for that unit."
-        },
-        {
-          "Title": "Relic of the Matriarch - Simulacrum of the Ebon Chalice (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, that unit can perform up to two Acts of Faith per phase, instead of only one."
-        },
-        {
-          "Title": "Relic of the Matriarch - Simulacrum of the Argent Shroud (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, each time a model in that unit makes a ranged attack, re-roll a Wound roll of 1."
-        },
-        {
-          "Title": "Relic of the Matriarch - Icon of the Valorous Heart (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, models in that unit have the Feel No Pain 6+ ability."
-        },
-        {
-          "Title": "Relic of the Matriarch - Petals of the Bloody Rose (Aura)",
-          "Text": "While a friendly Adepta Sororitas unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by model in that unit by 1."
         },
         {
           "Title": "Solemn Procession",

@@ -1735,10 +1735,6 @@
           "Text": "This model has a 4+ invulnerable save."
         },
         {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
-        },
-        {
           "Title": "High King of Fenris (Once per battle round, per unit)",
           "Text": "In your Movement phase, select up to one friendly ADEPTUS ASTARTES unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is."
         },
@@ -2510,10 +2506,6 @@
         {
           "Title": "Invulnerable Save",
           "Text": "This model has a 4+ invulnerable save."
-        },
-        {
-          "Title": "Transhuman Strategist",
-          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
         },
         {
           "Title": "War Howl",

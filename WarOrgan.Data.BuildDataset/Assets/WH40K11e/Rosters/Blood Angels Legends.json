@@ -54,6 +54,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Brother Corbulo – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -257,6 +261,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Captain Tycho – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -845,6 +853,10 @@
         {
           "Title": "Unit composition",
           "Text": "1-1 Gabriel Seth – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -1049,7 +1061,12 @@
           "Text": "Once per turn, at the end of your Movement phase, one Psyker from your army with this ability can use it. If it does, roll one D6: on a 1, that Psyker suffers D3 mortal wounds; on a 2+, select one friendly Adeptus Astartes Infantry unit within 12\" of that Psyker and remove the selected unit from the battlefield, then set it up again anywhere on the battlefield that is more than 8\" horizontally away from all enemy models."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Walker",
@@ -2497,10 +2514,6 @@
           "Text": "You can re-roll Charge rolls made for this unit."
         },
         {
-          "Title": "Attached Leader",
-          "Text": "If a Chaplain model from your army with the Leader ability can be attached to Assault Intercessors with Jump Packs or an Assault Squad with Jump Packs, it can be attached to this unit instead.\n\n\nIf a Character unit from your army with the Leader ability can be attached to a Death Company Marines with Jump Packs unit, it can be attached to this unit instead."
-        },
-        {
           "Title": "Black Rage",
           "Text": "Each time this model makes a melee attack, you can re-roll the Hit roll. While this model’s unit is not within 6\" of one or more friendly BLOOD ANGELS CHARACTER models, or 12\" of one or more friendly CHAPLAIN models, it cannot be selected to Fall Back and its Objective Control characteristic is 0."
         },
@@ -2521,6 +2534,10 @@
         {
           "Title": "Unit composition",
           "Text": "5-10 Death Company Marines with Jump Packs"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -3046,10 +3063,6 @@
           "Text": "Each time a model in this unit makes an attack, that attack has the [SUSTAINED HITS 1] ability if this unit is below its Starting Strength, or the [SUSTAINED HITS 2] ability if this unit is Below Half-strength."
         },
         {
-          "Title": "Attached Leader",
-          "Text": "If a Chaplain model from your army with the Leader ability can be attached to a Tactical Squad, it can be attached to this unit instead.\n\n\nIf a Character unit from your army with the Leader ability can be attached to a Death Company Marines unit, it can be attached to this unit instead."
-        },
-        {
           "Title": "Black Rage",
           "Text": "Each time a model in this unit makes a melee attack, you can re-roll the Hit roll. While this unit is not within 6\" of one or more friendly BLOOD ANGELS CHARACTER models, or not within 12\" of one or more friendly CHAPLAIN models, it cannot be selected to Fall Back and its Objective Control characteristic is 0."
         },
@@ -3066,6 +3079,10 @@
         {
           "Title": "Weapon profile: Astartes chainsword (Melee)",
           "Text": "Range Melee, A 4, WS 3, S 4, AP -1, D 1\n"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [
@@ -3609,6 +3626,10 @@
         {
           "Title": "Wargear restriction",
           "Text": "A meltagun can be replaced only if selected with blood talons or twin Furioso fists. A magna-grapple removes the Smoke keyword."
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [

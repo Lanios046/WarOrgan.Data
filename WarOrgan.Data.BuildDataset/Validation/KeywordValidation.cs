@@ -20,6 +20,7 @@ public static class KeywordValidation
             .SelectMany(a => a.UnitIncludeRules ?? [])
             .SelectMany(r => r.AddedKeywords ?? []));
 
+        definition.CategoryKeywords.Select(category => category.Keyword).ValidateUnique("Category keywords", StringComparer.Ordinal);
         foreach (var category in definition.CategoryKeywords)
             if (!keywords.Contains(category.Keyword))
                 LoggingBuffer.Error($"Category keyword '{category.Keyword}' does not match any unit.");
@@ -31,12 +32,9 @@ public static class KeywordValidation
         {
             var unitKeywords = unit.Keywords.Concat(
                 unit.UnitComposition.ModelCompositions.SelectMany(model => model.Keywords));
-            var matches = definition.CategoryKeywords
-                .Where(category => unitKeywords.Contains(category.Keyword, StringComparer.Ordinal))
-                .ToList();
-
-            if (matches.Count != 1)
-                LoggingBuffer.Error($"{unit.Id}: expected exactly one category keyword, found {matches.Count}.");
+            // The client selects the first match in declaration order.
+            if (!definition.CategoryKeywords.Any(category => unitKeywords.Contains(category.Keyword, StringComparer.Ordinal)))
+                LoggingBuffer.Error($"{unit.Id}: no matching category keyword.");
         }
     }
 

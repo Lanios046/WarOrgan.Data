@@ -53,12 +53,8 @@
           "Text": "Each time this model ends a Normal move, you can select one enemy unit it moved across during that move and roll six D6: for each 3+, that unit suffers 1 mortal wound."
         },
         {
-          "Title": "Damaged: 1-5 wounds remaining",
+          "Title": "Damaged: 1-5 Wounds Remaining",
           "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [
@@ -327,10 +323,6 @@
         {
           "Title": "Interceptor",
           "Text": "Each time this model makes a ranged attack that targets a unit that can FLY, add 1 to the Hit roll."
-        },
-        {
-          "Title": "Mortal Sorcery (Aura)",
-          "Text": "While a friendly SCINTILLATING LEGIONS PSYKER unit from your army is within 6\" of and visible to this unit, that SCINTILLATING LEGIONS unit has the Cabal of Sorcerers ability."
         }
       ],
       "Infos": [

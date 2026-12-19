@@ -185,7 +185,12 @@
         ],
         "Features": 0
       },
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Character",
         "Infantry",
@@ -197,7 +202,6 @@
       ],
       "CoreAbilities": [
         "Deep Strike",
-        "Leader",
         "Support"
       ],
       "FactionKeywords": [
@@ -574,7 +578,12 @@
           "Text": "Landspeeder Vengeance unit only. This unit can re-roll:\n\n\n▪ Rolls to determine the A of a weapon.\n▪ Hazard rolls."
         }
       ],
-      "Infos": [],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
+        }
+      ],
       "Keywords": [
         "Vehicle",
         "Character",
@@ -968,6 +977,10 @@
         {
           "Title": "Attached Unit",
           "Text": "If a Character unit from your army with the Leader ability can be attached to a Terminator Squad, it can be attached to this unit instead."
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "Oath of Moment"
         }
       ],
       "Keywords": [

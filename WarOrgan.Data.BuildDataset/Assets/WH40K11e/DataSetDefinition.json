@@ -1137,83 +1137,6 @@
     {
       "Name": "Aeldari",
       "FactionKeyword": "Asuryani",
-      "CategoryKeywords": [
-        {
-          "Keyword": "Epic Hero",
-          "CategoryDisplayName": "Epic Hero",
-          "Priority": 12
-        },
-        {
-          "Keyword": "Character",
-          "CategoryDisplayName": "Characters",
-          "Priority": 11
-        },
-        {
-          "Keyword": "Aircraft",
-          "CategoryDisplayName": "Aircraft",
-          "Priority": 10
-        },
-        {
-          "Keyword": "Walker",
-          "CategoryDisplayName": "Walker",
-          "Priority": 9
-        },
-        {
-          "Keyword": "Dedicated Transport",
-          "CategoryDisplayName": "Dedicated Transports",
-          "Priority": 8
-        },
-        {
-          "Keyword": "Titanic",
-          "CategoryDisplayName": "Titanic",
-          "Priority": 7
-        },
-        {
-          "Keyword": "Battleline",
-          "CategoryDisplayName": "Battleline",
-          "Priority": 6
-        },
-        {
-          "Keyword": "Mounted",
-          "CategoryDisplayName": "Mounted",
-          "Priority": 5
-        },
-        {
-          "Keyword": "Monster",
-          "CategoryDisplayName": "Monster",
-          "Priority": 4
-        },
-        {
-          "Keyword": "Beast",
-          "CategoryDisplayName": "Beast",
-          "Priority": 3
-        },
-        {
-          "Keyword": "Vehicle",
-          "CategoryDisplayName": "Vehicle",
-          "Priority": 2
-        },
-        {
-          "Keyword": "Fortification",
-          "CategoryDisplayName": "Fortification",
-          "Priority": 1
-        },
-        {
-          "Keyword": "Infantry",
-          "CategoryDisplayName": "Infantry",
-          "Priority": 0
-        },
-        {
-          "Keyword": "Other Datasheets",
-          "CategoryDisplayName": "Other Datasheets",
-          "Priority": -1
-        },
-        {
-          "Keyword": "Allied Units",
-          "CategoryDisplayName": "Allied Units",
-          "Priority": -1
-        }
-      ],
       "Category": "Xenos",
       "MainColor": "#1E6E6E",
       "DarkColor": "#5EB0B0",
@@ -1607,20 +1530,60 @@
   ],
   "CategoryKeywords": [
     {
+      "Keyword": "Other Datasheets",
+      "CategoryDisplayName": "Other Datasheets"
+    },
+    {
+      "Keyword": "Epic Hero",
+      "CategoryDisplayName": "Epic Hero"
+    },
+    {
       "Keyword": "Character",
       "CategoryDisplayName": "Characters"
     },
     {
-      "Keyword": "Battleline",
-      "CategoryDisplayName": "Battleline"
+      "Keyword": "Aircraft",
+      "CategoryDisplayName": "Aircraft"
+    },
+    {
+      "Keyword": "Walker",
+      "CategoryDisplayName": "Walker"
     },
     {
       "Keyword": "Dedicated Transport",
       "CategoryDisplayName": "Dedicated Transports"
     },
     {
-      "Keyword": "Other Datasheets",
-      "CategoryDisplayName": "Other Datasheets"
+      "Keyword": "Titanic",
+      "CategoryDisplayName": "Titanic"
+    },
+    {
+      "Keyword": "Battleline",
+      "CategoryDisplayName": "Battleline"
+    },
+    {
+      "Keyword": "Mounted",
+      "CategoryDisplayName": "Mounted"
+    },
+    {
+      "Keyword": "Monster",
+      "CategoryDisplayName": "Monster"
+    },
+    {
+      "Keyword": "Beast",
+      "CategoryDisplayName": "Beast"
+    },
+    {
+      "Keyword": "Vehicle",
+      "CategoryDisplayName": "Vehicle"
+    },
+    {
+      "Keyword": "Fortification",
+      "CategoryDisplayName": "Fortification"
+    },
+    {
+      "Keyword": "Infantry",
+      "CategoryDisplayName": "Infantry"
     },
     {
       "Keyword": "Allied Units",
