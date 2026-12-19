@@ -53,6 +53,7 @@ public static class Validation
             unit.ValidateModelKeywords(roster.Name);
             unit.ValidateUnitWargear(roster.Name);
             unit.CheckForMatchingOptions(roster.Name);
+            unit.CheckForSharedChoices(roster.Name);
             unit.ValidateWargearDefs(roster.Name);
             unit.ValidateStatlines(roster);
 

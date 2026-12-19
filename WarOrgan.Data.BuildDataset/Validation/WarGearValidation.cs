@@ -78,6 +78,38 @@ public static class WarGearValidation
         }
     }
 
+    /// <summary>
+    /// The app blocks a choice in one option group once the identical choice is picked in another
+    /// group on the same model, even when the groups replace different wargear. Sometimes that is
+    /// intended (GW allows only one of the item), so warn rather than error; per-slot alias keys fix
+    /// the rest. Pairs already reported by <see cref="CheckForMatchingOptions"/> are skipped.
+    /// </summary>
+    public static void CheckForSharedChoices(this Unit unit, string factionName)
+    {
+        foreach (var modelComp in unit.UnitComposition.ModelCompositions)
+        {
+            var options = modelComp.Wargear.SelectMany(w => w.Options).ToList();
+
+            for (var i = 0; i < options.Count; i++)
+            {
+                var option = options[i];
+                foreach (var otherOption in options.Skip(i + 1))
+                {
+                    var matches = option.Options.Where(c => otherOption.Options.Any(c.AreEqual)).ToList();
+                    if (!matches.Any())
+                        continue;
+
+                    if (option.Replaces != null
+                        && option.Replaces.SequenceEqualUnordered(otherOption.Replaces)
+                        && !option.AreEqual(otherOption))
+                        continue;
+
+                    LoggingBuffer.Warn($"{factionName}.{unit.Id}.{modelComp.ModelName}: identical wargear choices in more than one option group [{string.Join(", ", option.Replaces ?? [])}] and [{string.Join(", ", otherOption.Replaces ?? [])}] => [{string.Join("; ", matches)}]");
+                }
+            }
+        }
+    }
+
     public static void ValidateWargearOptions(this Unit unit, FactionRoster roster, HashSet<string>? detachmentNames = null)
     {
         detachmentNames ??= roster.Detachments.Select(d => d.Name).ToHashSet();

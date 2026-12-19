@@ -34,6 +34,47 @@ public static class AssetUtils
         return dataset;
     }
 
+    // The client takes the first matching keyword from the dataset-wide list.
+    public static DatasetBuildModel ApplyFactionCategories(this DatasetBuildModel dataset)
+    {
+        var exported = new List<CategoryKeyword>();
+        foreach (var faction in dataset.Definition.Factions)
+        {
+            if (faction.CategoryKeywords is not { } rules)
+                continue;
+
+            var ordered = rules.OrderByDescending(rule => rule.Priority).ToList();
+            var markers = rules.ToDictionary(rule => rule.Keyword, rule =>
+                new CategoryKeyword($"Roster category: {faction.Name} / {rule.Keyword}",
+                    rule.CategoryDisplayName ?? rule.Keyword));
+            var used = new HashSet<string>();
+            foreach (var entry in dataset.Rosters.Where(entry => entry.Roster.Name == faction.Name))
+            {
+                foreach (var unit in entry.Roster.Units)
+                {
+                    var keywords = unit.Keywords.Concat(
+                        unit.UnitComposition.ModelCompositions.SelectMany(model => model.Keywords))
+                        .ToHashSet(StringComparer.Ordinal);
+                    var matches = ordered.Where(rule => keywords.Contains(rule.Keyword)).Take(2).ToArray();
+                    if (matches.Length == 0)
+                        throw new InvalidOperationException($"Missing category for {faction.Name}.{unit.Id}");
+                    var category = matches[0];
+                    if (matches.Length == 2 && category.Priority == matches[1].Priority)
+                        throw new InvalidOperationException($"Ambiguous category for {faction.Name}.{unit.Id}: {category.Keyword}, {matches[1].Keyword}");
+                    unit.Keywords.Add(markers[category.Keyword].Keyword);
+                    used.Add(category.Keyword);
+                }
+            }
+
+            exported.AddRange(ordered.Where(rule => used.Contains(rule.Keyword))
+                .Select(rule => markers[rule.Keyword]));
+            faction.CategoryKeywords = null;
+        }
+
+        dataset.Definition.CategoryKeywords.InsertRange(0, exported);
+        return dataset;
+    }
+
     /// <summary>
     /// Save all the things and compress into a .zip
     /// </summary>

@@ -1,0 +1,1785 @@
+﻿{
+  "Name": "Imperial Fists",
+  "Units": [
+    {
+      "Id": "DARNATH LYSANDER",
+      "DisplayName": "Darnath Lysander",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Darnath Lysander",
+            "StatlineRef": "Darnath Lysander",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "fist of dorn"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
+          "Title": "Icon of Obstinacy",
+          "Text": "Attacks that target this unit have -1 to hit rolls."
+        },
+        {
+          "Title": "Rampart (Once per battle, per army)",
+          "Text": "At the start of any phase, you can use this ability. If you do, this model has 2+ InSv until the end of the phase."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "TERMINATOR SQUAD",
+          "TERMINATOR ASSAULT SQUAD"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Combat Doctrines, Transhuman Strategist"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Fist of Dorn."
+        }
+      ],
+      "Keywords": [
+        "Epic Hero",
+        "Character",
+        "Infantry",
+        "Captain",
+        "Imperium",
+        "Terminator",
+        "Darnath Lysander"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Leader",
+        "Deep Strike"
+      ],
+      "FactionKeywords": [
+        "Adeptus Astartes",
+        "Imperial Fists"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Darnath Lysander",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "5\""
+            },
+            {
+              "Id": "T",
+              "Value": "6"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "7"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "50"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "fist of dorn",
+              "DisplayName": "Fist of Dorn",
+              "Keywords": "Cleave 1, Devastating Wounds",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "5"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "10"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 160
+        }
+      ]
+    },
+    {
+      "Id": "TOR GARADON",
+      "DisplayName": "Tor Garadon",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Tor Garadon",
+            "StatlineRef": "Tor Garadon",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "artificer grav gun",
+                  "hand of defiance"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Transhuman Strategist",
+          "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+        },
+        {
+          "Title": "Signum Array",
+          "Text": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That enemy unit cannot have the benefit of cover."
+        },
+        {
+          "Title": "Siege Captain",
+          "Text": "This model’s attacks that target a FORTIFICATION/MONSTER/VEHICLE unit have +2 S, AP and D."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "HEAVY INTERCESSOR SQUAD",
+          "AGGRESSOR SQUAD",
+          "ERADICATOR SQUAD WITH MELTA RIFLES",
+          "ERADICATOR SQUAD WITH HEAVY BOLTERS"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Combat Doctrines, Transhuman Strategist"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Artificer Grav-gun; 1 Hand of Defiance."
+        }
+      ],
+      "Keywords": [
+        "Epic Hero",
+        "Character",
+        "Infantry",
+        "Captain",
+        "Gravis",
+        "Tor Garadon",
+        "Imperium"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Leader"
+      ],
+      "FactionKeywords": [
+        "Adeptus Astartes",
+        "Imperial Fists"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Tor Garadon",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "5\""
+            },
+            {
+              "Id": "T",
+              "Value": "6"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "6"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "artificer grav gun",
+              "DisplayName": "Artificer Grav Gun",
+              "Keywords": "Anti-Vehicle 2+",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "hand of defiance",
+              "DisplayName": "Hand of Defiance",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "5"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "12"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 90
+        }
+      ]
+    }
+  ],
+  "Detachments": [
+    {
+      "Name": "Gladius Task Force",
+      "Cost": 3,
+      "Rule": {
+        "Title": "Codex Discipline",
+        "Text": "You can select one Combat Doctrine one additional time per battle."
+      },
+      "ForceDispositions": [
+        "Priority Assets",
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ARMOUR OF CONTEMPT",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
+        },
+        {
+          "Name": "A WORTHY DEATH",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+        },
+        {
+          "Name": "MIGHT OF ANGELS",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s melee attacks have [Lance]."
+        },
+        {
+          "Name": "ADAPTIVE STRATEGY",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Command phase.",
+          "Target": "One friendly ADEPTUS ASTARTES unit.",
+          "Effect": "Select one combat doctrine. That combat doctrine is active for your unit until the start of your next Command phase."
+        },
+        {
+          "Name": "STORM OF DEVASTATION",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s ranged attacks have [IGNORES COVER]."
+        },
+        {
+          "Name": "RESPONSIVE TACTICS",
+          "Category": "Gladius Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "Target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "Effect": "Your unit can make a normal move of up to D6\"."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Artificer Armour",
+          "Description": "ADEPTUS ASTARTES model only. This model has:\n- 2+ Sv.\n- Feel No Pain 5+.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Laurels of Triumph",
+          "Description": "ADEPTUS ASTARTES model only. This model’s melee attacks have:\n- +1 S and AP.\n- Or: If the assault doctrine is active for this unit, +2 S and AP.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Adept of the Codex",
+          "Description": "Captain model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Captain"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Standard of the Emperor Ascendant",
+          "Description": "Ancient model only. This model has:\n- +1 OC and Ld.\n- Feel No Pain 5+.\n- The following ability:\nAncient Exhortation (Once per battle, per army): When this unit is selected to fight, you can use this ability. If you do, this unit’s melee attacks have +1 A until the end of the phase.",
+          "Cost": 25,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Ancient"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Ironstorm Spearhead",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Ironstorm Auto-targeters",
+        "Text": "Friendly Adeptus Astartes Vehicle units’ (excluding walker units) ranged attacks can:\n- Re-roll one hit roll.\n- Re-roll one wound roll."
+      },
+      "Tags": [
+        "IRONSTORM DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Purge the Foe"
+      ],
+      "Stratagems": [
+        {
+          "Name": "LAYERED CERAMITE",
+          "Category": "Ironstorm Spearhead Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit suffers a mortal wound.",
+          "Target": "That ADEPTUS ASTARTES VEHICLE unit.",
+          "Effect": "Your unit has Feel No Pain 5+ against mortal wounds."
+        },
+        {
+          "Name": "MIGHT OF THE MACHINE SPIRIT",
+          "Category": "Ironstorm Spearhead Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Command phase.",
+          "Target": "One friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER units).",
+          "Effect": "Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n- M.\n- BS.\n- Hit rolls and wound rolls."
+        },
+        {
+          "Name": "HEADHUNTER DOCTRINE",
+          "Category": "Ironstorm Spearhead Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES VEHICLE unit (excluding DEDICATED TRANSPORT/FLY/WALKER units) is selected to shoot.",
+          "Target": "That ADEPTUS ASTARTES VEHICLE unit.",
+          "Effect": "Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle]."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Gunnery Honours (Upgrade)",
+          "Description": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units). This unit's ranged attacks have [Heavy]",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Vehicle"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [
+            "Dedicated Transport",
+            "Fly",
+            "Walker"
+          ],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Redoubtable Machine Spirit (Upgrade)",
+          "Description": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units) This unit:\n▪ Has a 5+ InvSv\n▪ At the end of your Command phase, heals 1 wound",
+          "Cost": 25,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Vehicle"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [
+            "Dedicated Transport",
+            "Fly",
+            "Walker"
+          ],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Redoubtable Machine Spirit",
+          "Cost": 25,
+          "Features": "Upgrade",
+          "Description": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units). This unit:\n- Has 5+ InSv.\n- At the end of your Command phase, heals 1 wound."
+        },
+        {
+          "Name": "Gunnery Honours",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "Description": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units). This unit’s ranged attacks have [Heavy]."
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Stormlance Task Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Lightning-fast Strike",
+        "Text": "Friendly Adeptus Astartes Mounted/Speeder units have +2\" M."
+      },
+      "ForceDispositions": [
+        "Reconnaissance"
+      ],
+      "Stratagems": [
+        {
+          "Name": "WIND-SWIFT EVASION",
+          "Category": "Stormlance Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "End of the Fight phase.",
+          "Target": "One friendly ADEPTUS ASTARTES MOUNTED unit that was eligible to fight this phase.",
+          "Effect": "- If your unit is unengaged, your unit can make a normal move.\n- Or: If your unit is engaged, your unit can make a fall-back move."
+        },
+        {
+          "Name": "SUDDEN ONSLAUGHT",
+          "Category": "Stormlance Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Movement phase, when a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit is selected to make an advance move.",
+          "Target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
+          "Effect": "Your unit can change its advance rolls to a 6."
+        },
+        {
+          "Name": "HURTLING TARGETS",
+          "Category": "Stormlance Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
+          "Target": "That ADEPTUS ASTARTES MOUNTED/SPEEDER unit.",
+          "Effect": "Ranged attacks that target your unit have -1 to hit rolls."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Supercharged Engines (Upgrade)",
+          "Description": "Adeptus Astartes Mounted unit only. This unit can re-roll advance rolls.",
+          "Cost": 10,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Mounted"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Auspex Triangulation Shrines (Upgrade)",
+          "Description": "Adeptus Astartes Speeder unit only. At the start of your Shooting phase, select one visible enemy unit within 12\" of this unit. That enemy unit is spotted:\n▪ While a unit is spotted, that unit has +3\" detection range",
+          "Cost": 10,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Speeder"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Supercharged Engines",
+          "Cost": 10,
+          "Features": "Upgrade",
+          "Description": "Adeptus Astartes Mounted unit only. This unit can re-roll advance rolls."
+        },
+        {
+          "Name": "Auspex Triangulation Shrines",
+          "Cost": 10,
+          "Features": "Upgrade",
+          "Description": "Adeptus Astartes speeder unit only. At the start of your Shooting phase, select one visible enemy unit within 12\" of this unit. That enemy unit is spotted:\n- While a unit is spotted, that unit has +3\" detection range."
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Ceramite Sentinels",
+      "Cost": 2,
+      "Rule": {
+        "Title": "Adaptive Defence",
+        "Text": "- While a friendly ADEPTUS ASTARTES unit is within a terrain area, that unit’s attacks can re-roll wound rolls of 1.\n- Friendly ADEPTUS ASTARTES units are entrenched while all of the following apply:\n- That unit is within a terrain area.\n- That unit was not set up this turn.\n- No model in that unit moved more than 3\" this turn.\n- Friendly Darnath Lysander/Tor Garadon units have the following ability:\nDefensive Mastery: At the start of each phase, this unit is entrenched.\nDARNATH LYSANDER’s/TOR GARADON’s unit is always entrenched, regardless of the conditions listed above.\nRestrictions: Your army can include Imperial Fists units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter."
+      },
+      "ForceDispositions": [
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "Augmented Targeting",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to attack.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s attacks have:\n- [LETHAL HITS].\n- Or: [SUSTAINED HITS 1].\n- Or: If your unit is entrenched, [LETHAL HITS] and [SUSTAINED HITS 1]."
+        },
+        {
+          "Name": "Evasive Repositioning",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Shooting phase, when an enemy unit has shot.",
+          "Target": "One friendly unengaged Adeptus Astartes Infantry/Mounted unit that lost a wound as a result of those attacks.",
+          "Effect": "- Your unit can make a normal move of up to D6\".\n- Or: If your unit is entrenched, your unit can make a normal move of up to D3+3\".\nYour unit is not able to embark within a TRANSPORT until the end of the turn."
+        },
+        {
+          "Name": "Unyielding Might",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Command phase.",
+          "Target": "One friendly ADEPTUS ASTARTES unit that is within range of an objective.",
+          "Effect": "Your unit has +1 OC until the end of the turn."
+        },
+        {
+          "Name": "Stand to the End",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit (excluding MONSTER/VEHICLE units).",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "- Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls.\n- Or: If your unit is entrenched, attacks that target your unit have -1 to wound rolls."
+        },
+        {
+          "Name": "Establish Supremacy",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when a friendly entrenched ADEPTUS ASTARTES INFANTRY unit is selected to make a consolidation move.",
+          "Target": "That ADEPTUS ASTARTES INFANTRY unit.",
+          "Effect": "You can select the objective consolidation mode for that consolidation move, regardless of that consolidation move’s Before Moving restrictions.\nDesigner’s Note: This means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode."
+        },
+        {
+          "Name": "Priority Strike",
+          "Category": "Ceramite Sentinels Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to attack.",
+          "Target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "Effect": "Your unit’s attacks that target a MONSTER/VEHICLE unit, have +1 to wound rolls."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Honour Indefatigable",
+          "Description": "Gravis model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged, with 3 wounds remaining.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Gravis"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Castellum Omnivox",
+          "Description": "Adeptus Astartes unit only. When this unit makes a advance/fall-back move, that move does not prevent this unit from being eligible to start an action.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Spy-skull Datalink",
+          "Description": "Adeptus Astartes unit only. This unit’s ranged weapons have [IGNORES COVER].",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Defensive Mastery",
+          "Description": "Adeptus Astartes model only. When both players have deployed their armies, you can redeploy up to three friendly Adeptus Astartes Infantry units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Assault Brethren",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Assault Mastery",
+        "Text": "You can select the assault doctrine one additional time per battle."
+      },
+      "Tags": [
+        "DOCTRINES"
+      ],
+      "ForceDispositions": [
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ARMOUR OF CONTEMPT",
+          "Category": "Assault Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
+        },
+        {
+          "Name": "GENE-WROUGHT MIGHT",
+          "Category": "Assault Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when a friendly ADEPTUS ASTARTES unit is selected to fight.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s melee attacks have:\n- [Lance].\n- Or: If the assault doctrine is active for your unit, [Lance] and +1 AP."
+        },
+        {
+          "Name": "DUTY IN DEATH",
+          "Category": "Assault Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Imperium's Sword",
+          "Description": "ADEPTUS ASTARTES model only. This model has the following weapon:",
+          "Cost": 30,
+          "Features": "None",
+          "AddedWeapons": [
+            {
+              "WeaponSetId": "MELEE WEAPONS",
+              "Weapon": {
+                "Id": "imperium's sword",
+                "DisplayName": "Imperium's Sword",
+                "Keywords": "",
+                "Flags": "NeverFilter",
+                "Stats": [
+                  {
+                    "Id": "Range",
+                    "Value": "Melee"
+                  },
+                  {
+                    "Id": "A",
+                    "Value": "6"
+                  },
+                  {
+                    "Id": "WS",
+                    "Value": "2+"
+                  },
+                  {
+                    "Id": "S",
+                    "Value": "7"
+                  },
+                  {
+                    "Id": "AP",
+                    "Value": "-3"
+                  },
+                  {
+                    "Id": "D",
+                    "Value": "3"
+                  }
+                ]
+              }
+            }
+          ],
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Character"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Furious Assault (Upgrade)",
+          "Description": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Infantry"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Furious Assault",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "Description": "Adeptus Astartes Infantry unit only. This unit’s melee attacks have [Sustained Hits 1: non-Monster/Vehicle]."
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Tactical Brethren",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Tactical Mastery",
+        "Text": "You can select the tactical doctrine one additional time per battle."
+      },
+      "Tags": [
+        "DOCTRINES"
+      ],
+      "ForceDispositions": [
+        "Priority Assets"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ARMOUR OF CONTEMPT",
+          "Category": "Tactical Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
+        },
+        {
+          "Name": "DOMINATION FIRE",
+          "Category": "Tactical Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit has shot.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Select one enemy unit hit by those attacks. That enemy unit is suppressed until the start of your next turn:\n- While a unit is suppressed, that unit’s attacks have -1 to hit rolls."
+        },
+        {
+          "Name": "MASTERFUL TACTICS",
+          "Category": "Tactical Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "Target": "That ADEPTUS ASTARTES INFANTRY/MOUNTED unit.",
+          "Effect": "Your unit can make a normal move of:\n- Up to D6\".\n- Or: If the tactical doctrine is active for your unit, up to 6\"."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Laurels of Vigilance",
+          "Description": "ADEPTUS ASTARTES model only.(Once per battle round, per army) When you use the Fire Overwatch/Heroic Intervention stratagem, if you target a friendly Adeptus Astartes Battleline unit within 12\" of this model with that stratagem, that use is -1 CP.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Tactical Insight",
+          "Description": "Captain model only. The tactical doctrine is active for this unit in addition to any other combat doctrine.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Captain"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Devastator Brethren",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Devastator Mastery",
+        "Text": "You can select the devastator doctrine one additional time per battle."
+      },
+      "Tags": [
+        "DOCTRINES"
+      ],
+      "ForceDispositions": [
+        "Purge the Foe"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ARMOUR OF CONTEMPT",
+          "Category": "Devastator Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Attacks that target your unit have -1 AP until that enemy unit has attacked."
+        },
+        {
+          "Name": "STORM OF FIRE",
+          "Category": "Devastator Brethren Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES unit is selected to shoot.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit’s ranged attacks have:\n- [Ignores Cover].\n- Or: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 AP."
+        },
+        {
+          "Name": "HAIL OF VENGEANCE",
+          "Category": "Devastator Brethren Stratagem",
+          "CPCost": 2,
+          "Phase": "opponent",
+          "When": "Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly ADEPTUS ASTARTES unit.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Honour of Vigilance",
+          "Description": "ADEPTUS ASTARTES model only.\n- This unit’s ranged attacks have [Lethal Hits].\n- If the devastator doctrine is active for this unit, this unit can re-roll advance rolls.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Master-forged Firearms",
+          "Description": "Adeptus Astartes Infantry/Mounted model only. This model's ranged attacks (excluding [Psychic] attacks) have +1 A, S, AP and D.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [
+            "Infantry",
+            "Mounted"
+          ],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Terminator Storm Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Death Blow",
+        "Text": "Friendly Adeptus Astartes Terminator units have +1 to charge rolls."
+      },
+      "Tags": [
+        "TERMINATOR DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Priority Assets"
+      ],
+      "Stratagems": [
+        {
+          "Name": "TACTICAL DREADNOUGHT FORTITUDE",
+          "Category": "Terminator Storm Force Stratagem",
+          "CPCost": 2,
+          "Phase": "any",
+          "When": "Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ADEPTUS ASTARTES TERMINATOR unit.",
+          "Target": "That ADEPTUS ASTARTES TERMINATOR unit.",
+          "Effect": "Attacks that target your unit have -1 D until that enemy unit has attacked."
+        },
+        {
+          "Name": "MERCILESS VETERANS",
+          "Category": "Terminator Storm Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly ADEPTUS ASTARTES TERMINATOR unit is selected to shoot.",
+          "Target": "That ADEPTUS ASTARTES TERMINATOR unit.",
+          "Effect": "Your unit’s ranged attacks have:\n- [Lethal Hits].\n- [Sustained Hits 1]."
+        },
+        {
+          "Name": "GUNSHIP EXTRACTION",
+          "Category": "Terminator Storm Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "End of your opponent’s Fight phase.",
+          "Target": "One friendly unengaged ADEPTUS ASTARTES TERMINATOR unit.",
+          "Effect": "Place your unit in strategic reserves."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Champion of the First Company",
+          "Description": "Adeptus Astartes Terminator model only. This unit’s melee attacks have [Lethal Hits].",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Terminator"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Corporeum Reliquary",
+          "Description": "Adeptus Astartes Terminator model only. In your first Movement phase, this unit can make an ingress move.",
+          "Cost": 25,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Terminator"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Tacticus Attack Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Wrath of the Chapter",
+        "Text": "Friendly Tacticus units can re-roll advance rolls."
+      },
+      "Tags": [
+        "TACTICUS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "RELENTLESS ASSAULT",
+          "Category": "Tacticus Attack Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.",
+          "Target": "That TACTICUS unit.",
+          "Effect": "Your unit’s attacks have:\n- [Sustained Hits 1: non-Monster/Vehicle].\n- Or: [Lethal Hits: Monster/Vehicle]."
+        },
+        {
+          "Name": "TRANSHUMAN SWIFTNESS",
+          "Category": "Tacticus Attack Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when an enemy unit has fought.",
+          "Target": "One friendly TACTICUS unit that is within range of an objective and is eligible to fight.",
+          "Effect": "Your unit has Fights First and must be the next unit you select to fight."
+        },
+        {
+          "Name": "TACTICAL FOCUS",
+          "Category": "Tacticus Attack Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Fight phase, when a friendly TACTICUS unit is selected to make a consolidation move.",
+          "Target": "That TACTICUS unit.",
+          "Effect": "When making that consolidation move, your unit can move up to D3+3\"."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Martial Paragon",
+          "Description": "Tacticus model only. This unit’s attacks can:\n- Re-roll one hit roll.\n- Re-roll one wound roll.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Tacticus"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Spearpoint War Leader",
+          "Description": "Tacticus model only. This unit has Scouts 6\".",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Tacticus"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Tacticus Firestorm Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Codex Fire-patterns",
+        "Text": "Friendly Tacticus units’ [Rapid Fire] attacks benefit from [Rapid Fire] when targeting units up to that attack’s maximum range."
+      },
+      "Tags": [
+        "TACTICUS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Priority Assets"
+      ],
+      "Stratagems": [
+        {
+          "Name": "FOR THE EMPEROR!",
+          "Category": "Tacticus Firestorm Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Command phase.",
+          "Target": "One friendly TACTICUS unit that is within range of an objective.",
+          "Effect": "Your unit has +1 OC until the end of the turn."
+        },
+        {
+          "Name": "RELENTLESS ASSAULT",
+          "Category": "Tacticus Firestorm Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly TACTICUS unit is selected to attack.",
+          "Target": "That TACTICUS unit.",
+          "Effect": "Your unit’s attacks have:\n- [Sustained Hits 1: non-Monster/Vehicle].\n- Or: [Lethal Hits: Monster/Vehicle]."
+        },
+        {
+          "Name": "POINT-BLANK BRUTALITY",
+          "Category": "Tacticus Firestorm Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly engaged TACTICUS unit is selected to shoot.",
+          "Target": "That TACTICUS unit.",
+          "Effect": "Your unit’s ranged attacks (excluding [Blast] attacks) have:\n- [Close-Quarters].\n- [Ignores Cover]."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Cyber-familiar",
+          "Description": "Tacticus model only. When both players have deployed their armies, you can redeploy up to three friendly Adeptus Astartes INFANTRY units. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Tacticus"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Tempered in Battle (Aura)",
+          "Description": "Tacticus model only. Friendly Adeptus Astartes units within 6\" of this model can re-roll leadership rolls.",
+          "Cost": 10,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Tacticus"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Phobos Shadow Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Shadow Masters",
+        "Text": "When a friendly Phobos or Scout SQUAD unit has shot:\n- Those attacks do not prevent that unit from being hidden.\n- Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn."
+      },
+      "Tags": [
+        "PHOBOS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Disruption"
+      ],
+      "Stratagems": [
+        {
+          "Name": "STRIKE FROM THE SHADOWS",
+          "Category": "Phobos Shadow Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.",
+          "Target": "That PHOBOS unit.",
+          "Effect": "Your unit’s attacks have:\n- +1 S.\n- [Lethal Hits]."
+        },
+        {
+          "Name": "MORTIS SNARES",
+          "Category": "Phobos Shadow Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "End of your Movement phase.",
+          "Target": "One friendly unengaged PHOBOS/SCOUT SQUAD unit.",
+          "Effect": "If your unit is controlling an objective, that objective is snared. While an objective is snared, when an enemy unit ends a move within range of that objective, roll one D6:\n- On a 2+, that enemy unit suffers D6 mortal wounds.\n- That objective is no longer snared."
+        },
+        {
+          "Name": "TACTICAL WITHDRAWAL",
+          "Category": "Phobos Shadow Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "End of your opponent’s Fight phase.",
+          "Target": "One friendly unengaged PHOBOS/SCOUT SQUAD unit.",
+          "Effect": "Place your unit in strategic reserves."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Execute and Redeploy",
+          "Description": "Phobos model only. In your shooting phase, after this unit has shot, if this unit is unengaged, this unit can make a normal move of up to 6\". If it does, this unit is not eligible to declare a charge until the end of the turn.",
+          "Cost": 25,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Phobos"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Venator Omni-auspex",
+          "Description": "Phobos model only. This unit’s attacks that target a hidden unit can:\n- Re-roll wound rolls of 1.\n- Or: If the assault doctrine is active for this unit, re-roll wound rolls of 1 and 2.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Phobos"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Phobos Shock Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Vanguard Ambushers",
+        "Text": "At the end of your Movement phase, if a friendly Phobos unit is hidden, that unit’s attacks can re-roll wound rolls of 1 until the end of the turn."
+      },
+      "Tags": [
+        "PHOBOS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Disruption"
+      ],
+      "Stratagems": [
+        {
+          "Name": "STRIKE FROM THE SHADOWS",
+          "Category": "Phobos Shock Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly hidden PHOBOS unit is selected to attack.",
+          "Target": "That PHOBOS unit.",
+          "Effect": "Your unit’s attacks have:\n- +1 S.\n- [Lethal Hits]."
+        },
+        {
+          "Name": "TRANSHUMAN REACTIONS",
+          "Category": "Phobos Shock Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged PHOBOS unit.",
+          "Target": "That PHOBOS unit.",
+          "Effect": "Your unit can make a normal move of:\n- Up to D6\".\n- Or: If the tactical doctrine is active for your unit, up to 6\"."
+        },
+        {
+          "Name": "UMBRAL EVASION",
+          "Category": "Phobos Shock Force Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "Your opponent’s Shooting phase, when an enemy unit targets a friendly PHOBOS unit.",
+          "Target": "That PHOBOS unit.",
+          "Effect": "Ranged attacks that target your unit have -1 to hit rolls."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Seal of Shrouding",
+          "Description": "Phobos model only. Enemy units cannot target this unit with snap shooting attacks.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Phobos"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Venator Omni-auspex",
+          "Description": "Phobos model only. This unit’s attacks that target a hidden unit can:\n- Re-roll wound rolls of 1.\n- Or: If the assault doctrine is active for this unit, re-roll wound rolls of 1-2.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Phobos"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Gravis Linebreaker Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Walking Fortress",
+        "Text": "In a turn a friendly Gravis unit made a normal move, that unit’s ranged attacks:\n- Do not have [Heavy].\n- Have +1 to hit rolls."
+      },
+      "Tags": [
+        "GRAVIS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ANNIHILATING FORCE",
+          "Category": "Gravis Linebreaker Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.",
+          "Target": "That GRAVIS unit.",
+          "Effect": "Your unit’s attacks have [Lethal Hits]."
+        },
+        {
+          "Name": "PURGATION PUSH",
+          "Category": "Gravis Linebreaker Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly GRAVIS unit has shot.",
+          "Target": "That GRAVIS unit.",
+          "Effect": "- If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\n- Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn."
+        },
+        {
+          "Name": "ARMOURED IMPACT",
+          "Category": "Gravis Linebreaker Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Charge phase, when a friendly GRAVIS unit ends a charge move.",
+          "Target": "That GRAVIS unit.",
+          "Effect": "When your unit ends a charge move, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit engaged with that enemy unit:\n- For each 3+, that enemy unit suffers 1 mortal wound."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Indefatigable Fortitude",
+          "Description": "Gravis model only. Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Gravis"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Relentless Advance",
+          "Description": "Gravis model only. This unit has Scouts 5\".",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Gravis"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Gravis Siege Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Indomitable Defence",
+        "Text": "While a friendly Gravis unit is within range of an objective, attacks that target that unit with a S greater than that unit’s T have -1 to wound rolls."
+      },
+      "Tags": [
+        "GRAVIS DETACHMENT"
+      ],
+      "ForceDispositions": [
+        "Take and Hold"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ANNIHILATING FORCE",
+          "Category": "Gravis Siege Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly GRAVIS unit is selected to attack.",
+          "Target": "That GRAVIS unit.",
+          "Effect": "Your unit’s attacks have [Lethal Hits]."
+        },
+        {
+          "Name": "STAND UNYIELDING",
+          "Category": "Gravis Siege Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "End of your Movement phase.",
+          "Target": "One friendly GRAVIS unit.",
+          "Effect": "Select one objective your unit is controlling. That objective is secured."
+        },
+        {
+          "Name": "SUPPRESSION VOLLEYS",
+          "Category": "Gravis Siege Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase, when a friendly GRAVIS unit has shot.",
+          "Target": "That GRAVIS unit.",
+          "Effect": "Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that battle-shock roll."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Immovable Conquerors (Upgrade)",
+          "Description": "Gravis unit only. This unit has +1 OC",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Gravis"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Narthecis Gauntlet",
+          "Description": "Apothecary Biologis model only. In your Command phase, this unit heals D3+1 wounds.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Apothecary Biologis"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Immovable Conquerors",
+          "Cost": 15,
+          "Features": "Upgrade",
+          "Description": "Gravis unit only. This unit has +1 OC."
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Ironclad Champions",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Enduring Vengeance",
+        "Text": "Friendly Adeptus Astartes Dreadnought units can re-roll hit rolls of 1."
+      },
+      "ForceDispositions": [
+        "Priority Assets"
+      ],
+      "Stratagems": [
+        {
+          "Name": "ADAMANTINE TERROR",
+          "Category": "Ironclad Champions Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Start of the Fight phase.",
+          "Target": "One friendly DREADNOUGHT unit.",
+          "Effect": "Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that battle-shock roll."
+        },
+        {
+          "Name": "MERCY IS WEAKNESS",
+          "Category": "Ironclad Champions Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Your Shooting phase or the Fight phase, when a friendly DREADNOUGHT unit is selected to attack.",
+          "Target": "That DREADNOUGHT unit.",
+          "Effect": "Your unit’s attacks have:\n- [lethal hits].\n- Or: [Sustained Hits 1]."
+        },
+        {
+          "Name": "UPSTOPPABLE ADVANCE",
+          "Category": "Ironclad Champions Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Movement/Charge phase, when a friendly DREADNOUGHT unit is selected to move or declares a charge.",
+          "Target": "That DREADNOUGHT unit.",
+          "Effect": "Your unit has MOBILE."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Artificer Sarcophagus (Upgrade)",
+          "Description": "Dreadnought unit only. Attacks that target this unit have -1D",
+          "Cost": 40,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Dreadnought"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Venerable Champion (Aura) (Upgrade)",
+          "Description": "Dreadnought unit only. While a friendly Adeptus Astartes Infantry/Mounted unit is within 6\" of this unit, that unit's attacks can re-roll hit rolls of 1",
+          "Cost": 30,
+          "Features": "Upgrade",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Dreadnought"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Artificer Sarcophagus",
+          "Cost": 40,
+          "Features": "Upgrade",
+          "Description": "Dreadnought unit only. Attacks that target this unit have -1 D."
+        },
+        {
+          "Name": "Venerable Champion (Aura)",
+          "Cost": 30,
+          "Features": "Upgrade",
+          "Description": "Dreadnought unit only. While a friendly Adeptus Astartes Infantry/Mounted unit is within 6\" of this unit, that unit’s attacks can re-roll hit rolls of 1."
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Gauntlet Task Force",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Combined Deployment",
+        "Text": "In your Shooting phase, when a friendly Adeptus Astartes Transport unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is assailed until the end of the turn:\n- While a unit is assailed, when an ADEPTUS ASTARTES unit that disembarked this turn targets that unit, those attacks have [Sustained Hits 1]."
+      },
+      "ForceDispositions": [
+        "Reconnaissance"
+      ],
+      "Stratagems": [
+        {
+          "Name": "AGGRESSIVE DISEMBARKATION",
+          "Category": "Gauntlet Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "Any phase, when a friendly ADEPTUS ASTARTES unit embarked within a TRANSPORT is selected to move.",
+          "Target": "That ADEPTUS ASTARTES unit.",
+          "Effect": "While making that move, each model in your unit can be set up within the set-up distance of that TRANSPORT. This allows you to set up your unit within the set-up distance of your TRANSPORT, instead of wholly within that distance."
+        },
+        {
+          "Name": "DUTY IS NEVER DONE",
+          "Category": "Gauntlet Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "any",
+          "When": "End of the Fight phase.",
+          "Target": "One friendly unengaged ADEPTUS ASTARTES INFANTRY unit that was eligible to fight this phase, is wholly within 6\" of a friendly TRANSPORT unit, and is eligible to embark within that TRANSPORT unit.",
+          "Effect": "Your unit embarks within that TRANSPORT unit."
+        },
+        {
+          "Name": "STORM AND SECURE",
+          "Category": "Gauntlet Task Force Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "End of your Movement phase.",
+          "Target": "One friendly ADEPTUS ASTARTES TRANSPORT unit that has an ADEPTUS ASTARTES BATTLELINE unit embarked within it.",
+          "Effect": "Select one objective your unit is controlling. That objective is secured."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Linebreaker Onslaught",
+          "Description": "Adeptus Astartes Infantry model only. If this unit disembarked this turn:\n- This unit can re-roll charge rolls.\n- Enemy units cannot target this unit with snap shooting attacks.",
+          "Cost": 20,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Infantry"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        },
+        {
+          "Name": "Damocles-class Uplink",
+          "Description": "Captain model only. In your Movement phase, if this unit is embarked within a Transport unit, you can select one friendly Adeptus Astartes Infantry unit within 6\" of that Transport unit and select one combat doctrine. That combat doctrine is active for that Infantry unit.",
+          "Cost": 15,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [
+            "Captain"
+          ],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    },
+    {
+      "Name": "Deathwatch Support",
+      "Cost": 1,
+      "Rule": {
+        "Title": "Mission Tactics",
+        "Text": "Friendly KILL TEAM units with this ability have the following abilities:\nFuror Tactics\nIf the devastator doctrine is active for your unit, your unit’s attacks have [SUSTAINED HITS 1].\nMalleus Tactics\nIf the tactical doctrine is active for your unit, your unit’s attacks have [LETHAL HITS].\nPurgatus Tactics\nIf the assault doctrine is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have [PRECISION].\nDEATHWATCH ALLIES\nYou can include up to one DEATHWATCH KILL TEAM unit and up to one DEATHWATCH CHARACTER unit in your army, even though they do not have the same Chapter faction keyword as other units in your army.\nWhen mustering your army, unless otherwise stated, you cannot select a DEATHWATCH model to be your WARLORD. In addition DEATHWATCH units can only contain enhancements taken from this detachment.\nThis is an exception to the Space Marine Chapters army rule, as well as to the specific Chapter restrictions listed in detachments."
+      },
+      "ForceDispositions": [
+        "Disruption"
+      ],
+      "Stratagems": [
+        {
+          "Name": "KRAKEN ROUNDS",
+          "Category": "Deathwatch Support Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+          "Target": "That KILL TEAM unit.",
+          "Effect": "Your unit’s ranged attacks have:\n- Have +6\" R.\n- Have +1 S."
+        },
+        {
+          "Name": "DRAGONFIRE ROUNDS",
+          "Category": "Deathwatch Support Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+          "Target": "That KILL TEAM unit.",
+          "Effect": "Your unit’s ranged attacks:\n- Can re-roll wound rolls of 1.\n- Have [IGNORES COVER]."
+        },
+        {
+          "Name": "HELLFIRE ROUNDS",
+          "Category": "Deathwatch Support Stratagem",
+          "CPCost": 1,
+          "Phase": "friendly",
+          "When": "Your Shooting phase when a KILL TEAM unit is selected to shoot.",
+          "Target": "That KILL TEAM unit.",
+          "Effect": "Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+]."
+        },
+        {
+          "Name": "BLACKSTAR EXTRACTION",
+          "Category": "Deathwatch Support Stratagem",
+          "CPCost": 1,
+          "Phase": "opponent",
+          "When": "End of your opponent’s Fight phase.",
+          "Target": "One friendly unengaged KILL TEAM unit.",
+          "Effect": "Place your unit in strategic reserves."
+        }
+      ],
+      "Enhancements": [
+        {
+          "Name": "Beacon Angelis",
+          "Description": "ADEPTUS ASTARTES model only. If this unit is a Kill Team unit, this unit has:\n- Deep Strike.\n- When you target this unit with the Rapid Ingress Stratagem, that use is -1CP.",
+          "Cost": 25,
+          "Features": "None",
+          "RequiredUnitNames": [],
+          "RequiredKeywords": [],
+          "RequiredOneOfKeywords": [],
+          "ExcludedKeywords": [],
+          "RequiredAbilities": []
+        }
+      ],
+      "Effects": []
+    }
+  ],
+  "ArmyRules": [
+    {
+      "Title": "Combat Doctrines",
+      "Text": "At the start of your Command phase, you can select one combat doctrine listed below. If you do, that combat doctrine is active for friendly ADEPTUS ASTARTES units with this ability until the start of your next Command phase.\nASSAULT DOCTRINEWhen this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.\nDEVASTATOR DOCTRINEThis unit’s ranged attacks have [ASSAULT].\nTACTICAL DOCTRINEWhen this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot and eligible to declare a charge.\nUnless otherwise stated:\n- You can only select each combat doctrine once per battle.\n- Only one combat doctrine can be active for each unit. If a rule makes a combat doctrine active for a unit, any combat doctrine previously active for that unit is no longer active for that unit.\n\nAssault Doctrine\nWhen this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.\n\nDevastator Doctrine\nThis unit’s ranged attacks have [ASSAULT].\n\nTactical Doctrine\nWhen this unit is selected to make a fall-back move, that fall-back move does not prevent this unit from being eligible to shoot and eligible to declare a charge."
+    },
+    {
+      "Title": "Transhuman Strategist",
+      "Text": "At the start of the battle round, if a model with this ability is your WARLORD, gain 1CP."
+    },
+    {
+      "Title": "Librarius",
+      "Text": "ADEPTUS ASTARTES PSYKER units with this ability have a psyker level of 1 or higher, specified in that unit’s abilities. Each psychic ability has a psychic level of 1 or higher, specified in that ability’s name.\nIn a battle round, a friendly ADEPTUS ASTARTES PSYKER unit can use a number of psychic abilities whose total psychic level does not exceed that PSYKER unit’s psyker level.\nExample: In a battle round, a psyker level 3 PSYKER unit could use three psychic level 1 abilities, or one psychic level 1 ability and one psychic level 2 ability, or one psychic level 3 ability.\n\nSpace Marine Chapters\nIf an ADEPTUS ASTARTES unit has a second Faction keyword on its datasheet, that Faction keyword is the name of that unit’s Chapter. For example, Marneus Calgar has both the ADEPTUS ASTARTES and ULTRAMARINES Faction keywords,and is therefore from the Ultramarines Chapter.\nYou cannot include units from more than one Chapter in your army."
+    },
+    {
+      "Title": "Special Move Types",
+      "Text": "The following are special move types that certain or all of your units are eligible to make.\n\nSHOCK DISEMBARK MOVE\n\nSET-UP DISTANCE: 3\"\n\nELIGIBLE IF:\n\n- Embarked within a TRANSPORT on the battlefield\n- Did not embark within that TRANSPORT this phase\n\nEFFECT: Set up as described in Set Up (03.02).\n\nWHILE MOVING: Set up each model wholly within the set-up distance of that TRANSPORT.\n\nAFTER MOVING: Your unit is not eligible to declare a charge until the end of the turn.\n\nASSAULT DISEMBARK MOVE\n\nSET-UP DISTANCE: 3\"\n\nELIGIBLE IF:\n\n- Embarked within a TRANSPORT on the battlefield\n- Did not embark within that TRANSPORT this phase\n- That TRANSPORT has not made an advance/fall-back move this phase\n\nEFFECT: Set up as described in Set Up (03.02).\n\nWHILE MOVING: Set up each model wholly within the set-up distance of that TRANSPORT."
+    }
+  ]
+}

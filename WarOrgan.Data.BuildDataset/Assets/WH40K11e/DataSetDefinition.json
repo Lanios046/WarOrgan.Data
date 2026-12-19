@@ -1,0 +1,1630 @@
+﻿{
+  "Features": "ArmyRules, Detachments, Stratagems, Enhancements, Dispositions",
+  "Factions": [
+    {
+      "Name": "Genestealer Cults",
+      "FactionKeyword": "Genestealer Cults",
+      "Category": "Xenos",
+      "MainColor": "#512A63",
+      "DarkColor": "#9B6BAA",
+      "Allies": [
+        {
+          "FactionKeyword": "Tyranids",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Final Day"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Vanguard Invader"
+              ],
+              "ExcludeKeywordFilter": [
+                "Aircraft",
+                "Broodlord",
+                "Genestealers"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Astra Militarum",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Brood Brother Auxilia"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "AEGIS DEFENCE LINE",
+                "ARMOURED SENTINELS",
+                "ARTILLERY TEAM",
+                "ATTILAN ROUGH RIDERS",
+                "BANEBLADE",
+                "BANEHAMMER",
+                "BANESWORD",
+                "BASILISK",
+                "CADIAN CASTELLAN",
+                "CADIAN COMMAND SQUAD",
+                "CADIAN HEAVY WEAPONS SQUAD",
+                "CADIAN RECON SQUAD",
+                "CADIAN SHOCK TROOPS",
+                "CATACHAN COMMAND SQUAD",
+                "CATACHAN HEAVY WEAPONS SQUAD",
+                "CATACHAN JUNGLE FIGHTERS",
+                "CENTAUR RSV",
+                "CHIMERA",
+                "CYCLOPS DEMOLITION VEHICLE",
+                "DEATH KORPS OF KRIEG",
+                "DEATH RIDERS",
+                "DEATHSTRIKE",
+                "DOOMHAMMER",
+                "FIELD ORDNANCE BATTERY",
+                "HELLHAMMER",
+                "HELLHOUND",
+                "HIPPOGRIFF AFV",
+                "HYDRA",
+                "KASRKIN",
+                "KRIEG COMBAT ENGINEERS",
+                "KRIEG COMMAND SQUAD",
+                "KRIEG HEAVY WEAPONS SQUAD",
+                "LEMAN RUSS BATTLE TANK",
+                "LEMAN RUSS COMMANDER",
+                "LEMAN RUSS DEMOLISHER",
+                "LEMAN RUSS ERADICATOR",
+                "LEMAN RUSS EXECUTIONER",
+                "LEMAN RUSS EXTERMINATOR",
+                "LEMAN RUSS PUNISHER",
+                "LEMAN RUSS VANQUISHER",
+                "MANTICORE",
+                "PRIMARIS PSYKER",
+                "ROGAL DORN BATTLE TANK",
+                "ROGAL DORN COMMANDER",
+                "SCOUT SENTINELS",
+                "SHADOWSWORD",
+                "STORMLORD",
+                "STORMSWORD",
+                "TAUROX",
+                "TAUROX PRIME",
+                "WYVERN"
+              ],
+              "ExcludeKeywordFilter": [
+                "Aircraft",
+                "Commissar",
+                "Epic Hero",
+                "Militarum Tempestus",
+                "Ogryn",
+                "Ratling",
+                "Tech-Priest Enginseer",
+                "Ministorum Priest"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Tyranids",
+      "FactionKeyword": "Tyranids",
+      "Category": "Xenos",
+      "MainColor": "#6E1F3F",
+      "DarkColor": "#B8607F"
+    },
+    {
+      "Name": "Astra Militarum",
+      "FactionKeyword": "Astra Militarum",
+      "Category": "Imperium",
+      "MainColor": "#3E5A35",
+      "DarkColor": "#86A876",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Space Marines",
+      "FactionKeyword": "Adeptus Astartes",
+      "Category": "Imperium",
+      "MainColor": "#1B3F8B",
+      "DarkColor": "#5B7FCB",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Adepta Sororitas",
+      "FactionKeyword": "Adepta Sororitas",
+      "Category": "Imperium",
+      "MainColor": "#8C1C24",
+      "DarkColor": "#C8565E",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Adeptus Custodes",
+      "FactionKeyword": "Adeptus Custodes",
+      "Category": "Imperium",
+      "MainColor": "#A8812A",
+      "DarkColor": "#D9B45C",
+      "AdditionalFactionKeywords": [
+        "Anathema Psykana"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Adeptus Mechanicus",
+      "FactionKeyword": "Adeptus Mechanicus",
+      "Category": "Imperium",
+      "MainColor": "#8E2A1E",
+      "DarkColor": "#C8644F",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Agents of the Imperium",
+      "FactionKeyword": "Agents of the Imperium",
+      "Category": "Imperium",
+      "MainColor": "#4A4A52",
+      "DarkColor": "#9696A2",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Grey Knights",
+      "FactionKeyword": "Grey Knights",
+      "Category": "Imperium",
+      "MainColor": "#5E6A78",
+      "DarkColor": "#A3B0BE",
+      "Allies": [
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Imperial Knights",
+      "FactionKeyword": "Imperial Knights",
+      "Category": "Imperium",
+      "MainColor": "#1F4E79",
+      "DarkColor": "#5F8FBF",
+      "Allies": [
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Black Templars",
+      "FactionKeyword": "Black Templars",
+      "Category": "Imperium",
+      "MainColor": "#2A2A2A",
+      "DarkColor": "#8A8A8A",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Blood Angels",
+      "FactionKeyword": "Blood Angels",
+      "Category": "Imperium",
+      "MainColor": "#9B1B1B",
+      "DarkColor": "#D45555",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Dark Angels",
+      "FactionKeyword": "Dark Angels",
+      "Category": "Imperium",
+      "MainColor": "#1E4D2B",
+      "DarkColor": "#5E9D6B",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Deathwatch",
+      "FactionKeyword": "Deathwatch",
+      "Category": "Imperium",
+      "MainColor": "#303436",
+      "DarkColor": "#8C9496",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true,
+          "UnitIncludeRules": [
+            {
+              "ExcludeKeywordFilter": [
+                "Scout Squad",
+                "Terminator Squad",
+                "Terminator Assault Squad"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Imperial Fists",
+      "FactionKeyword": "Imperial Fists",
+      "Category": "Imperium",
+      "MainColor": "#B8961A",
+      "DarkColor": "#E0C450",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Iron Hands",
+      "FactionKeyword": "Iron Hands",
+      "Category": "Imperium",
+      "MainColor": "#3A3A3A",
+      "DarkColor": "#9A9A9A",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Raven Guard",
+      "FactionKeyword": "Raven Guard",
+      "Category": "Imperium",
+      "MainColor": "#26262B",
+      "DarkColor": "#85858F",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Salamanders",
+      "FactionKeyword": "Salamanders",
+      "Category": "Imperium",
+      "MainColor": "#1F6B2E",
+      "DarkColor": "#5FAF6E",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Space Wolves",
+      "FactionKeyword": "Space Wolves",
+      "Category": "Imperium",
+      "MainColor": "#5B7487",
+      "DarkColor": "#9CB4C7",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Ultramarines",
+      "FactionKeyword": "Ultramarines",
+      "Category": "Imperium",
+      "MainColor": "#16397A",
+      "DarkColor": "#5679BA",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "White Scars",
+      "FactionKeyword": "White Scars",
+      "Category": "Imperium",
+      "MainColor": "#7A1F1F",
+      "DarkColor": "#C2C2C2",
+      "AdditionalFactionKeywords": [
+        "Adeptus Astartes"
+      ],
+      "Allies": [
+        {
+          "FactionKeyword": "Adeptus Astartes",
+          "IsIncludedInPrimaryRoster": true
+        },
+        {
+          "FactionKeyword": "Imperial Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Agents of the Imperium",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Deathwatch",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Chaos Space Marines",
+      "FactionKeyword": "Heretic Astartes",
+      "Category": "Chaos",
+      "MainColor": "#5A1414",
+      "DarkColor": "#A65050",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Chaos Daemons",
+      "FactionKeyword": "Legiones Daemonica",
+      "Category": "Chaos",
+      "MainColor": "#6B1F4A",
+      "DarkColor": "#B05F8A",
+      "Allies": [
+        {
+          "FactionKeyword": "Heretic Astartes",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Shadow Legion"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "ACCURSED CULTISTS",
+                "CHAOS LORD",
+                "CHAOS LORD IN TERMINATOR ARMOUR",
+                "CHAOS LORD WITH JUMP PACK",
+                "CHAOS TERMINATOR SQUAD",
+                "CHOSEN",
+                "CULTIST FIREBRAND",
+                "CULTIST MOB",
+                "DARK APOSTLE",
+                "DARK COMMUNE",
+                "FELLGOR BEASTMEN",
+                "HAVOCS",
+                "LEGIONARIES",
+                "MASTER OF POSSESSION",
+                "POSSESSED",
+                "RAPTORS",
+                "SORCERER",
+                "SORCERER IN TERMINATOR ARMOUR",
+                "TRAITOR ENFORCER",
+                "TRAITOR GUARDSMEN SQUAD",
+                "WARP TALONS"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Chaos Knights",
+      "FactionKeyword": "Chaos Knights",
+      "Category": "Chaos",
+      "MainColor": "#3B2F2F",
+      "DarkColor": "#9A7E7E",
+      "Allies": [
+        {
+          "FactionKeyword": "Heretic Astartes",
+          "AllowedDetachments": [
+            "Iconoclast Fiefdom"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Damned"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.25,
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Death Guard",
+      "FactionKeyword": "Death Guard",
+      "Category": "Chaos",
+      "MainColor": "#5E6B2A",
+      "DarkColor": "#A0AE66",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Tallyband Summoners"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "BEASTS OF NURGLE",
+                "GREAT UNCLEAN ONE",
+                "NURGLINGS",
+                "PLAGUE DRONES",
+                "PLAGUEBEARERS",
+                "ROTIGUS"
+              ],
+              "AddedKeywords": [
+                "Allied Units",
+                "Plague Legions"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Emperor's Children",
+      "FactionKeyword": "Emperor's Children",
+      "Category": "Chaos",
+      "MainColor": "#6A2C7A",
+      "DarkColor": "#B06CC0",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Carnival of Excess"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "DAEMONETTES",
+                "FIENDS",
+                "KEEPER OF SECRETS",
+                "SEEKERS",
+                "SHALAXI HELBANE"
+              ],
+              "AddedKeywords": [
+                "Allied Units",
+                "Legions of Excess"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Thousand Sons",
+      "FactionKeyword": "Thousand Sons",
+      "Category": "Chaos",
+      "MainColor": "#1F5A8A",
+      "DarkColor": "#D4AF37",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Changehost of Deceit"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "BLUE HORRORS",
+                "FLAMERS",
+                "KAIROS FATEWEAVER",
+                "LORD OF CHANGE",
+                "PINK HORRORS",
+                "SCREAMERS"
+              ],
+              "AddedKeywords": [
+                "Allied Units",
+                "Scintillating Legions"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "World Eaters",
+      "FactionKeyword": "World Eaters",
+      "Category": "Chaos",
+      "MainColor": "#8A1E1E",
+      "DarkColor": "#C8C8C8",
+      "Allies": [
+        {
+          "FactionKeyword": "Legiones Daemonica",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Khorne Daemonkin"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AffectedUnitsFilter": [
+                "BLOODCRUSHERS",
+                "BLOODLETTERS",
+                "BLOODTHIRSTER",
+                "FLESH HOUNDS",
+                "SKARBRAND"
+              ],
+              "AddedKeywords": [
+                "Allied Units",
+                "Blood Legions"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Chaos Knights",
+          "UnitIncludeRules": [
+            {
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Aeldari",
+      "FactionKeyword": "Asuryani",
+      "CategoryKeywords": [
+        {
+          "Keyword": "Epic Hero",
+          "CategoryDisplayName": "Epic Hero",
+          "Priority": 12
+        },
+        {
+          "Keyword": "Character",
+          "CategoryDisplayName": "Characters",
+          "Priority": 11
+        },
+        {
+          "Keyword": "Aircraft",
+          "CategoryDisplayName": "Aircraft",
+          "Priority": 10
+        },
+        {
+          "Keyword": "Walker",
+          "CategoryDisplayName": "Walker",
+          "Priority": 9
+        },
+        {
+          "Keyword": "Dedicated Transport",
+          "CategoryDisplayName": "Dedicated Transports",
+          "Priority": 8
+        },
+        {
+          "Keyword": "Titanic",
+          "CategoryDisplayName": "Titanic",
+          "Priority": 7
+        },
+        {
+          "Keyword": "Battleline",
+          "CategoryDisplayName": "Battleline",
+          "Priority": 6
+        },
+        {
+          "Keyword": "Mounted",
+          "CategoryDisplayName": "Mounted",
+          "Priority": 5
+        },
+        {
+          "Keyword": "Monster",
+          "CategoryDisplayName": "Monster",
+          "Priority": 4
+        },
+        {
+          "Keyword": "Beast",
+          "CategoryDisplayName": "Beast",
+          "Priority": 3
+        },
+        {
+          "Keyword": "Vehicle",
+          "CategoryDisplayName": "Vehicle",
+          "Priority": 2
+        },
+        {
+          "Keyword": "Fortification",
+          "CategoryDisplayName": "Fortification",
+          "Priority": 1
+        },
+        {
+          "Keyword": "Infantry",
+          "CategoryDisplayName": "Infantry",
+          "Priority": 0
+        },
+        {
+          "Keyword": "Other Datasheets",
+          "CategoryDisplayName": "Other Datasheets",
+          "Priority": -1
+        },
+        {
+          "Keyword": "Allied Units",
+          "CategoryDisplayName": "Allied Units",
+          "Priority": -1
+        }
+      ],
+      "Category": "Xenos",
+      "MainColor": "#1E6E6E",
+      "DarkColor": "#5EB0B0",
+      "AdditionalFactionKeywords": [
+        "Harlequins"
+      ]
+    },
+    {
+      "Name": "Drukhari",
+      "FactionKeyword": "Drukhari",
+      "Category": "Xenos",
+      "MainColor": "#2A4A3A",
+      "DarkColor": "#6E9A84",
+      "Allies": [
+        {
+          "FactionKeyword": "Asuryani",
+          "ArmyPercentageRestriction": 0.5,
+          "AllowedDetachments": [
+            "Reaper's Wager"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Harlequins"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        },
+        {
+          "FactionKeyword": "Asuryani",
+          "ArmyPercentageRestriction": 0.25,
+          "AllowedDetachments": [
+            "Realspace Raiders",
+            "Skysplinter Assault",
+            "Covenite Coterie",
+            "Kabalite Cartel",
+            "Spectacle of Spite",
+            "Exhibition of Slaughter",
+            "Kabalite Agonysts",
+            "Tools of Torment"
+          ],
+          "UnitIncludeRules": [
+            {
+              "AllKeywordFilter": [
+                "Harlequins"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            },
+            {
+              "AllKeywordFilter": [
+                "Anhrathe"
+              ],
+              "AddedKeywords": [
+                "Allied Units"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Leagues of Votann",
+      "FactionKeyword": "Leagues of Votann",
+      "Category": "Xenos",
+      "MainColor": "#8A5A1E",
+      "DarkColor": "#C89A5E"
+    },
+    {
+      "Name": "Necrons",
+      "FactionKeyword": "Necrons",
+      "Category": "Xenos",
+      "MainColor": "#1E6B2A",
+      "DarkColor": "#5EC06E"
+    },
+    {
+      "Name": "Orks",
+      "FactionKeyword": "Orks",
+      "Category": "Xenos",
+      "MainColor": "#3F6B1E",
+      "DarkColor": "#7FAF5E"
+    },
+    {
+      "Name": "T'au Empire",
+      "FactionKeyword": "T'au Empire",
+      "Category": "Xenos",
+      "MainColor": "#B86A1E",
+      "DarkColor": "#E0A060"
+    }
+  ],
+  "CoreAbilities": [
+    {
+      "Regex": "^Deep Strike$",
+      "Description": "DEEP STRIKE\nEach time this unit makes an ingress move (20.04), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
+    },
+    {
+      "Regex": "^Feel No Pain(?: \\d\\+\\*?)?$",
+      "Description": "FEEL NO PAIN\nThis ability always takes the form Feel No Pain X+. Each time a model with this ability would lose a wound, roll one D6: on an X+, that wound is not lost."
+    },
+    {
+      "Regex": "^Leader$",
+      "Description": "LEADER\nBefore the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead. That unit will then lead that bodyguard unit for the battle and form an attached unit with it.\nUnless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it."
+    },
+    {
+      "Regex": "^Deadly Demise(?: (?:\\d+|(?:\\d+)?D\\d+(?:\\+\\d+)?)(?: \\([^)]+\\))?)?$",
+      "Description": "DEADLY DEMISE\nThis ability always takes the form Deadly Demise X. Each time a model with this ability is destroyed, after the units embarked within it (if any) have made their emergency disembark moves, roll one D6. On a 6, that model suffers a deadly demise; each unit within 6\" of that model suffers a number of mortal wounds denoted by X (if this is a random number, roll separately for each unit within 6\")."
+    },
+    {
+      "Regex": "^Scouts(?: \\d+\\\")?$",
+      "Description": "SCOUTS\nThis ability always takes the form Scouts X\". In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following:\n- If that unit is in strategic reserves, you can set up that unit anywhere that is wholly within your deployment zone.\n- If that unit is wholly within your deployment zone, it can make a scout move (see below).\n- If that unit is embarked within a DEDICATED TRANSPORT that is wholly within your deployment zone, and if every model embarked within that DEDICATED TRANSPORT has the Scouts ability, that DEDICATED TRANSPORT can make a scout move.\nSCOUT MOVE\nMAXIMUM DISTANCE: The X\" in Scouts X\".\nELIGIBLE IF: It is the Resolve Pre-battle Abilities step, and your unit is wholly within your deployment zone.\nEFFECT: Your unit moves as described in Moving (03).\nAFTER MOVING: Your unit must be more than 8\" horizontally from all enemy units."
+    },
+    {
+      "Regex": "^Stealth$",
+      "Description": "STEALTH\nIf every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the benefit of cover against that attack (13.08)."
+    },
+    {
+      "Regex": "^Invulnerable Save$",
+      "Description": "This unit has an invulnerable save; see its datasheet for the value."
+    },
+    {
+      "Regex": "^Support$",
+      "Description": "SUPPORT\nBefore the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead. That unit will then lead that bodyguard unit for the battle and form an attached unit with it.\nUnless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it."
+    },
+    {
+      "Regex": "^Firing Deck \\d+$",
+      "Description": "FIRING DECK\nThis ability always takes the form Firing Deck X. In your Shooting phase, each time this TRANSPORT is selected to shoot, if one or more units are embarked within it, resolve the following sequence:\n- Select up to X models embarked within this TRANSPORT (excluding models whose units have already been selected to shoot this phase).\n- For each selected model, select one of its ranged weapons (excluding [ONE SHOT] weapons).\n- Until this TRANSPORT has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons.\n- Until the end of the turn, units embarked within this TRANSPORT are not eligible to shoot."
+    },
+    {
+      "Regex": "^Lone Operative(?: \\d+\")?$",
+      "Description": "LONE OPERATIVE\nUnless part of an attached unit, this unit is not visible to enemy models unless they are within 12\" of this unit, and it cannot be targeted by [INDIRECT FIRE] weapons unless the attacking model is within 12\" of this unit.\nIf this ability takes the form Lone Operative X\", unless part of an attached unit, this unit is not visible to enemy models unless they are within X\" of this unit, and it cannot be targeted by [INDIRECT FIRE] weapons unless the attacking model is within X\" of this unit."
+    },
+    {
+      "Regex": "^Fights First$",
+      "Description": "FIGHTS FIRST\nWhile every model in a unit has this ability, that unit is a Fights First unit.\nSee the Resolve Fights First Combats step in the Fight phase (12.04)."
+    },
+    {
+      "Regex": "^Infiltrators$",
+      "Description": "INFILTRATORS\nDuring deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent’s deployment zone and all enemy units."
+    },
+    {
+      "Regex": "^Hover$",
+      "Description": "HOVER\nEach time this unit takes to the skies (21.03), do not subtract 2\" from the maximum distance."
+    },
+    {
+      "Regex": "^Super-Heavy Walker$",
+      "Description": "SUPER-HEAVY WALKER\nEach time a unit with this ability makes a normal, advance or fall-back move:\n- Models in that unit can move through models (including MONSTER/VEHICLE models, but excluding TITANIC models) and can move horizontally through sections of terrain features that are 4\" or less in height.\n- Before moving that unit, you can select for all models in that unit to have the MOBILE keyword until that move ends. If you do, when that move ends, roll one D6: on a 1, that unit is battle-shocked.\nDesigner’s Note: Gaining the MOBILE keyword for the duration of a move will enable models in that unit to move horizontally through dense terrain features (13.06)."
+    },
+    {
+      "Regex": "^Damaged(?: \\d+)?$",
+      "Description": "DAMAGED\nThis ability always takes the form Damaged X. While a model’s remaining wounds are equal to or less than X, that model is damaged: while damaged, that model’s attacks have -1 to hit rolls."
+    }
+  ],
+  "WeaponAbilities": [
+    {
+      "Regex": "^Twin-linked$",
+      "Description": "Apply the current Twin-linked weapon rule."
+    },
+    {
+      "Regex": "^Rapid Fire (?:\\d+|D3|D6)(?:\\+\\d+)?$",
+      "Description": "Apply the current Rapid Fire rule using the value shown."
+    },
+    {
+      "Regex": "^Blast(?: \\d+)?$",
+      "Description": "Apply the current Blast weapon rule, using the value shown if there is one."
+    },
+    {
+      "Regex": "^Indirect Fire$",
+      "Description": "Apply the current Indirect Fire weapon rule."
+    },
+    {
+      "Regex": "^Pistol$",
+      "Description": "Apply the current Pistol weapon rule."
+    },
+    {
+      "Regex": "^Anti-[A-Za-z' /-]+ \\d\\+$",
+      "Description": "Apply the current Anti-keyword rule against the named target keyword using the value shown."
+    },
+    {
+      "Regex": "^Ignores Cover$",
+      "Description": "Targets cannot receive the Benefit of Cover against attacks made with this weapon."
+    },
+    {
+      "Regex": "^Torrent$",
+      "Description": "Apply the current Torrent weapon rule."
+    },
+    {
+      "Regex": "^Assault$",
+      "Description": "Apply the current Assault weapon rule."
+    },
+    {
+      "Regex": "^Hazardous$",
+      "Description": "Resolve this weapon using the current Hazardous rule."
+    },
+    {
+      "Regex": "^One Shot$",
+      "Description": "This weapon can be used only once per battle."
+    },
+    {
+      "Regex": "^Psychic$",
+      "Description": "This weapon is a Psychic attack."
+    },
+    {
+      "Regex": "^Heavy$",
+      "Description": "Apply the current Heavy weapon rule."
+    },
+    {
+      "Regex": "^Precision$",
+      "Description": "Apply the current Precision weapon rule."
+    },
+    {
+      "Regex": "^Devastating Wounds$",
+      "Description": "Apply the current Devastating Wounds weapon rule."
+    },
+    {
+      "Regex": "^Lethal Hits$",
+      "Description": "Apply the current Lethal Hits weapon rule."
+    },
+    {
+      "Regex": "^Extra Attacks$",
+      "Description": "Apply the current Extra Attacks weapon rule."
+    },
+    {
+      "Regex": "^Sustained Hits (?:\\d+|D3|D6)$",
+      "Description": "Apply the current Sustained Hits weapon rule."
+    },
+    {
+      "Regex": "^Melta (?:\\d+|D3|D6)$",
+      "Description": "Apply the current Melta weapon rule."
+    },
+    {
+      "Regex": "^Lance$",
+      "Description": "Apply the current Lance weapon rule."
+    },
+    {
+      "Regex": "^Plasma Warhead$",
+      "Description": "The bearer can shoot this weapon only in its Shooting phase after Remaining Stationary, and not in a phase in which it used Deathstrike Missile to Designate or Adjust its target. Resolve its attacks separately against every unit within 6\" of the centre of its Deathstrike Target marker."
+    },
+    {
+      "Regex": "^(?:Lethal Hits|Devastating Wounds|Sustained Hits (?:\\d+|D3|D6)): [A-Za-z' /-]+$",
+      "Description": "Apply the named weapon rule only against targets matching the condition shown."
+    },
+    {
+      "Regex": "^Close-quarters$",
+      "Description": "Apply the current Close-quarters weapon rule."
+    },
+    {
+      "Regex": "^Cleave \\d+$",
+      "Description": "Apply the current Cleave weapon rule using the value shown."
+    },
+    {
+      "Regex": "^(?:Conversion|Doctrina Imperatives|Harpooned|Hooked|Linked Fire|Overcharge|Psychic Assassin|Reverberating Summons)$",
+      "Description": "A faction weapon ability; see the faction's datasheet or army rules."
+    },
+    {
+      "Regex": "^impaled$",
+      "Description": "Each time this weapon scores a hit against an enemy MONSTER or VEHICLE unit, until the end of the turn, if the bearer selects that unit as a target of a charge, add 2 to Charge rolls made for the bearer"
+    }
+  ],
+  "CoreStratagems": [
+    {
+      "Name": "Command Re-roll",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "any",
+      "When": "Any phase, just after you make one of the following rolls for a friendly unit or model:\n- Advance roll\n- Charge roll\n- Damage roll\n- Hazard roll\n- Hit roll\n- Save roll\n- Wound roll\n- A roll to determine the number of attacks generated with a weapon.",
+      "Target": "That unit or model.",
+      "Effect": "You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding charge rolls, which you must re-roll in full)."
+    },
+    {
+      "Name": "Epic Challenge",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "any",
+      "When": "Fight phase, just after a friendly CHARACTER unit is selected to fight.",
+      "Target": "That CHARACTER unit.",
+      "Effect": "Select one CHARACTER model in your unit. Until the end of the phase, that model's melee weapons have the [PRECISION] ability."
+    },
+    {
+      "Name": "Insane Bravery",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "friendly",
+      "When": "Battle-shock step of your Command phase, just before you make a battle-shock roll for a friendly unit.",
+      "Target": "That unit.",
+      "Effect": "That battle-shock roll is automatically successful.",
+      "Restrictions": "You cannot use this stratagem more than once per battle."
+    },
+    {
+      "Name": "Explosives",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "friendly",
+      "When": "Your Shooting phase.",
+      "Target": "One friendly unengaged EXPLOSIVES/GRENADES unit that is eligible to shoot and did not make an advance move this turn.",
+      "Effect": "Resolve the following sequence:\n- Select one EXPLOSIVES/GRENADES model in your unit.\n- Select one unengaged enemy unit within 8\" of and visible to that model.\n- Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound (06.02)."
+    },
+    {
+      "Name": "Crushing Impact",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "friendly",
+      "When": "Your Charge phase, just after a friendly MONSTER/VEHICLE unit ends a charge move.",
+      "Target": "That MONSTER/VEHICLE unit.",
+      "Effect": "Resolve the following sequence:\n- Select one enemy unit engaged with your unit.\n- Select one model in your unit engaged with that enemy unit.\n- Roll a number of D6 equal to the T characteristic of that model: for each 1, your unit suffers 1 mortal wound; for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds per unit)."
+    },
+    {
+      "Name": "Rapid Ingress",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "opponent",
+      "When": "End of your opponent's Movement phase.",
+      "Target": "One friendly unit that is in strategic reserves (excluding AIRCRAFT).",
+      "Effect": "Your unit makes an ingress move (20.04).",
+      "Restrictions": "You cannot use this stratagem during the first battle round."
+    },
+    {
+      "Name": "Fire Overwatch",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "opponent",
+      "When": "End of your opponent's Movement phase.",
+      "Target": "One friendly unengaged unit (excluding TITANIC units).",
+      "Effect": "Your unit shoots using snap shooting."
+    },
+    {
+      "Name": "Smokescreen",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "opponent",
+      "When": "Start of your opponent's Shooting phase.",
+      "Target": "One friendly SMOKE unit.",
+      "Effect": "Until the end of the phase, each time an attack targets either your SMOKE unit, or a unit that is not fully visible to the attacking model because of one or more models in your SMOKE unit, the target has the benefit of cover against that attack (13.08)."
+    },
+    {
+      "Name": "Heroic Intervention",
+      "Category": "Core Stratagem",
+      "CPCost": 1,
+      "Phase": "opponent",
+      "When": "End of your opponent's Charge phase.",
+      "Target": "One friendly unengaged unit within 12\" of one or more enemy units. You can only select a VEHICLE unit if it is a CHARACTER/WALKER unit.",
+      "Effect": "Resolve a charge with your unit (11.02). While doing so, before making the charge roll, you must select one of the following modes:\n- Leap to Defend: When selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance.\n+1CP\n- Into the Fray:\n- When making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\n- When selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance.",
+      "Options": [
+        {
+          "Title": "Leap to Defend",
+          "Text": "When selecting charge targets, you can only select enemy units that made a charge move this phase and are within the maximum distance.",
+          "CPCost": 0
+        },
+        {
+          "Title": "Into the Fray (+1CP)",
+          "Text": "When making the charge roll, if the result is greater than 6 (after modifiers), change it to 6. When selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the maximum distance.",
+          "CPCost": 1
+        }
+      ]
+    },
+    {
+      "Name": "Counteroffensive",
+      "Category": "Core Stratagem",
+      "CPCost": 2,
+      "Phase": "opponent",
+      "When": "Fight step of your opponent's Fight phase, just after an enemy unit has resolved its attacks.",
+      "Target": "One friendly unit that is eligible to fight.",
+      "Effect": "Until the end of the phase, your unit has the Fights First ability and it must be the next unit you select to fight (12.04)."
+    }
+  ],
+  "BattleSizeDefinitions": [
+    {
+      "Name": "Incursion",
+      "PointsTotal": 1000,
+      "DetachmentPoints": 2,
+      "EnhancementLimit": 2,
+      "UnitLimit": 0
+    },
+    {
+      "Name": "Strike Force",
+      "PointsTotal": 2000,
+      "DetachmentPoints": 3,
+      "EnhancementLimit": 4,
+      "UnitLimit": 0
+    },
+    {
+      "Name": "Onslaught",
+      "PointsTotal": 3000,
+      "DetachmentPoints": 3,
+      "EnhancementLimit": 4,
+      "UnitLimit": 0
+    }
+  ],
+  "CategoryKeywords": [
+    {
+      "Keyword": "Character",
+      "CategoryDisplayName": "Characters"
+    },
+    {
+      "Keyword": "Battleline",
+      "CategoryDisplayName": "Battleline"
+    },
+    {
+      "Keyword": "Dedicated Transport",
+      "CategoryDisplayName": "Dedicated Transports"
+    },
+    {
+      "Keyword": "Other Datasheets",
+      "CategoryDisplayName": "Other Datasheets"
+    },
+    {
+      "Keyword": "Allied Units",
+      "CategoryDisplayName": "Allied Units"
+    }
+  ]
+}

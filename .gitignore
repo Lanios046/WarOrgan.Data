@@ -10,3 +10,14 @@ Staging/
 *.user
 *.suo
 *.userosscache
+
+# Source tool reports
+BsdataImport-Output/
+WahapediaCheck-Output/
+
+# Cached local source dumps
+bsdata.zip
+FactionPack/
+
+# Local WarOrgan v2 app package and extracted dataset (app author's data; never commit)
+OldVersion/

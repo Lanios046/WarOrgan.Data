@@ -1,0 +1,25 @@
+name: Check JSON format
+
+on:
+  pull_request:
+  push:
+    branches:
+      - "dataset/develop"
+      - "faction/**"
+      - "chore/**"
+      - "core/**"
+      - "allies/**"
+
+permissions:
+  contents: read
+
+jobs:
+  check-format:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Check JSON format
+        run: tools/format-json.sh --check

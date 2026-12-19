@@ -1,0 +1,6209 @@
+﻿{
+  "Name": "T'au Empire",
+  "Units": [
+    {
+      "Id": "AUN'SHI",
+      "DisplayName": "Aun'shi",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Aun'shi",
+            "StatlineRef": "Aun'shi",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "fidelity"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Inspirational Defiance",
+          "Text": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
+        },
+        {
+          "Title": "Martial Warrior",
+          "Text": "Each time this model is selected to fight, select one of the following abilities to be active while resolving those attacks:\n- Direct Grace: Fidelity has the [PRECISION] ability.\n- Forceful Strike: Fidelity has the [DEVASTATING WOUNDS] ability.\n- Whirling Stance: Fidelity has the [SUSTAINED HITS 2] ability instead of [SUSTAINED HITS 1]."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "STRIKE TEAM",
+          "BREACHER TEAM",
+          "KROOT CARNIVORES",
+          "KROOT FARSTALKERS"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Unit composition",
+          "Text": "1 Aun’Shi – EPIC HERO"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: Fidelity."
+        }
+      ],
+      "Keywords": [
+        "Character",
+        "Infantry",
+        "Ethereal",
+        "Aun'shi",
+        "Epic Hero",
+        "Non-Kroot"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Leader"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Aun'shi",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "6\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "6+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "3"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "25"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "fidelity",
+              "DisplayName": "Fidelity",
+              "Keywords": "Sustained Hits 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 50
+        }
+      ]
+    },
+    {
+      "Id": "AUN'VA",
+      "DisplayName": "Aun'va",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Aun'va",
+            "StatlineRef": "Aun'va",
+            "Keywords": [
+              "Character",
+              "Ethereal",
+              "Aun'Va"
+            ],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "close combat weapon"
+                ],
+                "Options": []
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 2,
+              "Max": 2
+            },
+            "ModelName": "Ethereal Guard",
+            "StatlineRef": "Ethereal Guard",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "supreme honour blade"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "Models in this unit have a 4+ invulnerable save."
+        },
+        {
+          "Title": "Duality Shield",
+          "Text": "Once per battle, each time an attack targets this unit, it can use this ability. If it does, until the end of the phase, models in this unit have a 2+ invulnerable save."
+        },
+        {
+          "Title": "Paradox of Duality",
+          "Text": "Each time an attack targets this unit, subtract 1 from the Hit roll and subtract 1 from the Wound roll."
+        },
+        {
+          "Title": "Supreme Loyalty (Aura)",
+          "Text": "While a friendly T’AU EMPIRE unit is within 6\" of this unit, each time that unit takes a Battle-shock or Leadership test, add 1 to that test."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Unit composition",
+          "Text": "1 Aun’Va – EPIC HERO\n2 Ethereal Guards"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Aun’Va is equipped with: close combat weapon.\nEach Ethereal Guard is equipped with: supreme honour blade."
+        }
+      ],
+      "Keywords": [
+        "Epic Hero",
+        "Non-Kroot",
+        "Infantry"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Lone Operative"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Aun'va",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "6\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "5+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        },
+        {
+          "StatName": "Ethereal Guard",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "6\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "5+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "2"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "25"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "close combat weapon",
+              "DisplayName": "Close combat weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "6+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "2"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "supreme honour blade",
+              "DisplayName": "Supreme honour blade",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 65
+        }
+      ]
+    },
+    {
+      "Id": "BARRACUDA",
+      "DisplayName": "Barracuda",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Barracuda",
+            "StatlineRef": "Barracuda",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "swiftstrike burst cannon",
+                  "long-barrelled burst cannon",
+                  "long-barrelled burst cannon",
+                  "missile pod",
+                  "missile pod",
+                  "armoured hull"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "swiftstrike burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "ion cannon - standard",
+                          "ion cannon - overcharge"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "swiftstrike railgun"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "long-barrelled burst cannon",
+                      "long-barrelled burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge",
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 4,
+                    "Options": [
+                      {
+                        "Items": [
+                          "seeker missile"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Agile Dogfighter",
+          "Text": "Each time an attack targets this model, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Damaged: 1-5 Wounds Remaining",
+          "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "One Shot",
+          "Text": "The bearer can only shoot with this weapon once per battle."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model’s 2 long-barrelled burst cannons can be replaced with 2 cyclic ion blasters.\nThis model’s swiftstrike burst cannon can be replaced with one of the following:\n- 1 ion cannon\n- 1 swiftstrike railgun\nThis model can be equipped with up to 4 seeker missiles."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 2 long-barrelled burst cannons; swiftstrike burst cannon; 2 missile pods; armoured hull."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Aircraft",
+        "Fly",
+        "Barracuda",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deadly Demise D3"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Barracuda",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "20\""
+            },
+            {
+              "Id": "T",
+              "Value": "10"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "14"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "-"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "cyclic ion blaster - overcharge",
+              "DisplayName": "Cyclic ion blaster - overcharge",
+              "Keywords": "Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "cyclic ion blaster - standard",
+              "DisplayName": "Cyclic ion blaster - standard",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "ion cannon - overcharge",
+              "DisplayName": "Ion cannon - overcharge",
+              "Keywords": "Blast, Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "60\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "ion cannon - standard",
+              "DisplayName": "Ion cannon - standard",
+              "Keywords": "Blast",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "60\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "long-barrelled burst cannon",
+              "DisplayName": "Long-barrelled burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "8"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "seeker missile",
+              "DisplayName": "Seeker missile",
+              "Keywords": "One Shot",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "48\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "14"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6+1"
+                }
+              ]
+            },
+            {
+              "Id": "swiftstrike burst cannon",
+              "DisplayName": "Swiftstrike burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "36\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "16"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "swiftstrike railgun",
+              "DisplayName": "Swiftstrike railgun",
+              "Keywords": "Devastating Wounds",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "72\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "20"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-5"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6+6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "armoured hull",
+              "DisplayName": "Armoured hull",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 220
+        }
+      ]
+    },
+    {
+      "Id": "COMMANDER IN CRISIS BATTLESUIT",
+      "DisplayName": "Commander in Crisis Battlesuit",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Commander in Crisis Battlesuit",
+            "StatlineRef": "Commander in Crisis Battlesuit",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "burst cannon",
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 4,
+                    "Replaces": [
+                      "burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "battlesuit support system",
+            "DisplayName": "Battlesuit support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Battlesuit Support System"
+            ]
+          },
+          {
+            "Key": "guardian drone",
+            "DisplayName": "Guardian Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Guardian Drone"
+            ]
+          },
+          {
+            "Key": "marker drone",
+            "DisplayName": "Marker Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Marker Drone"
+            ]
+          },
+          {
+            "Key": "shield drone",
+            "DisplayName": "Shield Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Drone"
+            ]
+          },
+          {
+            "Key": "shield generator",
+            "DisplayName": "Shield generator",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Generator"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
+            ]
+          },
+          {
+            "Key": "weapon support system",
+            "DisplayName": "Weapon support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Weapon Support System"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Crisis Commander",
+          "Text": "While this model is leading a unit, each time a model in that unit makes a ranged attack, re-roll a Hit roll of 1."
+        },
+        {
+          "Title": "Battlesuit Support System",
+          "Text": "The bearer’s unit is eligible to shoot in a turn in which it Fell Back, but when doing so only models equipped with this wargear can make ranged attacks."
+        },
+        {
+          "Title": "Shield Generator",
+          "Text": "The bearer has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Weapon Support System",
+          "Text": "Each time the bearer makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+        },
+        {
+          "Title": "Marker Drone",
+          "Text": "The bearer’s unit has the MARKERLIGHT keyword and can act as an Observer unit for another unit even if it Advanced this turn."
+        },
+        {
+          "Title": "Shield Drone",
+          "Text": "Add 1 to the bearer’s Wounds characteristic."
+        },
+        {
+          "Title": "Guardian Drone",
+          "Text": "Each time a model makes a ranged attack that targets the bearer’s unit, subtract 1 from the Wound roll."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "CRISIS FIREKNIFE BATTLESUITS",
+          "CRISIS BATTLESUITS",
+          "CRISIS STARSCYTHE BATTLESUITS",
+          "CRISIS SUNFORGE BATTLESUITS"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model’s burst cannon can be replaced with one of the following:\n- 1 airbursting fragmentation projector*\n- 1 battlesuit support system*\n- 1 cyclic ion blaster\n- 1 fusion blaster\n- 1 missile pod\n- 1 plasma rifle\n- 1 shield generator*\n- 1 T’au flamer\n- 1 weapon support system*\nThis model can be equipped with up to two of the following, and can take duplicates:\n- 1 gun drone\n- 1 marker drone\n- 1 shield drone\nThis model can be equipped with up to three of the following, and can take duplicates:\n- 1 airbursting fragmentation projector*\n- 1 battlesuit support system*\n- 1 burst cannon\n- 1 cyclic ion blaster\n- 1 fusion blaster\n- 1 missile pod\n- 1 plasma rifle\n- 1 shield generator*\n- 1 T’au flamer\n- 1 weapon support system*\n* This model cannot have duplicates of these pieces of wargear."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: burst cannon; battlesuit fists."
+        }
+      ],
+      "Keywords": [
+        "Character",
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "Battlesuit",
+        "Commander in Crisis Battlesuit",
+        "Non-Kroot"
+      ],
+      "CoreAbilities": [
+        "Deep Strike",
+        "Leader"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Commander in Crisis Battlesuit",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "50"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "airbursting fragmentation projector",
+              "DisplayName": "Airbursting fragmentation projector",
+              "Keywords": "Blast, Indirect Fire",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "burst cannon",
+              "DisplayName": "Burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "cyclic ion blaster - overcharge",
+              "DisplayName": "Cyclic ion blaster - overcharge",
+              "Keywords": "Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "cyclic ion blaster - standard",
+              "DisplayName": "Cyclic ion blaster - standard",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "fusion blaster",
+              "DisplayName": "Fusion blaster",
+              "Keywords": "Melta 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "9"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "plasma rifle",
+              "DisplayName": "Plasma rifle",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "t'au flamer",
+              "DisplayName": "T'au flamer",
+              "Keywords": "Ignores Cover, Torrent",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "-"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin pulse carbine",
+              "DisplayName": "Twin pulse carbine",
+              "Keywords": "Assault, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "20\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 80
+        }
+      ]
+    },
+    {
+      "Id": "CRISIS BATTLESUITS",
+      "DisplayName": "Crisis Battlesuits",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Crisis Shas’vre",
+            "StatlineRef": "Crisis Battlesuits",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "burst cannon",
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 3,
+                    "Replaces": [
+                      "burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "totemic presence upgrade"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Limit": {
+              "Min": 2,
+              "Max": 5
+            },
+            "ModelName": "Crisis Shas’ui",
+            "StatlineRef": "Crisis Battlesuits",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "burst cannon",
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 15,
+                    "Replaces": [
+                      "burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "t'au flamer"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "plasma rifle"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "airbursting fragmentation projector"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "cyclic ion blaster - standard",
+                          "cyclic ion blaster - overcharge"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "fusion blaster"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 10,
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "battlesuit support system",
+            "DisplayName": "Battlesuit support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Battlesuit Support System"
+            ]
+          },
+          {
+            "Key": "guardian drone",
+            "DisplayName": "Guardian Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Guardian Drone"
+            ]
+          },
+          {
+            "Key": "marker drone",
+            "DisplayName": "Marker Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Marker Drone"
+            ]
+          },
+          {
+            "Key": "shield drone",
+            "DisplayName": "Shield Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Drone"
+            ]
+          },
+          {
+            "Key": "shield generator",
+            "DisplayName": "Shield generator",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Generator"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
+            ]
+          },
+          {
+            "Key": "totemic presence upgrade",
+            "DisplayName": "Totemic Presence upgrade",
+            "Cost": 0
+          },
+          {
+            "Key": "weapon support system",
+            "DisplayName": "Weapon support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Weapon Support System"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Turbo-jets",
+          "Text": "Each time this unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in this unit."
+        },
+        {
+          "Title": "Crisis Bodyguard",
+          "Text": "If a CHARACTER unit from your army with the Leader ability can be attached to a CRISIS FIREKNIFE BATTLESUIT unit, it can be attached to this unit instead."
+        },
+        {
+          "Title": "Battlesuit Support System",
+          "Text": "The bearer’s unit is eligible to shoot in a turn in which it Fell Back, but when doing so only models equipped with this wargear can make ranged attacks."
+        },
+        {
+          "Title": "Shield Generator",
+          "Text": "The bearer has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Weapon Support System",
+          "Text": "Each time the bearer makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+        },
+        {
+          "Title": "Marker Drone",
+          "Text": "The bearer’s unit has the MARKERLIGHT keyword and can act as an Observer unit for another unit even if it Advanced this turn."
+        },
+        {
+          "Title": "Shield Drone",
+          "Text": "Add 1 to the bearer’s Wounds characteristic."
+        },
+        {
+          "Title": "Guardian Drone",
+          "Text": "Each time a model makes a ranged attack that targets the bearer’s unit, subtract 1 from the Wound roll."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "Any number of models can each have their burst cannon replaced with one of the following:\n- 1 airbursting fragmentation projector*\n- 1 battlesuit support system*\n- 1 cyclic ion blaster\n- 1 fusion blaster\n- 1 missile pod\n- 1 plasma rifle\n- 1 shield generator*\n- 1 T’au flamer\n- 1 weapon support system*\nAny number of models can be equipped with up to two of the following, and can take duplicate\n- 1 gun drone\n- 1 marker drone\n- 1 shield drone\nAny number of models can each be equipped with up to three of the following, and can take duplicates**:\n- 1 airbursting fragmentation projector*\n- 1 battlesuit support system*\n- 1 burst cannon\n- 1 cyclic ion blaster\n- 1 fusion blaster\n- 1 missile pod\n- 1 plasma rifle\n- 1 shield generator*\n- 1 T’au flamer\n- 1 weapon support system*\n* Each model cannot have duplicates of these pieces of wargear.\n** Each model cannot be equipped with more than 3 ranged weapons."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: burst cannon; battlesuit fists."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "Battlesuit",
+        "Crisis",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deep Strike"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Crisis Battlesuits",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "50"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "airbursting fragmentation projector",
+              "DisplayName": "Airbursting fragmentation projector",
+              "Keywords": "Blast, Indirect Fire",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "burst cannon",
+              "DisplayName": "Burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "cyclic ion blaster - overcharge",
+              "DisplayName": "Cyclic ion blaster - overcharge",
+              "Keywords": "Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "cyclic ion blaster - standard",
+              "DisplayName": "Cyclic ion blaster - standard",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "fusion blaster",
+              "DisplayName": "Fusion blaster",
+              "Keywords": "Melta 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "9"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "plasma rifle",
+              "DisplayName": "Plasma rifle",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "t'au flamer",
+              "DisplayName": "T'au flamer",
+              "Keywords": "Ignores Cover, Torrent",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "-"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin pulse carbine",
+              "DisplayName": "Twin pulse carbine",
+              "Keywords": "Assault, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "20\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 200
+        },
+        {
+          "ModelCount": 6,
+          "Cost": 400
+        }
+      ]
+    },
+    {
+      "Id": "DRONE SENTRY TURRET",
+      "DisplayName": "Drone Sentry Turret",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Drone Sentry Turret",
+            "StatlineRef": "Drone Sentry Turret [Legends]",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "twin plasma rifle"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "twin plasma rifle"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin burst cannon"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Reinforced Cover",
+          "Text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack."
+        },
+        {
+          "Title": "Sentinel Protocols",
+          "Text": "Each time you select this FORTIFICATION for the Fire Overwatch Stratagem, hits are scored on unmodified Hit rolls of 5+ when resolving that Stratagem."
+        },
+        {
+          "Title": "Fortification",
+          "Text": "While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Wargear options",
+          "Text": "This model’s twin plasma rifle can be replaced with one of the following:\n- 1 twin burst cannon\n- 1 twin fusion blaster\n- 1 twin missile pod"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: twin plasma rifle."
+        }
+      ],
+      "Keywords": [
+        "Fortification",
+        "Vehicle",
+        "Drone Sentry Turret",
+        "Non-Kroot",
+        "Frame",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Drone Sentry Turret [Legends]",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "-"
+            },
+            {
+              "Id": "T",
+              "Value": "8"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "Hull"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "twin burst cannon",
+              "DisplayName": "Twin burst cannon",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin fusion blaster",
+              "DisplayName": "Twin fusion blaster",
+              "Keywords": "Melta 2, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "9"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6"
+                }
+              ]
+            },
+            {
+              "Id": "twin missile pod",
+              "DisplayName": "Twin missile pod",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "twin plasma rifle",
+              "DisplayName": "Twin plasma rifle",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 50
+        }
+      ]
+    },
+    {
+      "Id": "GREAT KNARLOC",
+      "DisplayName": "Great Knarloc",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Great Knarloc",
+            "StatlineRef": "Great Knarloc [Legends]",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "great knarloc beak and talons"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "kroot bolt thrower",
+                          "kroot rifle (ranged)",
+                          "kroot rifle (melee)"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin kroot gun"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "baggage harness"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "baggage harness",
+            "DisplayName": "Baggage harness",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Baggage Harness (Aura)"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Loping Stride",
+          "Text": "Each time this model Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of this model."
+        },
+        {
+          "Title": "Harnessed Alien Instincts",
+          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
+        },
+        {
+          "Title": "Baggage Harness (Aura)",
+          "Text": "While a friendly KROOT unit is within 3\" of the bearer, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability."
+        },
+        {
+          "Title": "Hooked",
+          "Text": "Each time the bearer makes an attack with this weapon that targets a MONSTER or VEHICLE unit, if a hit is scored, until the end of the turn, if the bearer selects that unit as a target of a charge, add 2 to Charge rolls made for the bearer and enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Weapon profile: Kroot rifle (Ranged)",
+          "Text": "Range 24, A 1, BS 4, S 4, AP 0, D 1\nrapid fire 1"
+        },
+        {
+          "Title": "Weapon profile: Kroot rifle (Melee)",
+          "Text": "Range Melee, A 2, WS 3, S 4, AP 0, D 1\n"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model can be equipped with one of the following:\n- 1 Kroot bolt thrower and 1 Kroot rifle\n- 1 twin Kroot gun\n- 1 baggage harness"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: Great Knarloc beak and talons."
+        }
+      ],
+      "Keywords": [
+        "Monster",
+        "Kroot",
+        "Great Knarloc",
+        "Frame",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Scouts 7\""
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Great Knarloc [Legends]",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "9\""
+            },
+            {
+              "Id": "T",
+              "Value": "8"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "10"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "65"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "kroot bolt thrower",
+              "DisplayName": "Kroot bolt thrower",
+              "Keywords": "Hooked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "12"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "kroot rifle (ranged)",
+              "DisplayName": "Kroot rifle (Ranged)",
+              "Keywords": "Rapid Fire 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin kroot gun",
+              "DisplayName": "Twin Kroot gun",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "36\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "great knarloc beak and talons",
+              "DisplayName": "Great Knarloc beak and talons",
+              "Keywords": "Extra Attacks",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "kroot rifle (melee)",
+              "DisplayName": "Kroot rifle (Melee)",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 100
+        }
+      ]
+    },
+    {
+      "Id": "HEAVY GUN DRONES",
+      "DisplayName": "Heavy Gun Drones",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 2,
+              "Max": 2
+            },
+            "ModelName": "Heavy Gun Drone",
+            "StatlineRef": "Heavy Gun Drone",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "burst cannon",
+                  "close combat weapon"
+                ],
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "totemic presence upgrade"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 2,
+                    "Replaces": [
+                      "burst cannon"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin burst cannon"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "totemic presence upgrade",
+            "DisplayName": "Totemic Presence upgrade",
+            "Cost": 0
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Drone Escort",
+          "Text": "Once per turn, in your opponent’s Shooting phase, when a friendly T'AU EMPIRE unit within 6\" of this unit is selected as the target of an attack, one unit from your army with this ability can use it. If it does, after that enemy unit has finished making its attacks, the unit using this ability can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target)."
+        },
+        {
+          "Title": "Markerlight",
+          "Text": "The bearer has the Markerlight keyword."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Wargear options",
+          "Text": "Any number of models can each have their burst cannon and markerlight replaced with 1 twin burst cannon."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: burst cannon; markerlight; close combat weapon."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Fly",
+        "Heavy Gun Drones",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Heavy Gun Drone",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "2"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "burst cannon",
+              "DisplayName": "Burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin burst cannon",
+              "DisplayName": "Twin burst cannon",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "close combat weapon",
+              "DisplayName": "Close combat weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "6+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 2,
+          "Cost": 45
+        }
+      ]
+    },
+    {
+      "Id": "KNARLOC RIDERS",
+      "DisplayName": "Knarloc Riders",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 3,
+              "Max": 3
+            },
+            "ModelName": "Knarloc Rider",
+            "StatlineRef": "Knarloc Riders [Legends]",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "knarloc beak and talons",
+                  "kroot rifle (ranged)",
+                  "kroot rifle (melee)"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Harnessed Alien Instincts",
+          "Text": "In your Shooting phase, this unit can select one visible enemy unit within 12\". That enemy unit is prey‑marked:\n- While a unit is prey‑marked, that unit has +3\" detection range."
+        },
+        {
+          "Title": "Thunderous Pounce",
+          "Text": "Each time this unit ends a Charge move, until the end of the turn, Knarloc beak and talons equipped by models in this unit have the [LANCE] ability."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Weapon profile: Kroot rifle (Ranged)",
+          "Text": "Range 24, A 1, BS 4, S 4, AP 0, D 1\nrapid fire 1"
+        },
+        {
+          "Title": "Weapon profile: Kroot rifle (Melee)",
+          "Text": "Range Melee, A 2, WS 3, S 4, AP 0, D 1\n"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: Kroot rifle; Knarloc beak and talons."
+        }
+      ],
+      "Keywords": [
+        "Mounted",
+        "Kroot",
+        "Knarloc Riders",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Stealth",
+        "Scouts 7\""
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Knarloc Riders [Legends]",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "7\""
+            },
+            {
+              "Id": "T",
+              "Value": "5"
+            },
+            {
+              "Id": "Sv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "65"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "kroot rifle (ranged)",
+              "DisplayName": "Kroot rifle (Ranged)",
+              "Keywords": "Rapid Fire 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "knarloc beak and talons",
+              "DisplayName": "Knarloc beak and talons",
+              "Keywords": "Extra Attacks",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "kroot rifle (melee)",
+              "DisplayName": "Kroot rifle (Melee)",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 110
+        }
+      ]
+    },
+    {
+      "Id": "LONGSTRIKE",
+      "DisplayName": "Longstrike",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Longstrike",
+            "StatlineRef": "Longstrike",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "railgun",
+                  "twin pulse carbine",
+                  "twin pulse carbine",
+                  "armoured hull"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "seeker missile"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "railgun"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "ion cannon - standard",
+                          "ion cannon - overcharge"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "twin pulse carbine",
+                      "twin pulse carbine"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "accelerator burst cannon",
+                          "accelerator burst cannon"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "smart missile system",
+                          "smart missile system"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Armour Hunter",
+          "Text": "Each time this model makes an attack that targets a MONSTER or VEHICLE, add 1 to the Hit roll."
+        },
+        {
+          "Title": "Damaged: 1-5 Wounds Remaining",
+          "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Targeting Array",
+          "Text": "Each time this model is selected to shoot, you can re-roll one Hit roll or you can re-roll one Wound roll when resolving its attacks."
+        },
+        {
+          "Title": "XV02 Pilot Battlesuit",
+          "Text": "In your Command phase, you can select one friendly Hammerhead Gunship unit within 12\". Until the start of your next Command phase, ranged weapons equipped by models in that unit have the [LETHAL HITS] ability."
+        },
+        {
+          "Title": "One Shot",
+          "Text": "The bearer can only shoot with this weapon once per battle."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Unit composition",
+          "Text": "1 Longstrike – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model’s railgun can be replaced with 1 ion cannon.\nThis model’s 2 twin pulse carbines can be replaced with one of the following:\n- 2 accelerator burst cannons\n- 2 smart missile systems\nThis model can be equipped with up to 2 seeker missiles."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 2 twin pulse carbines; railgun; armoured hull."
+        }
+      ],
+      "Keywords": [
+        "Epic Hero",
+        "Character",
+        "Fly",
+        "Vehicle",
+        "Longstrike",
+        "Non-Kroot"
+      ],
+      "CoreAbilities": [
+        "Deadly Demise D3"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Longstrike",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "10"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "14"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "accelerator burst cannon",
+              "DisplayName": "Accelerator burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "ion cannon - overcharge",
+              "DisplayName": "Ion cannon - overcharge",
+              "Keywords": "Blast, Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "60\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "ion cannon - standard",
+              "DisplayName": "Ion cannon - standard",
+              "Keywords": "Blast",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "60\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "railgun",
+              "DisplayName": "Railgun",
+              "Keywords": "Devastating Wounds, Heavy",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "72\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "20"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-5"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6+6"
+                }
+              ]
+            },
+            {
+              "Id": "seeker missile",
+              "DisplayName": "Seeker missile",
+              "Keywords": "One Shot",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "48\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "14"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6+1"
+                }
+              ]
+            },
+            {
+              "Id": "smart missile system",
+              "DisplayName": "Smart missile system",
+              "Keywords": "Indirect Fire",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin pulse carbine",
+              "DisplayName": "Twin pulse carbine",
+              "Keywords": "Assault, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "20\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "armoured hull",
+              "DisplayName": "Armoured hull",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 140
+        }
+      ]
+    },
+    {
+      "Id": "ORCA DROPSHIP",
+      "DisplayName": "Orca Dropship",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Orca Dropship",
+            "StatlineRef": "Orca Dropship",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "armoured hull",
+                  "long-barrelled burst cannon",
+                  "long-barrelled burst cannon",
+                  "missile pod"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Jet Pack Insertion",
+          "Text": "At the end of your opponent’s Movement phase, one or more units embarked within this TRANSPORT can disembark from it, provided every model in each of those disembarking units has the Deep Strike ability."
+        },
+        {
+          "Title": "Damaged: 1-9 Wounds Remaining",
+          "Text": "While this model has 1-9 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Transport",
+          "Text": "This model has a transport capacity of 48 T’AU EMPIRE INFANTRY models. This model can also transport up to 6 BATTLESUIT models (these models take up the space of a number of models equal to their Wounds characteristic, e.g. a BATTLESUIT with a Wounds characteristic of 8 would take up the space of 8 models). This model cannot transport KROOT or VESPID STINGWINGS models."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 2 long-barrelled burst cannons; missile pod; armoured hull."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Aircraft",
+        "Fly",
+        "Titanic",
+        "Transport",
+        "Orca Dropship",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deadly Demise D6+2",
+        "Hover"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Orca Dropship",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "20\""
+            },
+            {
+              "Id": "T",
+              "Value": "12"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "28"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "-"
+            },
+            {
+              "Id": "Base",
+              "Value": "Hull"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "long-barrelled burst cannon",
+              "DisplayName": "Long-barrelled burst cannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "36\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "armoured hull",
+              "DisplayName": "Armoured hull",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 275
+        }
+      ]
+    },
+    {
+      "Id": "R'VARNA BATTLESUIT",
+      "DisplayName": "R'varna Battlesuit",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "R'varna Battlesuit",
+            "StatlineRef": "R'varna Battlesuit",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "pulse submunitions cannon",
+                  "pulse submunitions cannon",
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Nova Shielding",
+          "Text": "Once per battle, when this model is selected as the target of a ranged attack, it can use this ability. If it does, until the end of the phase, each time an attack targets this model, if the Strength characteristic of that attack is greater than the Toughness characteristic of this model, subtract 1 from the Wound roll."
+        },
+        {
+          "Title": "Damaged: 1-5 Wounds Remaining",
+          "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        },
+        {
+          "Title": "Weapon Support System",
+          "Text": "Each time this model makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+        },
+        {
+          "Title": "Battlesuit Support System",
+          "Text": "This model is eligible to shoot in a turn in which it Fell Back."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model can be equipped with up to 2 missile drones."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 2 pulse submunitions cannons; battlesuit fists."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "R'varna",
+        "Battlesuit",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deadly Demise D6"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "R'varna Battlesuit",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "10"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "15"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "4"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "pulse submunitions cannon",
+              "DisplayName": "Pulse submunitions cannon",
+              "Keywords": "Blast",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "60\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 200
+        }
+      ]
+    },
+    {
+      "Id": "REMORA STEALTH DRONES",
+      "DisplayName": "Remora Stealth Drones",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 2,
+              "Max": 2
+            },
+            "ModelName": "Remora Stealth Drone",
+            "StatlineRef": "Remora Stealth Drone",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "close combat weapon",
+                  "remora seeker missile",
+                  "remora seeker missile",
+                  "twin long-barrelled burst cannon"
+                ],
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "totemic presence upgrade"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "totemic presence upgrade",
+            "DisplayName": "Totemic Presence upgrade",
+            "Cost": 0
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Aerial Disengagement",
+          "Text": "In your opponent's Movement phase, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\"."
+        },
+        {
+          "Title": "One Shot",
+          "Text": "The bearer can only shoot with this weapon once per battle."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: twin long-barrelled burst cannons; 2 Remora seeker missiles; close combat weapon."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Fly",
+        "Markerlight",
+        "Remora Stealth Drones",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Infiltrators",
+        "Stealth"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Remora Stealth Drone",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "16\""
+            },
+            {
+              "Id": "T",
+              "Value": "6"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "60 Flying"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "remora seeker missile",
+              "DisplayName": "Remora seeker missile",
+              "Keywords": "One Shot",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "48\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "14"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6+1"
+                }
+              ]
+            },
+            {
+              "Id": "twin long-barrelled burst cannon",
+              "DisplayName": "Twin long-barrelled burst cannon",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "close combat weapon",
+              "DisplayName": "Close combat weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 2,
+          "Cost": 160
+        }
+      ]
+    },
+    {
+      "Id": "REMOTE SENSOR TOWER",
+      "DisplayName": "Remote Sensor Tower",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Remote Sensor Tower",
+            "StatlineRef": "Remote Sensor Tower [Legends]",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Orbital Comms Array (Aura)",
+          "Text": "While a friendly T'AU EMPIRE unit is within 6\" of this FORTIFICATION, each time you target that unit with a Stratagem, roll one D6: on a 5+, you gain 1CP."
+        },
+        {
+          "Title": "Reinforced Cover",
+          "Text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this FORTIFICATION, that model has the Benefit of Cover against that attack."
+        },
+        {
+          "Title": "Fortification",
+          "Text": "While an enemy unit is only within Engagement Range of one or more FORTIFICATIONS from your army:\n- That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n- Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: nothing."
+        }
+      ],
+      "Keywords": [
+        "Fortification",
+        "Remote Sensor Tower",
+        "Non-Kroot",
+        "Frame",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Remote Sensor Tower [Legends]",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "-"
+            },
+            {
+              "Id": "T",
+              "Value": "8"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "8+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "Hull"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 50
+        }
+      ]
+    },
+    {
+      "Id": "SHAS'O R'ALAI",
+      "DisplayName": "Shas'o R'alai",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Shas'o R'alai",
+            "StatlineRef": "Shas'o R'alai",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "blacklight marker drones",
+                  "battlesuit fists",
+                  "experimental pulse submunitions rifle - emp",
+                  "experimental pulse submunitions rifle - ionic cluster-beam shell"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "blacklight marker drones",
+            "DisplayName": "Blacklight Marker Drones",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Blacklight Marker Drones"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Eclipse Field Generator",
+          "Text": "While this model is leading a unit, models in that unit have a 5+ invulnerable save."
+        },
+        {
+          "Title": "Assassin",
+          "Text": "Each time this model makes an attack that targets a CHARACTER unit, you can re-roll the Hit roll."
+        },
+        {
+          "Title": "Blacklight Marker Drones",
+          "Text": "Twice per battle, when this unit is an Observer unit, until the end of the phase, each time a ranged attack is made by a model in their Guided unit that targets their Spotted unit, re-roll a Wound roll of 1.\nDesigner’s Note: Place two Blacklight Marker Drone tokens next to this model, removing one each time this ability has been used."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "XV9 HAZARD BATTLESUITS"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Weapon profile: Experimental pulse submunitions rifle – ionic (Ranged)",
+          "Text": "Range 24, A D6, BS 3, S 6, AP -1, D 1\nblast"
+        },
+        {
+          "Title": "Unit composition",
+          "Text": "1 Shas'o R'alai – EPIC HERO"
+        },
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: experimental pulse submunitions rifle; battlesuit fists; blacklight marker drones."
+        }
+      ],
+      "Keywords": [
+        "Epic Hero",
+        "Character",
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "Markerlight",
+        "Shas'o R'alai",
+        "Battlesuit",
+        "Non-Kroot"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deep Strike",
+        "Leader"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Shas'o R'alai",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "6"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "6"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "65"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "experimental pulse submunitions rifle - emp",
+              "DisplayName": "Experimental pulse submunitions rifle - EMP",
+              "Keywords": "Anti-Vehicle 3+, Devastating Wounds",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "1"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "experimental pulse submunitions rifle - ionic cluster-beam shell",
+              "DisplayName": "Experimental pulse submunitions rifle - ionic cluster-beam shell",
+              "Keywords": "Blast",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "3+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 80
+        }
+      ]
+    },
+    {
+      "Id": "TACTICAL DRONES",
+      "DisplayName": "Tactical Drones",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 4,
+              "Max": 12
+            },
+            "ModelName": "Tactical Drones",
+            "StatlineRef": "Tactical Drones",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "close combat weapon",
+                  "twin pulse carbine"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [],
+      "Infos": [],
+      "Keywords": [
+        "Drone",
+        "Fly",
+        "Tactical Drones",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deep Strike"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Tactical Drones",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "1"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "0"
+            },
+            {
+              "Id": "Base",
+              "Value": "25"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "twin pulse carbine",
+              "DisplayName": "Twin pulse carbine",
+              "Keywords": "Assault, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "20\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "close combat weapon",
+              "DisplayName": "Close combat weapon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "6+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 4,
+          "Cost": 70
+        },
+        {
+          "ModelCount": 12,
+          "Cost": 70
+        }
+      ]
+    },
+    {
+      "Id": "TETRAS",
+      "DisplayName": "Tetras",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 2,
+              "Max": 4
+            },
+            "ModelName": "Tetra",
+            "StatlineRef": "Tetra",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "close combat weapons",
+                  "pulse rifle",
+                  "pulse rifle"
+                ],
+                "Options": [
+                  {
+                    "Max": 4,
+                    "Options": [
+                      {
+                        "Items": [
+                          "totemic presence upgrade"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "totemic presence upgrade",
+            "DisplayName": "Totemic Presence upgrade",
+            "Cost": 0
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "High-intensity Markerlights",
+          "Text": "Each time this unit is an Observer unit, until the end of the phase, each time a model in its Guided unit makes an attack that targets their Spotted unit, you can re-roll the Hit roll."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: 2 pulse rifles; close combat weapons."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Fly",
+        "Markerlight",
+        "Tetras",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deadly Demise 1",
+        "Infiltrators"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Tetra",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "14\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "7"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "pulse rifle",
+              "DisplayName": "Pulse rifle",
+              "Keywords": "Rapid Fire 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "close combat weapons",
+              "DisplayName": "Close combat weapons",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 2,
+          "Cost": 80
+        },
+        {
+          "ModelCount": 4,
+          "Cost": 160
+        }
+      ]
+    },
+    {
+      "Id": "TX42 PIRANHA",
+      "DisplayName": "TX42 Piranha",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "TX42 Piranha",
+            "StatlineRef": "TX42 Piranha",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "plasma rifle",
+                  "plasma rifle",
+                  "armoured hull"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "plasma rifle",
+                      "plasma rifle"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "fusion blaster",
+                          "fusion blaster"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "missile pod",
+                          "missile pod"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "rail rifle",
+                          "rail rifle"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Outflank",
+          "Text": "When this unit arrives from Strategic Reserves, it can be set up within your opponent’s deployment zone (all other restrictions still apply)."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model’s 2 plasma rifles can be replaced with one of the following:\n- 2 fusion blasters\n- 2 missile pods\n- 2 rail rifles"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 2 plasma rifles; armoured hull."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Fly",
+        "TX42 Piranha",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deadly Demise 1",
+        "Scouts 9\""
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "TX42 Piranha",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "14\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "7"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "fusion blaster",
+              "DisplayName": "Fusion blaster",
+              "Keywords": "Melta 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "9"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "plasma rifle",
+              "DisplayName": "Plasma rifle",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "rail rifle",
+              "DisplayName": "Rail rifle",
+              "Keywords": "Devastating Wounds",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "10"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "armoured hull",
+              "DisplayName": "Armoured hull",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "4"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 60
+        }
+      ]
+    },
+    {
+      "Id": "XV9 HAZARD BATTLESUITS",
+      "DisplayName": "XV9 Hazard Battlesuits",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 2
+            },
+            "ModelName": "XV9 Hazard Battlesuit",
+            "StatlineRef": "XV9 Hazard Battlesuits",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "battlesuit support system"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield generator"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "weapon support system"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 4,
+                    "Options": [
+                      {
+                        "Items": [
+                          "fusion cascade"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "phased ion gun"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "twin hazard burst cannon"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 4,
+                    "Options": [
+                      {
+                        "Items": [
+                          "twin pulse carbine"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "marker drone"
+                        ]
+                      },
+                      {
+                        "Items": [
+                          "shield drone"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": [
+          {
+            "Key": "battlesuit support system",
+            "DisplayName": "Battlesuit support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Battlesuit Support System"
+            ]
+          },
+          {
+            "Key": "guardian drone",
+            "DisplayName": "Guardian Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Guardian Drone"
+            ]
+          },
+          {
+            "Key": "marker drone",
+            "DisplayName": "Marker Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Marker Drone"
+            ]
+          },
+          {
+            "Key": "shield drone",
+            "DisplayName": "Shield Drone",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Drone"
+            ]
+          },
+          {
+            "Key": "shield generator",
+            "DisplayName": "Shield generator",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Shield Generator"
+            ],
+            "StatAdjustments": [
+              {
+                "TargetStatId": "Inv",
+                "Type": "Set",
+                "Scope": "Model",
+                "Value": "4+"
+              }
+            ]
+          },
+          {
+            "Key": "weapon support system",
+            "DisplayName": "Weapon support system",
+            "Cost": 0,
+            "GrantsAbilities": [
+              "Weapon Support System"
+            ]
+          }
+        ]
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Photon Casters",
+          "Text": "In your Shooting phase, after this unit has shot, if an enemy INFANTRY unit was hit by one or more of those attacks, until the end of your opponent’s next turn, that enemy unit is stunned. While a unit is stunned, subtract 2 from that unit’s Move characteristic, and subtract 2 from Advance and Charge rolls made for that unit."
+        },
+        {
+          "Title": "Battlesuit Support System",
+          "Text": "The bearer’s unit is eligible to shoot in a turn in which it Fell Back, but when doing so only models equipped with this wargear can make ranged attacks."
+        },
+        {
+          "Title": "Shield Generator",
+          "Text": "The bearer has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Weapon Support System",
+          "Text": "Each time the bearer makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+        },
+        {
+          "Title": "Marker Drone",
+          "Text": "The bearer’s unit has the MARKERLIGHT keyword and can act as an Observer unit for another unit even if it Advanced this turn."
+        },
+        {
+          "Title": "Shield Drone",
+          "Text": "Add 1 to the bearer’s Wounds characteristic."
+        },
+        {
+          "Title": "Guardian Drone",
+          "Text": "Each time a model makes a ranged attack that targets the bearer’s unit, subtract 1 from the Wound roll."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "Any number of models can each have their fusion cascade replaced with one of the following:\n- 1 phased ion gun\n- 1 twin hazard burst cannon\nAny number of models can each have their twin hazard burst cannon replaced with one of the following:\n- 1 fusion cascade\n- 1 phased ion gun\nAny number of models can each be equipped with one of the following:\n- 1 battlesuit support system\n- 1 shield generator\n- 1 weapon support system\nAny number of models can each be equipped with up to two of the following, and can take duplicates:\n- 1 gun drone\n- 1 marker drone\n- 1 shield drone"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: fusion cascade; twin hazard burst cannon; battlesuit fists."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "XV9 Hazard",
+        "Battlesuit",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deep Strike"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "XV9 Hazard Battlesuits",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "6"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "60"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "fusion cascade",
+              "DisplayName": "Fusion cascade",
+              "Keywords": "Melta 4",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "9"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-4"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D6"
+                }
+              ]
+            },
+            {
+              "Id": "phased ion gun",
+              "DisplayName": "Phased ion gun",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin hazard burst cannon",
+              "DisplayName": "Twin hazard burst cannon",
+              "Keywords": "Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin pulse carbine",
+              "DisplayName": "Twin pulse carbine",
+              "Keywords": "Assault, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "20\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 55
+        },
+        {
+          "ModelCount": 2,
+          "Cost": 110
+        }
+      ]
+    },
+    {
+      "Id": "Y'VAHRA BATTLESUIT",
+      "DisplayName": "Y'vahra Battlesuit",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Y'vahra Battlesuit",
+            "StatlineRef": "Y'vahra Battlesuit",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "flechette pod",
+                  "ionic discharge cannon - standard",
+                  "ionic discharge cannon - overcharge",
+                  "phased plasma-flamer",
+                  "battlesuit fists"
+                ],
+                "Options": [
+                  {
+                    "Max": 2,
+                    "Options": [
+                      {
+                        "Items": [
+                          "missile pod"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Nova Burst",
+          "Text": "Once per battle, before this model makes a Normal, Advance or Fall Back move, it can use this ability. If it does, until the end of the phase, it has a Move characteristic of 18\"."
+        },
+        {
+          "Title": "Weapon Support System",
+          "Text": "Each time this model makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+        },
+        {
+          "Title": "Battlesuit Support System",
+          "Text": "This model is eligible to shoot in a turn in which it Fell Back."
+        },
+        {
+          "Title": "Damaged: 1-5 Wounds Remaining",
+          "Text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "For the Greater Good"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model can be equipped with up to 2 missile drones."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: flechette pod; ionic discharge cannon; phased plasma-flamer; battlesuit fists."
+        }
+      ],
+      "Keywords": [
+        "Vehicle",
+        "Walker",
+        "Fly",
+        "Battlesuit",
+        "Y'vahra",
+        "Non-Kroot",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deadly Demise D6"
+      ],
+      "FactionKeywords": [
+        "T'au Empire"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Y'vahra Battlesuit",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "9"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "15"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "4"
+            },
+            {
+              "Id": "Base",
+              "Value": "120x92"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "flechette pod",
+              "DisplayName": "Flechette pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "5"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "3"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "ionic discharge cannon - overcharge",
+              "DisplayName": "Ionic discharge cannon - overcharge",
+              "Keywords": "Blast, Hazardous",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            },
+            {
+              "Id": "ionic discharge cannon - standard",
+              "DisplayName": "Ionic discharge cannon - standard",
+              "Keywords": "Blast",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "D6+1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "missile pod",
+              "DisplayName": "Missile pod",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "30\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "phased plasma-flamer",
+              "DisplayName": "Phased plasma-flamer",
+              "Keywords": "Ignores Cover, Torrent",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "10"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "-"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "battlesuit fists",
+              "DisplayName": "Battlesuit fists",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "5+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 210
+        }
+      ]
+    }
+  ],
+  "Detachments": [],
+  "ArmyRules": []
+}

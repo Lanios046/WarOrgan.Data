@@ -1,4 +1,5 @@
 ﻿using System.Text.Json.Serialization;
+using WarOrgan.Model.DataSet;
 
 namespace WarOrgan.Model.Faction;
 
@@ -11,6 +12,7 @@ public class FactionInfo
     public string Category { get; set; } = string.Empty;
 
     public List<string>? AdditionalFactionKeywords { get; set; }
+    public List<CategoryKeyword>? CategoryKeywords { get; set; }
     public List<FactionAlly>? Allies { get; set; }
 
     [JsonIgnore]

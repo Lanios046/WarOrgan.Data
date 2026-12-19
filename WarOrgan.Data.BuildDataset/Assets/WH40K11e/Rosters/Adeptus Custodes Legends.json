@@ -1,0 +1,1537 @@
+﻿{
+  "Name": "Adeptus Custodes",
+  "Units": [
+    {
+      "Id": "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
+      "DisplayName": "Custodian Guard Sodality with Adrasite Spears",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 3,
+              "Max": 3
+            },
+            "ModelName": "Custodian Guard",
+            "StatlineRef": "Custodian Guard",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "adrasite spear"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "Models in this unit have a 4+ invulnerable save."
+        },
+        {
+          "Title": "Stand Vigil",
+          "Text": "This unit’s attacks can:\n- Re-roll wound rolls of 1.\n- Or: If this unit is within range of an objective, re-roll wound rolls."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Martial Ka’tah, Aegis of the Emperor"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: 1 Adrasite Spear."
+        }
+      ],
+      "Keywords": [
+        "Infantry",
+        "Imperium",
+        "Emissaries",
+        "Trusted Sentinel",
+        "Custodian Guard Sodality with Adrasite Spears",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deep Strike",
+        "Feel No Pain 5+*"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Custodian Guard",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "5+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "adrasite spear",
+              "DisplayName": "Adrasite spear",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "adrasite spear",
+              "DisplayName": "Adrasite spear",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 200
+        }
+      ]
+    },
+    {
+      "Id": "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
+      "DisplayName": "Custodian Guard Sodality with Pyrithite Spears",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 3,
+              "Max": 3
+            },
+            "ModelName": "Custodian Guard",
+            "StatlineRef": "Custodian Guard",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "pyrithite spear"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "Models in this unit have a 4+ invulnerable save."
+        },
+        {
+          "Title": "No Foe Shall Stand",
+          "Text": "(Once per battle, per unit)\nThis unit's ranged attacks have [LETHAL HITS] and [IGNORES COVER]."
+        },
+        {
+          "Title": "No Foe Shall Stand (Once per battle, per unit)",
+          "Text": "This unit’s ranged attacks have [LETHAL HITS] and [IGNORES COVER]."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Aegis of the Emperor, Martial Ka’tah"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: 1 Pyrithite Spear."
+        }
+      ],
+      "Keywords": [
+        "Infantry",
+        "Imperium",
+        "Emissaries",
+        "Trusted Sentinel",
+        "Custodian Guard Sodality with Pyrithite Spears",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deep Strike",
+        "Feel No Pain 5+*"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Custodian Guard",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "5+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "pyrithite spear",
+              "DisplayName": "Pyrithite spear",
+              "Keywords": "Melta 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "12\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "10"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D3+2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "pyrithite spear",
+              "DisplayName": "Pyrithite spear",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 215
+        }
+      ]
+    },
+    {
+      "Id": "SAGITTARUM CUSTODIANS SODALITY",
+      "DisplayName": "Sagittarum Custodians Sodality",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 3,
+              "Max": 3
+            },
+            "ModelName": "Sagittarum Custodian",
+            "StatlineRef": "Sagittarum Custodian",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "adrastus bolt caliver",
+                  "misericordia"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "Models in this unit have a 4+ invulnerable save."
+        },
+        {
+          "Title": "Disintegration Beams",
+          "Text": "(Once per battle, per unit)\nIn your Shooting phase, you can use this ability. If you do, this unit's ranged attacks have [DEVASTATING WOUNDS]."
+        },
+        {
+          "Title": "Saturation Volleys",
+          "Text": "In your Shooting phase, after this unit has shot, you can select one enemy non-Monster/Vehicle unit hit by those attacks. That unit is suppressed until the start of your next turn:\n- While a unit is suppressed, that unit's attacks have -1 to hit rolls."
+        },
+        {
+          "Title": "Disintegration Beams (Once per battle, per unit)",
+          "Text": "In your Shooting phase, you can use this ability. If you do, this unit’s ranged attacks have [DEVASTATING WOUNDS]."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Aegis of the Emperor, Martial Ka’tah"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "Every model is equipped with: 1 Adrastus Bolt Caliver; 1 Misericordia."
+        }
+      ],
+      "Keywords": [
+        "Infantry",
+        "Imperium",
+        "Sagittarum Custodian Sodality",
+        "Emissaries",
+        "Trusted Sentinel",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deep Strike",
+        "Feel No Pain 5+*"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Sagittarum Custodian",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "5"
+            },
+            {
+              "Id": "LD",
+              "Value": "5+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "adrastus bolt caliver",
+              "DisplayName": "Adrastus bolt caliver",
+              "Keywords": "Sustained Hits 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "36\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "misericordia",
+              "DisplayName": "Misericordia",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 3,
+          "Cost": 185
+        }
+      ]
+    },
+    {
+      "Id": "VALERIAN",
+      "DisplayName": "Valerian",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Valerian",
+            "StatlineRef": "Valerian",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "gnosis"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 4+ invulnerable save."
+        },
+        {
+          "Title": "Golden Laurels",
+          "Text": "Attacks that target this unit have -1 AP."
+        },
+        {
+          "Title": "Hero of Lion's Gate",
+          "Text": "(Once per battle, per unit)\nAfter making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6."
+        },
+        {
+          "Title": "Hero of Lion's Gate (Once per battle, per unit)",
+          "Text": "After making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "CUSTODIAN GUARD SODALITY WITH ADRASITE SPEARS",
+          "CUSTODIAN GUARD SODALITY",
+          "SAGITTARUM CUSTODIANS SODALITY",
+          "CUSTODIAN GUARD SODALITY WITH PYRITHITE SPEARS",
+          "CUSTODIAN WARDENS",
+          "SENTINEL GUARD SODALITY"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Aegis of the Emperor, Aquila Commander, Martial Ka’tah"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Gnosis."
+        }
+      ],
+      "Keywords": [
+        "Valerian",
+        "Infantry",
+        "Character",
+        "Imperium",
+        "Shield-Captain",
+        "Epic Hero",
+        "Emissaries"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Feel No Pain 6+",
+        "Leader",
+        "Deep Strike"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Valerian",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "8\""
+            },
+            {
+              "Id": "T",
+              "Value": "7"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "8"
+            },
+            {
+              "Id": "LD",
+              "Value": "5+"
+            },
+            {
+              "Id": "OC",
+              "Value": "2"
+            },
+            {
+              "Id": "Base",
+              "Value": "40"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "gnosis",
+              "DisplayName": "Gnosis",
+              "Keywords": "Assault, Rapid Fire 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "gnosis",
+              "DisplayName": "Gnosis",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "7"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 130
+        }
+      ]
+    },
+    {
+      "Id": "VENERABLE CONTEMPTOR DREADNOUGHT",
+      "DisplayName": "Venerable Contemptor Dreadnought",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Venerable Contemptor Dreadnought",
+            "StatlineRef": "Venerable Contemptor Dreadnought",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "combi-bolter",
+                  "contemptor fist",
+                  "multi-melta"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Replaces": [
+                      "multi-melta"
+                    ],
+                    "Options": [
+                      {
+                        "Items": [
+                          "kheres-pattern assault cannon"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Unyielding Ancient",
+          "Text": "(Once per battle, per unit)\nAt the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining"
+        },
+        {
+          "Title": "Unyielding Ancient (Once per battle, per unit)",
+          "Text": "At the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Aegis of the Emperor, Martial Ka’tah"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model's Multi-melta can be replaced with 1 Kheres-pattern Assault Cannon."
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Combi-bolter; 1 Contemptor Fist; 1 Multi-melta."
+        }
+      ],
+      "Keywords": [
+        "Venerable Contemptor Dreadnought",
+        "Vehicle",
+        "Walker",
+        "Imperium",
+        "Emissaries",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Deadly Demise D3",
+        "Damaged 4",
+        "Feel No Pain 5+*"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Venerable Contemptor Dreadnought",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "9\""
+            },
+            {
+              "Id": "T",
+              "Value": "10"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "4+"
+            },
+            {
+              "Id": "W",
+              "Value": "12"
+            },
+            {
+              "Id": "LD",
+              "Value": "5+"
+            },
+            {
+              "Id": "OC",
+              "Value": "3"
+            },
+            {
+              "Id": "Base",
+              "Value": "60"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "combi-bolter",
+              "DisplayName": "Combi-bolter",
+              "Keywords": "Rapid Fire 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "kheres-pattern assault cannon",
+              "DisplayName": "Kheres-pattern assault cannon",
+              "Keywords": "Sustained Hits 1",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "7"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-2"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            },
+            {
+              "Id": "multi-melta",
+              "DisplayName": "Multi-melta",
+              "Keywords": "Melta 3",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "18\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "10"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D3+2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "contemptor fist",
+              "DisplayName": "Contemptor Fist",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "5"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "12"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D3+3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 220
+        }
+      ]
+    },
+    {
+      "Id": "VENERABLE LAND RAIDER",
+      "DisplayName": "Venerable Land Raider",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Venerable Land Raider",
+            "StatlineRef": "Venerable Land Raider",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "armoured tracks",
+                  "godhammer lascannon",
+                  "godhammer lascannon",
+                  "twin heavy bolter"
+                ],
+                "Options": [
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "storm bolter"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "Max": 1,
+                    "Options": [
+                      {
+                        "Items": [
+                          "hunter-killer missile"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Assault Ramp",
+          "Text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move."
+        },
+        {
+          "Title": "Transport",
+          "Text": "This model has a transport capacity of 6 ADEPTUS CUSTODES INFANTRY models."
+        }
+      ],
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Aegis of the Emperor"
+        },
+        {
+          "Title": "Wargear options",
+          "Text": "This model can be equipped with 1 Storm Bolter\nThis model can be equipped with 1 Hunter-killer Missile"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Armoured Tracks; 2 Godhammer Lascannon; 1 Twin Heavy Bolter."
+        }
+      ],
+      "Keywords": [
+        "Venerable Land Raider",
+        "Transport",
+        "Vehicle",
+        "Imperium",
+        "Smoke",
+        "Frame",
+        "Emissaries",
+        "Other Datasheets"
+      ],
+      "CoreAbilities": [
+        "Deadly Demise D6",
+        "Feel No Pain 5+*",
+        "Damaged 5"
+      ],
+      "FactionKeywords": [
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Venerable Land Raider",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "10\""
+            },
+            {
+              "Id": "T",
+              "Value": "12"
+            },
+            {
+              "Id": "Sv",
+              "Value": "2+"
+            },
+            {
+              "Id": "W",
+              "Value": "16"
+            },
+            {
+              "Id": "LD",
+              "Value": "7+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "Hull"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "RANGED WEAPONS",
+          "DisplayName": "Ranged Weapons",
+          "Weapons": [
+            {
+              "Id": "godhammer lascannon",
+              "DisplayName": "Godhammer lascannon",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "48\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "12"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D3+3"
+                }
+              ]
+            },
+            {
+              "Id": "hunter-killer missile",
+              "DisplayName": "Hunter-killer missile",
+              "Keywords": "One Shot",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "48\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "1"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "14"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "D3+3"
+                }
+              ]
+            },
+            {
+              "Id": "storm bolter",
+              "DisplayName": "Storm bolter",
+              "Keywords": "Rapid Fire 2",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "24\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "2"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            },
+            {
+              "Id": "twin heavy bolter",
+              "DisplayName": "Twin heavy bolter",
+              "Keywords": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "36\""
+                },
+                {
+                  "Id": "A",
+                  "Value": "3"
+                },
+                {
+                  "Id": "BS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "5"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-1"
+                },
+                {
+                  "Id": "D",
+                  "Value": "2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "armoured tracks",
+              "DisplayName": "Armoured tracks",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "6"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "4+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "8"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "0"
+                },
+                {
+                  "Id": "D",
+                  "Value": "1"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 230
+        }
+      ]
+    },
+    {
+      "Id": "ALEYA",
+      "DisplayName": "Aleya",
+      "Flags": 0,
+      "UnitComposition": {
+        "ModelCompositions": [
+          {
+            "Limit": {
+              "Min": 1,
+              "Max": 1
+            },
+            "ModelName": "Aleya",
+            "StatlineRef": "Aleya",
+            "Keywords": [],
+            "Wargear": [
+              {
+                "InitialWargear": [
+                  "somnus"
+                ],
+                "Options": []
+              }
+            ]
+          }
+        ],
+        "WargearDefinitions": []
+      },
+      "UnitAbilities": [
+        {
+          "Title": "Invulnerable Save",
+          "Text": "This model has a 5+ invulnerable save."
+        },
+        {
+          "Title": "Tactical Perception",
+          "Text": "This unit has Fights First."
+        },
+        {
+          "Title": "Tenacious Spirit",
+          "Text": "- While this unit is below starting strength, this unit's attacks have +1 to hit rolls.\n- While this unit is below half-strength, this unit's attacks have +1 to wound rolls."
+        }
+      ],
+      "LeaderInfo": {
+        "UnitNames": [
+          "VIGILATOR SQUAD",
+          "PROSECUTOR SQUAD",
+          "WITCHSEEKER SQUAD"
+        ],
+        "Features": 0
+      },
+      "Infos": [
+        {
+          "Title": "Faction ability",
+          "Text": "Daughters of the Abyss"
+        },
+        {
+          "Title": "Starting equipment",
+          "Text": "This model is equipped with: 1 Somnus."
+        }
+      ],
+      "Keywords": [
+        "Aleya",
+        "Epic Hero",
+        "Character",
+        "Infantry",
+        "Imperium",
+        "Anathema Psykana",
+        "Emissaries"
+      ],
+      "CoreAbilities": [
+        "Invulnerable Save",
+        "Scouts 6\"",
+        "Leader",
+        "Feel No Pain 5+"
+      ],
+      "FactionKeywords": [
+        "Anathema Psykana",
+        "Adeptus Custodes"
+      ],
+      "StatLines": [
+        {
+          "StatName": "Aleya",
+          "Stats": [
+            {
+              "Id": "M",
+              "Value": "7\""
+            },
+            {
+              "Id": "T",
+              "Value": "3"
+            },
+            {
+              "Id": "Sv",
+              "Value": "3+"
+            },
+            {
+              "Id": "Inv",
+              "Value": "5+"
+            },
+            {
+              "Id": "W",
+              "Value": "4"
+            },
+            {
+              "Id": "LD",
+              "Value": "6+"
+            },
+            {
+              "Id": "OC",
+              "Value": "1"
+            },
+            {
+              "Id": "Base",
+              "Value": "32"
+            }
+          ],
+          "Features": "None"
+        }
+      ],
+      "Weapons": [
+        {
+          "Id": "MELEE WEAPONS",
+          "DisplayName": "Melee Weapons",
+          "Weapons": [
+            {
+              "Id": "somnus",
+              "DisplayName": "Somnus",
+              "Keywords": "Anti-Psyker 5+, Devastating Wounds",
+              "Flags": "None",
+              "Stats": [
+                {
+                  "Id": "Range",
+                  "Value": "Melee"
+                },
+                {
+                  "Id": "A",
+                  "Value": "4"
+                },
+                {
+                  "Id": "WS",
+                  "Value": "2+"
+                },
+                {
+                  "Id": "S",
+                  "Value": "6"
+                },
+                {
+                  "Id": "AP",
+                  "Value": "-3"
+                },
+                {
+                  "Id": "D",
+                  "Value": "3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Upgrades": [],
+      "Points": [
+        {
+          "ModelCount": 1,
+          "Cost": 55
+        }
+      ]
+    }
+  ],
+  "Detachments": [],
+  "ArmyRules": []
+}

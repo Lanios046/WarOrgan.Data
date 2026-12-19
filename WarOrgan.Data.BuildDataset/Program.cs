@@ -2,8 +2,8 @@ using WarOrgan.Data.BuildDataset.Utils;
 using WarOrgan.Data.BuildDataset.Validation;
 using WarOrgan.Model.DataSet;
 
-var defaultDatasetId = "Fracture";
-var defaultVersion = new Version(1, 1, 0, 0);
+var defaultDatasetId = "Lanios-WH40K11e";
+var defaultVersion = new Version(1, 6, 7, 5);
 var defaultBuildDirectory = AppContext.BaseDirectory;
 
 var datasetInfo = new DataSetInfo(
@@ -13,7 +13,7 @@ var datasetInfo = new DataSetInfo(
     PublishDate: DateTime.UtcNow);
 
 // Setup paths
-var assetsFolder = Path.Combine(AppContext.BaseDirectory, "Assets", "Fracture").EnsureDirectoryExists();
+var assetsFolder = Path.Combine(AppContext.BaseDirectory, "Assets", "WH40K11e").EnsureDirectoryExists();
 var outputFolder = Path.Combine(AppContext.BaseDirectory, "Output").EnsureDirectoryExists();
 var rostersFolder = Path.Combine(assetsFolder, "Rosters").EnsureDirectoryExists();
 
@@ -22,8 +22,10 @@ try
     datasetInfo
         .CreateDatasetBuildModel(assetsFolder)
         .AddRosters(rostersFolder)
+        .NormalizeRuleText()
         .IncludeReadme(assetsFolder)
         .Validate()
+        .ApplyFactionCategories()
         .PublishToZipArchive(outputFolder);
 }
 catch (Exception ex)
@@ -31,5 +33,6 @@ catch (Exception ex)
     LoggingBuffer.Error($"Dataset build failed: {ex.Message}");
 }
 
+var exitCode = LoggingBuffer.ErrorCount == 0 ? 0 : 1;
 LoggingBuffer.Print(waitForInput: false);
-return LoggingBuffer.ErrorCount == 0 ? 0 : 1;
+return exitCode;
